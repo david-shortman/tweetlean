@@ -1,0 +1,10 @@
+
+.DS_Store
+nintendo_test/venv/*
+nintendo_test/target/*
+nintendo_test/GoogleNews-vectors-negative300.bin
+nintendo_test/__pycache__/*
+nintendo_test/.settings/*
+.vscode/*
+nintendo_test/.classpath
+nintendo_test/.project
