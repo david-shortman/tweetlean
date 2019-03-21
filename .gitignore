@@ -8,3 +8,4 @@ nintendo_test/.settings/*
 .vscode/*
 nintendo_test/.classpath
 nintendo_test/.project
+news_test/GoogleNews-vectors-negative300.bin
