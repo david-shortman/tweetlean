@@ -20,7 +20,7 @@ for argument in sys.argv:
 
         tweet_iter = t.lists.statuses(list_id=fox_news_list["id"], count=200)
         for repeat in range(0,5):
-            with open("nyt_journalist_tweets.json", "a") as file:
+            with open("buzzfeed_journalist_tweets.json", "a") as file:
                 start = time()
                 last_id = 0
                 for tweet in tweet_iter:
