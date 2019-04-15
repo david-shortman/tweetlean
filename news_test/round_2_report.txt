@@ -1,0 +1,20 @@
+True positives: 7	False positives: 2	True negatives: 484	False negatives: 89
+Precision: 0.778	Recall: 0.073	F1-score: 0.133
+True positives: 7	False positives: 2	True negatives: 475	False negatives: 98
+Precision: 0.778	Recall: 0.067	F1-score: 0.123
+True positives: 9	False positives: 3	True negatives: 475	False negatives: 95
+Precision: 0.750	Recall: 0.087	F1-score: 0.155
+True positives: 9	False positives: 3	True negatives: 482	False negatives: 88
+Precision: 0.750	Recall: 0.093	F1-score: 0.165
+True positives: 6	False positives: 5	True negatives: 488	False negatives: 83
+Precision: 0.545	Recall: 0.067	F1-score: 0.120
+True positives: 5	False positives: 3	True negatives: 474	False negatives: 100
+Precision: 0.625	Recall: 0.048	F1-score: 0.088
+True positives: 8	False positives: 3	True negatives: 490	False negatives: 81
+Precision: 0.727	Recall: 0.090	F1-score: 0.160
+True positives: 6	False positives: 0	True negatives: 486	False negatives: 90
+Precision: 1.000	Recall: 0.063	F1-score: 0.118
+True positives: 5	False positives: 2	True negatives: 482	False negatives: 92
+Precision: 0.714	Recall: 0.052	F1-score: 0.096
+True positives: 4	False positives: 5	True negatives: 493	False negatives: 79
+Precision: 0.444	Recall: 0.048	F1-score: 0.087

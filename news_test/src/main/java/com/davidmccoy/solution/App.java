@@ -4,6 +4,7 @@ import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.PrintWriter;
 import java.util.List;
+import java.util.Random;
 import java.util.ArrayList;
 import java.io.InputStreamReader;
 
@@ -41,42 +42,44 @@ public final class App {
         // train
         Instances train = new Instances(new BufferedReader(new FileReader(trainFile)));
         train.setClassIndex(train.numAttributes() - 1);
-        // test
-        Instances test = new Instances(new BufferedReader(new FileReader(testFile)));
-        test.setClassIndex(test.numAttributes() - 1);
-        // evaluate classifier and print some statistics
-        Evaluation eval = new Evaluation(train);
-        eval.evaluateModel(cls, test);
 
-        System.out.println(String.format("True positives: %.0f\tFalse positives: %.0f\tTrue negatives: %.0f\tFalse negatives: %.0f",
-                           eval.numTruePositives(0),
-                           eval.numFalsePositives(0),
-                           eval.numTrueNegatives(0),
-                           eval.numFalseNegatives(0)));
-        System.out.println(String.format("Precision: %.3f\tRecall: %.3f\tF1-score: %.3f",
-                           eval.precision(0),
-                           eval.recall(0),
-                           eval.fMeasure(0)));
+        // Evaluate using test file
+        // // test
+        // Instances test = new Instances(new BufferedReader(new FileReader(testFile)));
+        // test.setClassIndex(test.numAttributes() - 1);
+        // // evaluate classifier and print some statistics
+        // Evaluation eval = new Evaluation(train);
+        // eval.evaluateModel(cls, test);
 
-        List<String> tweetIds = new ArrayList<String>();
-
-        try (BufferedReader br = new BufferedReader(new FileReader("nintendo_test.json"))) {
-            String line;
-            while ((line = br.readLine()) != null) {
-               JsonElement jelement = new JsonParser().parse(line);
-               JsonObject jobject = jelement.getAsJsonObject();
-               String tweetId = jobject.get("id_str").getAsString();
-               tweetIds.add(tweetId);
-            }
+        // Evalutate using cross validation
+        Random rand = new Random();
+        int folds = 10;
+        Instances randData = new Instances(train);
+        randData.randomize(rand);
+        for (int n = 0; n < folds; n++) {
+            Instances data = randData.trainCV(folds, n, rand);
+            Instances test = randData.testCV(folds, n);
+            Evaluation eval = new Evaluation(data);
+            eval.evaluateModel(cls, test);
+            System.out.println(String.format(
+                    "True positives: %.0f\tFalse positives: %.0f\tTrue negatives: %.0f\tFalse negatives: %.0f",
+                    eval.numTruePositives(0), eval.numFalsePositives(0), eval.numTrueNegatives(0),
+                    eval.numFalseNegatives(0)));
+            System.out.println(String.format("Precision: %.3f\tRecall: %.3f\tF1-score: %.3f", eval.precision(0),
+                    eval.recall(0), eval.fMeasure(0)));
         }
 
-        int i = 0;
-        for(Instance instance: test) {
-            String className = test.classAttribute().value((int) cls.classifyInstance(instance));
-            System.out.println(String.format("%s\t%s",
-            tweetIds.get(i++),
-            className));
-        }
+        // System.out.println(String.format("True positives: %.0f\tFalse positives:
+        // %.0f\tTrue negatives: %.0f\tFalse negatives: %.0f",
+        // eval.numTruePositives(0),
+        // eval.numFalsePositives(0),
+        // eval.numTrueNegatives(0),
+        // eval.numFalseNegatives(0)));
+        // System.out.println(String.format("Precision: %.3f\tRecall: %.3f\tF1-score:
+        // %.3f",
+        // eval.precision(0),
+        // eval.recall(0),
+        // eval.fMeasure(0)));
     }
 
     /**
@@ -85,19 +88,21 @@ public final class App {
      * @param args The arguments of the program.
      */
     public static void main(String[] args) {
+        // try {
+        //     Process process = Runtime.getRuntime().exec("venv/bin/python3 dta.py");
+
+        //     int success = process.waitFor();
+        //     if (success != 0) {
+        //         throw new Exception("RIP my program");
+        //     }
+        // } catch (Exception e) {
+        //     System.out.println("Python script went kaboom");
+        // }
         try {
-            Process process = Runtime.getRuntime().exec("venv/bin/python3 dta.py");
-            
-            int success = process.waitFor();
-            if (success != 0) {
-                throw new Exception("RIP my program");
-            }
-        } catch (Exception e) {
-            System.out.println("Python script went kaboom");
-        }
-        try {
-            buildClassifier("nintendo.arff", "nintendo_java_SMO.model");
-            classify("nintendo.arff", "nintendo_test.arff", "nintendo_java_SMO.model");
+            buildClassifier("round_2_tweets_alt.arff",
+                    "round_2_tweets_alt_java_SMO.model");
+            classify("round_2_tweets_alt.arff", "round_2_tweets_alt.arff",
+                    "round_2_tweets_alt_java_SMO.model");
         } catch (Exception e) {
             System.out.println(e);
             System.out.println("Damn, Daniel");

@@ -2,7 +2,9 @@ from time import time
 from utils import *
 import numpy as np
 import gensim
-import json 
+import json
+import re
+
 
 class DeepTextAnalyzer(object):
     def __init__(self, word2vec_model):
@@ -12,7 +14,7 @@ class DeepTextAnalyzer(object):
         """
         self._model = word2vec_model
 
-    def txt2vectors(self,txt):
+    def txt2vectors(self, txt):
         """
         Convert input text into an iterator that returns the corresponding vector representation of each
         word in the text, if it exists in the Word2Vec model
@@ -26,7 +28,6 @@ class DeepTextAnalyzer(object):
             for w in words:
                 yield self._model[w]
 
-
     def txt2avg_vector(self, txt):
         """
         Calculate the average vector representation of the input text
@@ -38,41 +39,52 @@ class DeepTextAnalyzer(object):
         vectors_sum = next(vectors, None)
         if vectors_sum is None:
             return None
-        count =1.0
+        count = 1.0
         for v in vectors:
             count += 1
-            vectors_sum = np.add(vectors_sum,v)
-        
-        #calculate the average vector and replace +infy and -inf with numeric values 
+            vectors_sum = np.add(vectors_sum, v)
+
+        # calculate the average vector and replace +infy and -inf with numeric values
         avg_vector = np.nan_to_num(vectors_sum/count)
         return avg_vector
+
+
+def clean_tweet(tweet):
+    '''
+    Utility function to clean tweet text by removing links, special characters
+    using simple regex statements.
+    '''
+    return ' '.join(re.sub("(@[A-Za-z0-9]+)|([^0-9A-Za-z \t])|(\\w+:\\/\\/\\S+)", " ", tweet).split())
+
 
 def load_tweets(fname):
     tweets = []
     for line in open(fname):
         tweet = json.loads(line)
-        label = "unpopular"
-        if tweet["user"]["followers_count"] > 1000 or tweet["user"]["verified"] or tweet["retweeted"] or tweet["favorite_count"] > 20:
-            label = "popular"
-        id_str = tweet["id_str"]
+        label = "irrelevant"
+        if tweet["mediumSentiment"] != "neutral":
+            label = tweet["lean"]
+        id_str = str(tweet["id"])
         text = tweet["text"]
         tweets.append([id_str, label, text])
     return tweets
+
 
 def generate_arff_header(f):
     f.write('@relation Word2VecRelation\n\n')
     for i in range(300):
         f.write('@attribute feature%s numeric\n' % i)
-    f.write('@attribute class { popular, unpopular }\n')
+    f.write('@attribute class { left, right, neutral }\n')
     f.write('\n')
 
-def generate_arff_data(f, tweets, dta):
 
+def generate_arff_data(f, tweets, dta):
     f.write('@data\n')
     for _, label, text in tweets:
-        vector = w2v_vector(dta, text, label)
+        vector = w2v_vector(dta, clean_tweet(text), label)
         if vector:
             f.write('%s,%s\n' % (','.join(vector), label))
+
 
 def w2v_vector(dta, text, label):
     """
@@ -84,14 +96,15 @@ def w2v_vector(dta, text, label):
     vector = dta.txt2avg_vector(text)
     if vector is None:
         return
-    return [0.0 if v==None else str(v) for v in vector]
+    return [0.0 if v == None else str(v) for v in vector]
+
 
 if __name__ == '__main__':
     model = w2v_load_model('GoogleNews-vectors-negative300.bin')
 
     dta = DeepTextAnalyzer(model)
 
-    files = ['nintendo', 'nintendo_test']
+    files = ['round_2_tweets_alt']
 
     for fname in files:
         # 1. load tweets
