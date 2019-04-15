@@ -61,10 +61,13 @@ def load_tweets(fname):
     tweets = []
     for line in open(fname):
         tweet = json.loads(line)
+        # label = "irrelevant"
+        # if tweet["mediumSentiment"] != "neutral":
+        #     label = tweet["lean"]
         label = "irrelevant"
-        if tweet["mediumSentiment"] != "neutral":
+        if tweet["mediumSentiment"] != "neutral" and tweet["mediumSubjectivity"] != "objective" and "notre" not in tweet["text"]:
             label = tweet["lean"]
-        id_str = str(tweet["id"])
+        id_str = tweet["id"]
         text = tweet["text"]
         tweets.append([id_str, label, text])
     return tweets
@@ -74,16 +77,16 @@ def generate_arff_header(f):
     f.write('@relation Word2VecRelation\n\n')
     for i in range(300):
         f.write('@attribute feature%s numeric\n' % i)
-    f.write('@attribute class { left, right, neutral }\n')
+    f.write('@attribute class { left, right, irrelevant }\n')
     f.write('\n')
 
 
 def generate_arff_data(f, tweets, dta):
     f.write('@data\n')
-    for _, label, text in tweets:
+    for id_num, label, text in tweets:
         vector = w2v_vector(dta, clean_tweet(text), label)
         if vector:
-            f.write('%s,%s\n' % (','.join(vector), label))
+            f.write('\'%s\',%s,%s\n' % (id_num,','.join(vector), label))
 
 
 def w2v_vector(dta, text, label):
@@ -104,14 +107,14 @@ if __name__ == '__main__':
 
     dta = DeepTextAnalyzer(model)
 
-    files = ['round_2_tweets_alt']
+    files = ['round_3_tweets_alt']
 
     for fname in files:
         # 1. load tweets
         tweets = load_tweets(fname + ".json")
 
         # 2. generate ARFF file
-        with open(fname + ".arff", 'w') as f:
+        with open(fname + "_a.arff", 'w') as f:
             # generate the header
             generate_arff_header(f)
 

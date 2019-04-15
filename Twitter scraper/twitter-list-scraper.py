@@ -53,7 +53,7 @@ for argument in sys.argv:
         tweet_list = t.lists.show(
             slug=list_name, owner_screen_name=source_name)
         tweet_iter = t.lists.statuses(list_id=tweet_list["id"], count=200)
-        for repeat in range(0, 15):
+        for repeat in range(0, 200):
             with open(outname, "a") as file:
                 start = time()
                 last_id = 0
@@ -70,5 +70,8 @@ for argument in sys.argv:
                     # else:
                     print("read some tweet at ", str(time()),
                           "| elapsed time: ", str(time() - start))
+                if last_id == 0:
+                    print("ran out of tweets")
+                    break
                 tweet_iter = t.lists.statuses(
                     list_id=tweet_list["id"], count=200, max_id=last_id)

@@ -18,7 +18,7 @@ def get_tweet_sentiment(tweet, intensity):
     '''
     # create TextBlob object of passed tweet text
     analysis = TextBlob(clean_tweet(tweet))
-    # set sentiment
+    # set polarity
     if analysis.sentiment.polarity > intensity:
         return 'positive'
     elif analysis.sentiment.polarity < (-1 * intensity):
@@ -26,11 +26,27 @@ def get_tweet_sentiment(tweet, intensity):
     else:
         return 'neutral'
 
-with open("round_1_tweets_alt.json", "w") as outfile:
-    with open("round_1_tweets.json", "r") as infile:
+def get_tweet_subjectivity(tweet, intensity):
+    ''' 
+    Utility function to classify subjectivity of passed tweet 
+    using textblob's sentiment method 
+    '''
+    # create TextBlob object of passed tweet text
+    analysis = TextBlob(clean_tweet(tweet))
+    # set subjectivity
+    if analysis.sentiment.subjectivity > intensity:
+        return 'subjective'
+    else:
+        return 'objective'
+
+with open("round_3_tweets_alt.json", "w") as outfile:
+    with open("round_3_tweets.json", "r") as infile:
         for tweet in infile:
             tweetData = loads(tweet)
             tweetData["softSentiment"] = get_tweet_sentiment(tweetData["text"], .01)
             tweetData["mediumSentiment"] = get_tweet_sentiment(tweetData["text"], .2)
             tweetData["harshSentiment"] = get_tweet_sentiment(tweetData["text"], .5)
+            tweetData["softSubjectivity"] = get_tweet_subjectivity(tweetData["text"], .1)
+            tweetData["mediumSubjectivity"] = get_tweet_subjectivity(tweetData["text"], .3)
+            tweetData["harshSubjectivity"] = get_tweet_subjectivity(tweetData["text"], .6)
             outfile.write(dumps(tweetData) + "\n")
