@@ -21,20 +21,34 @@ def clean_tweet(tweet):
     return ' '.join(re.sub("(@[A-Za-z0-9]+)|([^0-9A-Za-z \t])|(\\w+:\\/\\/\\S+)", " ", tweet).split())
 
 
-def get_tweet_sentiment(tweet):
+def get_tweet_sentiment(tweet, intensity):
     ''' 
     Utility function to classify sentiment of passed tweet 
     using textblob's sentiment method 
     '''
     # create TextBlob object of passed tweet text
     analysis = TextBlob(clean_tweet(tweet))
-    # set sentiment
-    if analysis.sentiment.polarity > .4:
+    # set polarity
+    if analysis.sentiment.polarity > intensity:
         return 'positive'
-    elif analysis.sentiment.polarity < -.4:
+    elif analysis.sentiment.polarity < (-1 * intensity):
         return 'negative'
     else:
         return 'neutral'
+
+
+def get_tweet_subjectivity(tweet, intensity):
+    ''' 
+    Utility function to classify subjectivity of passed tweet 
+    using textblob's sentiment method 
+    '''
+    # create TextBlob object of passed tweet text
+    analysis = TextBlob(clean_tweet(tweet))
+    # set subjectivity
+    if analysis.sentiment.subjectivity > intensity:
+        return 'subjective'
+    else:
+        return 'objective'
 
 
 useArgName = False
@@ -49,25 +63,33 @@ for argument in sys.argv:
     elif argument == "--sources":
         useArgName = True
     elif useArgName:
+        start = time()
         list_name, source_name, lean = argument.split(",")
         tweet_list = t.lists.show(
             slug=list_name, owner_screen_name=source_name)
         tweet_iter = t.lists.statuses(list_id=tweet_list["id"], count=200)
         for repeat in range(0, 200):
             with open(outname, "a") as file:
-                start = time()
                 last_id = 0
                 for tweet in tweet_iter:
                     if "created_at" in tweet:
                         last_id = tweet["id"]
-                        tweet["sentiment"] = get_tweet_sentiment(tweet["text"])
+                        tweet["softSentiment"] = get_tweet_sentiment(
+                            tweet["text"], .01)
+                        tweet["mediumSentiment"] = get_tweet_sentiment(
+                            tweet["text"], .2)
+                        tweet["harshSentiment"] = get_tweet_sentiment(
+                            tweet["text"], .5)
+                        tweet["softSubjectivity"] = get_tweet_subjectivity(
+                            tweet["text"], .1)
+                        tweet["mediumSubjectivity"] = get_tweet_subjectivity(
+                            tweet["text"], .3)
+                        tweet["harshSubjectivity"] = get_tweet_subjectivity(
+                            tweet["text"], .6)
                         tweet["lean"] = lean
                         reduced_tweet = {key: tweet[key]
-                                         for key in ["id", "text", "sentiment", "lean"]}
+                                         for key in ["id", "text", "softSentiment", "mediumSentiment", "harshSentiment", "softSubjectivity", "mediumSubjectivity", "harshSubjectivity", "lean"]}
                         file.write(dumps(reduced_tweet) + "\n")
-                    # if time() - start > 600:
-                    #     break
-                    # else:
                     print("read some tweet at ", str(time()),
                           "| elapsed time: ", str(time() - start))
                 if last_id == 0:
@@ -75,3 +97,4 @@ for argument in sys.argv:
                     break
                 tweet_iter = t.lists.statuses(
                     list_id=tweet_list["id"], count=200, max_id=last_id)
+        print("\nWrote ", outname, " to current directory")
