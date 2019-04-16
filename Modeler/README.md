@@ -29,7 +29,9 @@ The PATH_TO_TRAIN_FILE is where the .arff file will be written.
 The PATH_TO_TWEETS is the path to the .json file containing the tweets.
 
 Example command:
-`python3 dta.py --sentiment mediumSentiment --subjectivity mediumSubjectivity --outname 'tweet_vectors.arff' --source '../Trials/Round 3/round_3_tweets_alt.json'`
+```
+python3 dta.py --sentiment mediumSentiment --subjectivity mediumSubjectivity --outname 'tweet_vectors.arff' --source '../Trials/Round 3/round_3_tweets_alt.json'
+```
 
 ## Running the Java program
 
