@@ -4,6 +4,7 @@
     // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
     "version": "0.2.0",
     "configurations": [
+
         
         {
             "type": "java",
@@ -16,7 +17,25 @@
             "name": "Debug (Launch)-App<solution>",
             "request": "launch",
             "mainClass": "com.davidmccoy.solution.App",
-            "projectName": "solution"
+            "projectName": "solution",
+            "args": "--trainFile '../Trials/Round 3/round_3_tweets_alt.json' --modelFile 'sampleModel_SMO.model'"
+        },
+        {
+            "name": "Python: Current File (Integrated Terminal)",
+            "type": "python",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "args": [
+                "--sentiment",
+                "mediumSentiment",
+                "--subjectivity",
+                "mediumSubjectivity",
+                "--outname",
+                "'round_3_tweets_alt.arff'",
+                "--source",
+                "'../Trials/Round 3/round_3_tweets_alt.json'"
+            ]
         }
     ]
 }

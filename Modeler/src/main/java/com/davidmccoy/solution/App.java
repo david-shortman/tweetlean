@@ -2,41 +2,36 @@ package com.davidmccoy.solution;
 
 import java.io.BufferedReader;
 import java.io.FileReader;
-import java.io.PrintWriter;
-import java.util.List;
 import java.util.Map;
 import java.util.Random;
-import java.util.ArrayList;
-import java.util.Dictionary;
+import java.util.Arrays;
 import java.util.HashMap;
-import java.io.InputStreamReader;
 
 import weka.classifiers.Classifier;
 import weka.classifiers.Evaluation;
 import weka.classifiers.functions.SMO;
-import weka.core.Instance;
 import weka.core.Instances;
 import weka.filters.Filter;
-import weka.filters.unsupervised.attribute.Normalize;
 import weka.filters.unsupervised.attribute.Remove;
 
 import com.google.gson.*;
 
 /**
- * Hello world!
+ * The modeler
  */
 public final class App {
     private App() {
     }
 
     public static void buildClassifier(String trainFile, String modelFile) throws Exception {
-        // create J48
+        // Create SMO model
         Classifier cls = new SMO();
 
-        // train
+        // Set index of class
         Instances inst = new Instances(new BufferedReader(new FileReader(trainFile)));
         inst.setClassIndex(inst.numAttributes() - 1);
 
+        // Remove the id_str attribute for training purposes
         Remove remove = new Remove();
         remove.setAttributeIndicesArray(new int[] { 0 });
         remove.setInvertSelection(false);
@@ -46,22 +41,16 @@ public final class App {
 
         cls.buildClassifier(filtered);
 
-        // serialize model
         weka.core.SerializationHelper.write(modelFile, cls);
     }
 
-    public static void classify(String trainFile, String testFile, String modelFile) throws Exception {
-        // deserialize model
-        Classifier cls = (Classifier) weka.core.SerializationHelper.read(modelFile);
-        // train
+    public static void classify(String trainFile, String tweetsFile) throws Exception {
         Instances train = new Instances(new BufferedReader(new FileReader(trainFile)));
         train.setClassIndex(train.numAttributes() - 1);
 
         Map<String, String> tweets = new HashMap<String, String>();
 
-        int lineCount = 0;
-
-        try (BufferedReader br = new BufferedReader(new FileReader("round_3_tweets_alt.json"))) {
+        try (BufferedReader br = new BufferedReader(new FileReader(tweetsFile))) {
             String line;
             while ((line = br.readLine()) != null) {
                 JsonElement jelement = new JsonParser().parse(line);
@@ -69,14 +58,9 @@ public final class App {
                 String tweetId = jobject.get("id").getAsString();
                 String tweetText = jobject.get("text").getAsString();
                 tweets.put(tweetId, tweetText);
-                boolean containsTweet = tweets.containsKey(tweetId);
-                if (!containsTweet || tweetText == null) {
-                    break;
-                }
-                lineCount++;
             }
         }
-        
+
         Classifier crossClassifier = new SMO();
 
         Remove remove = new Remove();
@@ -120,7 +104,7 @@ public final class App {
                 String className = test.classAttribute().value(classifiedId);
                 if (className.compareTo("irrelevant") != 0) {
                     System.out.println(String.format("%s\t%s", test.get(j).stringValue(0), className));
-                    System.out.println(tweets.get(test.get(j).stringValue(0)));    
+                    System.out.println(tweets.get(test.get(j).stringValue(0)));
                 }
             }
         }
@@ -132,22 +116,37 @@ public final class App {
      * @param args The arguments of the program.
      */
     public static void main(String[] args) {
-        // try {
-        // Process process = Runtime.getRuntime().exec("venv/bin/python3 dta.py");
-
-        // int success = process.waitFor();
-        // if (success != 0) {
-        // throw new Exception("RIP my program");
-        // }
-        // } catch (Exception e) {
-        // System.out.println("Python script went kaboom");
-        // }
+        String trainFile = "tweets.arff";
+        String modelFile = "tweets_java_SMO.model";
+        String tweetFile = "tweets.json";
+        boolean getTrainFile = false;
+        boolean getModelFile = false;
+        boolean getTweetFile = false;
+        for (String arg : args) {
+            if (arg.compareTo("--trainFile") == 0) {
+                getTrainFile = true;
+            } else if (arg.compareTo("--modelFile") == 0) {
+                getModelFile = true;
+            } else if (arg.compareTo("--tweetFile") == 0) {
+                getTweetFile = true;
+            } else if (getTrainFile) {
+                trainFile = arg;
+                getTrainFile = false;
+            } else if (getModelFile) {
+                modelFile = arg;
+                getModelFile = false;
+            } else if (getTweetFile) {
+                tweetFile = arg;
+                getTweetFile = false;
+            }
+        }
+        ;
         try {
-            buildClassifier("round_3_tweets_alt_a.arff", "round_3_tweets_alt_a_java_SMO.model");
-            classify("round_3_tweets_alt_a.arff", "round_3_tweets_alt_a.arff", "round_3_tweets_alt_a_java_SMO.model");
+            buildClassifier(trainFile, modelFile);
+            classify(trainFile, tweetFile);
         } catch (Exception e) {
             System.out.println(e);
-            System.out.println("Damn, Daniel");
+            System.out.println("The model builder threw an exception");
         }
     }
 }

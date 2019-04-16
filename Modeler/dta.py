@@ -1,10 +1,11 @@
-from time import time
+from time import time, sleep
 from utils import *
 import numpy as np
 import gensim
 import json
 import re
-
+import sys
+from threading import Thread
 
 class DeepTextAnalyzer(object):
     def __init__(self, word2vec_model):
@@ -57,7 +58,7 @@ def clean_tweet(tweet):
     return ' '.join(re.sub("(@[A-Za-z0-9]+)|([^0-9A-Za-z \t])|(\\w+:\\/\\/\\S+)", " ", tweet).split())
 
 
-def load_tweets(fname):
+def load_tweets(fname, sentimentLevel, subjectivityLevel):
     tweets = []
     for line in open(fname):
         tweet = json.loads(line)
@@ -65,7 +66,7 @@ def load_tweets(fname):
         # if tweet["mediumSentiment"] != "neutral":
         #     label = tweet["lean"]
         label = "irrelevant"
-        if tweet["mediumSentiment"] != "neutral" and tweet["mediumSubjectivity"] != "objective" and "notre" not in tweet["text"]:
+        if tweet[sentimentLevel] != "neutral" and tweet[subjectivityLevel] != "objective" and "notre" not in str(tweet["text"]).lower():
             label = tweet["lean"]
         id_str = tweet["id"]
         text = tweet["text"]
@@ -75,6 +76,7 @@ def load_tweets(fname):
 
 def generate_arff_header(f):
     f.write('@relation Word2VecRelation\n\n')
+    f.write('@attribute id_str string\n')
     for i in range(300):
         f.write('@attribute feature%s numeric\n' % i)
     f.write('@attribute class { left, right, irrelevant }\n')
@@ -103,20 +105,45 @@ def w2v_vector(dta, text, label):
 
 
 if __name__ == '__main__':
-    model = w2v_load_model('GoogleNews-vectors-negative300.bin')
+    useArgName = False
+    useOutname = False
+    useSentiment = False
+    useSubjectivity = False
+    outname = "tweets.arff"
+    sentimentLevel = "softSentiment"
+    subjectivityLevel = "softSubjectivity"
+    for argument in sys.argv:
+        if useSentiment:
+            useSentiment = False
+            sentimentLevel = argument
+        elif argument == "--sentiment":
+            useSentiment = True
+        elif useSubjectivity:
+            useSubjectivity = False
+            subjectivityLevel = argument
+        elif argument == "--subjectivity":
+            useSubjectivity = True
+        elif useOutname:
+            useOutname = False
+            outname = argument
+        elif argument == "--outname":
+            useOutname = True
+        elif argument == "--source":
+            useArgName = True
+        elif useArgName:
+            tweetFile = str(argument).replace("'", "")
+            outputFile = str(outname).replace("'", "")
+            print("Loading word2vec model...")
+            model = w2v_load_model('GoogleNews-vectors-negative300.bin')
+            print("word2vec model loaded")
 
-    dta = DeepTextAnalyzer(model)
+            dta = DeepTextAnalyzer(model)
+            tweets = load_tweets(tweetFile, sentimentLevel, subjectivityLevel)
 
-    files = ['round_3_tweets_alt']
+            with open(outputFile, 'w') as f:
+                # generate the header
+                generate_arff_header(f)
 
-    for fname in files:
-        # 1. load tweets
-        tweets = load_tweets(fname + ".json")
-
-        # 2. generate ARFF file
-        with open(fname + "_a.arff", 'w') as f:
-            # generate the header
-            generate_arff_header(f)
-
-            # generate the data part
-            generate_arff_data(f, tweets, dta)
+                # generate the data part
+                generate_arff_data(f, tweets, dta)
+            print("Generated ", outputFile, " file")
