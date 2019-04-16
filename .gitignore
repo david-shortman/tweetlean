@@ -1,19 +1,11 @@
 
 .DS_Store
-nintendo_test/venv/*
-nintendo_test/target/*
-nintendo_test/GoogleNews-vectors-negative300.bin
-nintendo_test/__pycache__/*
-nintendo_test/.settings/*
 .vscode/*
-nintendo_test/.classpath
-nintendo_test/.project
-news_test/GoogleNews-vectors-negative300.bin
-Twitter scraper/__pycache__/config.cpython-37.pyc
-Twitter scraper/config.py
-Twitter scraper/config.py
+Classifier/GoogleNews-vectors-negative300.bin
+Scraper/__pycache__/config.cpython-37.pyc
+Scraper/config.py
 GoogleNews-vectors-negative300.bin
-news_test/.settings/org.eclipse.jdt.core.prefs
-news_test/__pycache__/utils.cpython-37.pyc
-news_test/venv/
-Twitter scraper/venv
+Classifier/.settings/org.eclipse.jdt.core.prefs
+Classifier/__pycache__/utils.cpython-37.pyc
+Classifier/venv/
+Scraper/venv
