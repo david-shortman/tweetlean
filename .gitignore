@@ -1,11 +1,11 @@
 
 .DS_Store
 .vscode/*
-Classifier/GoogleNews-vectors-negative300.bin
+Modeler/GoogleNews-vectors-negative300.bin
 Scraper/__pycache__/config.cpython-37.pyc
 Scraper/config.py
 GoogleNews-vectors-negative300.bin
-Classifier/.settings/org.eclipse.jdt.core.prefs
-Classifier/__pycache__/utils.cpython-37.pyc
-Classifier/venv/
+Modeler/.settings/org.eclipse.jdt.core.prefs
+Modeler/__pycache__/utils.cpython-37.pyc
+Modeler/venv/
 Scraper/venv
