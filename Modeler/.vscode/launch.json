@@ -18,7 +18,7 @@
             "request": "launch",
             "mainClass": "com.davidmccoy.solution.App",
             "projectName": "solution",
-            "args": "--trainFile '../Trials/Round 3/round_3_tweets_alt.json' --modelFile 'sampleModel_SMO.model'"
+            "args": "--trainFile 'tweet_vectors.arff' --modelFile 'tweets.model' --tweetFile '../Trials/Round 3/round_3_tweets_alt.json'"
         },
         {
             "name": "Python: Current File (Integrated Terminal)",

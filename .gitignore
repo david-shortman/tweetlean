@@ -9,3 +9,6 @@ Modeler/.settings/org.eclipse.jdt.core.prefs
 Modeler/__pycache__/utils.cpython-37.pyc
 Modeler/venv/
 Scraper/venv
+Classifier/venv
+Classifier/__pycache__
+Classifier/.settings/org.eclipse.jdt.core.prefs
