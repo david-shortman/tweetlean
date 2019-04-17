@@ -1,0 +1,47 @@
+Estimated accuracy: 94.46347031963471
+True positives: 0	False positives: 0	True negatives: 341	False negatives: 10
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1118286744351322112	right
+Lol amazing https://t.co/FZ4w0EnP8N
+True positives: 0	False positives: 0	True negatives: 340	False negatives: 11
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+True positives: 0	False positives: 0	True negatives: 332	False negatives: 19
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+True positives: 0	False positives: 1	True negatives: 336	False negatives: 14
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1118329538205843456	left
+Lol @JussieSmollett https://t.co/1pOoNOTk98
+True positives: 2	False positives: 0	True negatives: 337	False negatives: 11
+Precision: 1.000	Recall: 0.154	F1-score: 0.267
+1118140086036705282	left
+lol https://t.co/jqRokXB9wb via @TPM
+1118197002502836225	left
+lol https://t.co/NUVpht9jeR via @TPM
+True positives: 0	False positives: 0	True negatives: 343	False negatives: 7
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+True positives: 0	False positives: 0	True negatives: 340	False negatives: 10
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+True positives: 0	False positives: 2	True negatives: 342	False negatives: 6
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1118256607324975106	right
+Terrific news, congrats https://t.co/nQuBpvOPzm
+1118334401673408512	left
+Tots https://t.co/bg46Vm4KvI
+1118321641782751233	left
+KAG! https://t.co/7CicBX1lAG
+True positives: 1	False positives: 2	True negatives: 336	False negatives: 11
+Precision: 0.333	Recall: 0.083	F1-score: 0.133
+1118281218724913152	left
+lol https://t.co/BgSoSgwdwg
+1118330129598636032	right
+Amazing https://t.co/txBnsi7Rqr
+1118258921205108738	left
+Graham Keen obituary https://t.co/yEVcsowz5v
+1118142031224872961	left
+lol https://t.co/IzAmQnSiqG via @TPM
+True positives: 1	False positives: 0	True negatives: 340	False negatives: 9
+Precision: 1.000	Recall: 0.100	F1-score: 0.182
+1118277863126519808	left
+Good —&gt; https://t.co/c6cDaSr7sY
+1118322038840725506	right
+Amazing! 🙏 https://t.co/pi0d7xYn8W

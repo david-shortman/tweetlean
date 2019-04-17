@@ -1,0 +1,922 @@
+Estimated accuracy: 59.58414554905783
+True positives: 12	False positives: 18	True negatives: 93	False negatives: 31
+Precision: 0.400	Recall: 0.279	F1-score: 0.329
+1118224460509794305	left
+(This was from the Dem primary in Buttigieg's '15 mayoral reelection bid. Overall, he won the primary and general easily.)
+1118239831715241984	left
+RT @sorendayton: This is big. https://t.co/4V8kPmV43j
+1118245619079032834	left
+RT @laurenpgiles: OMG. I died laughing. https://t.co/6Nddf1PAkS
+1117874958699515915	left
+RT @jdelreal: Make sure to revisit all of @BrentNYT's crucial Pulitzer Prize-winning work on the uncomfortable truths about race in America…
+1118132349022216194	right
+In the context of a presidential election year, gotta figure Moore will likely win this race. https://t.co/gqhjwfC9ig
+1118232016930201603	left
+RT @mollywidstrom: this is amazing https://t.co/RM1aPpKsn1
+1118246409667530752	right
+RT @OldHossRadbourn: Surprise! Old Hoss is back, baby https://t.co/jNP4QPKoOv
+1118142345499828228	right
+Very much agree with Howard Wolfson: “People underestimate the possibility of [Bernie Sanders] becoming the nominee… https://t.co/cax2y1ffLu
+1117967337863380992	left
+Interesting the states that are deep blue on this map, yet deep red politically. https://t.co/FkDIUkojSA
+1118192157851115520	right
+RT @AutumnDPJohnson: Pete Buttigieg’s obsession with Mike Pence is unhealthy and honestly disturbing. https://t.co/F2IRET3SXc
+1118150597880971264	right
+“Tragic event in Paris” always seems to garner a *lot* more US press coverage than tragic event in any other foreig… https://t.co/7WWilydmrr
+1117859902909603843	left
+Informative thread. https://t.co/mRrW06nL5d
+1118256607324975106	left
+Terrific news, congrats https://t.co/nQuBpvOPzm
+1118204013395181568	right
+Oh dear https://t.co/wWiI7YpIOM
+1118211405260390401	left
+RT @BrianHance: This is good. https://t.co/bjCosL7zrd
+1118252885236690945	left
+RT @StewieRN: She is known to be reckless with her cigarette butts......🤓 https://t.co/UCuMwhGein
+1118214236134694914	left
+best review so far https://t.co/DB8TiJJLSk https://t.co/FEUb1TsSJy
+1117999153349648384	left
+Jackie Robinson is a legend &amp; a hero for using baseball to change America. But he was also a damn good ballplayer,… https://t.co/n6SGnBEPnh
+1117963890380427264	left
+this is typical of housing decisions but that just makes it worse: needed housing blocked by self-interested homeow… https://t.co/ZAZUU31kJo
+1118255747228241921	left
+RT @dougducey: This is a victory for common sense. Arizonans no longer need 1000 hours of training to simply blow dry hair. Thank you @Mich…
+1117994500368941056	right
+That Jon Robin Baitz letter is so bad holy shit.
+1118164090340294657	right
+RT @pbump: It was interesting to watch Bernie Sanders easily sidestep Fox News anchors' efforts to trip him up -- and fascinating to see ho…
+1118001081579999233	right
+Retasking to Queen
+1117928234702839810	left
+This is the only part that I find remotely interesting, and solely for the humor. I don't share many of my fellow c… https://t.co/eYLVfwdsws
+1118239494845685760	left
+RT @rrmndr: This. Is. AMAZING. https://t.co/VvY5WyzSZl
+1118216209256853505	left
+RT @clintisawesome: This thread: I started with a smile and was quickly laughing out loud at... I don't want to ruin it, just read it. http…
+1118177748227428354	left
+which i could triple highlight this. if your political coverage sounds like one of those pre-super bowl packages yo… https://t.co/52tRzBwc9N
+1118220836517941249	left
+And much more! Subscribe! https://t.co/jz0E7YN1u2 https://t.co/mdA0hFI6j8
+1118235307923726336	right
+RT @LukeDausend: Beautiful usage of this here Twitter https://t.co/Jka1xXCyN2
+1118221024535957504	left
+RT @sylamore1: Oh, this is lovely. Read thread, pls. https://t.co/glsWc6wZQq
+1118126364878675969	right
+Boy am I glad Samantha Bee ran around saying Glenn is a Good Boy Now https://t.co/lbCPseTyNC
+1118213111620804609	left
+RT @EndSim: This thread is a good thread. You should read this thread if you like good threads. #thread https://t.co/Fepeup4HTg
+1117892826983829504	left
+I think I’ll pass on moving to the snowy, frozen wasteland.  https://t.co/nhIw8UvgmF
+1117977301499641857	left
+RT @katzish: "Measles virus is so infectious that if an unvaccinated person walks through a room up to two hours after someone with measles…
+1118164979994251272	left
+Civically illiterate nonsense. https://t.co/aEyNE7c0oJ
+1117962381307543552	left
+"Democrats and the left, including the media, have suffered one crushing blow after another." https://t.co/Zk13sW93Ul
+1118219445116243968	left
+RT @TheWeirdTeacher: This is the greatest thread in twitter history https://t.co/97gMUybIvy
+1117935197989818368	left
+This assumes @BretBaier was asking in bad faith. He wasn’t. https://t.co/70rwzbBFNM
+1117881751206936576	left
+apparently, unwanted hugging works. hope for creepy old men everywhere.  https://t.co/BmDAAm28Y2
+1118222661497364483	left
+RT @PramilaJayapal: What we will also never forget, @realDonaldTrump, is your willfully racist and vile rhetoric that has endangered not on…
+1118222554815238144	left
+RT @MarissaOsman: iconic https://t.co/WLqOZ6rBb2
+True positives: 11	False positives: 17	True negatives: 103	False negatives: 23
+Precision: 0.393	Recall: 0.324	F1-score: 0.355
+1118245626586771456	left
+RT @___wait4it___: This satire is amazing. I laughed out loud several times 👏👏👏 https://t.co/mpUqAdppch
+1117932183233204224	left
+Good news and suggests the firefighters did absolutely the best that could have possibly been done https://t.co/aQAxl0F1si
+1118211484184715264	right
+Game, set, match @MichaelRStrain https://t.co/CbN0xJHEJL
+1118219369371328513	left
+RT @EastsideRJ: Totally hilarious and you’ll laugh all the way through until you realize it’s not much stranger than the *actual* conspirac…
+1117934373108686848	left
+It’s not like these women aren’t making it easier or anything https://t.co/CDdXHriLgs
+1118026095733936128	left
+HAM: Surveilling Americans is indeed a very large and scary deal... And it remains one now just as it was then.
+
+FI… https://t.co/ogbgwHF4MM
+1118094972241285120	right
+Thank you @NAPW for an important and empowering event. We will not go back! https://t.co/8uysCPIUZo
+1118181046112141312	left
+Old angry white guy appeals to some fans of other old angry white guy
+1118113640660570112	left
+Taking too long, human. https://t.co/wcNC4tM9Gt
+1118116616498184192	left
+RT @mschmitt9: @nycsouthpaw I've been wondering for weeks where Barr's good "reputation" comes from. Evidently,  looking respectable, going…
+1118224199519281152	left
+The good news is that there's a general downward trend in Americans who believe women are not emotionally suited fo… https://t.co/GA8fq9TUey
+1118210495322972160	right
+Spot what's historic about this game https://t.co/vI3Yv6oWH8
+1117937102359076864	left
+The American people admire your efforts and wish you well. https://t.co/6qFj65WVmd
+1118212984898301953	left
+RT @dbgill: Dark humor for these dark times. https://t.co/YPkfKMLFDl
+1118226697013399555	right
+Not a feature. https://t.co/JzW1MDhTvI
+1118216667258028039	left
+RT @redtimmy: As always, Oliver Willis is brilliant. https://t.co/BzhBCATeZO
+1118223729153191938	left
+RT @mattyglesias: Some larger shifts in partisan alignment mean this slice of the electorate is a bigger share of the party in 2020 than it…
+1118227922051981317	left
+If you're interested in, or confused about, Modern Monetary Theory is, this @dylanmatt explainer is excellent: https://t.co/e15J5xqn2P
+1118019043414253568	right
+RT @Blazingcatfur: Pakistani in France two months arrested for vandalizing Basilica of Saint-Denis https://t.co/Fvc4KL6Cuf https://t.co/Vi4…
+1117937040325263360	left
+Good for Fox News showing they are willing to give the Democrats a fair hearing in a forum.
+1118096777205280768	left
+Did she give you the Easter ravioli recipe? It is a closely guarded Yinzer secret. https://t.co/D03Fy66Uvx
+1118145061684940802	left
+RT @RayGoldfield: @SethAMandel She says while backing an actual authoritarian who would love to wipe out Jewish culture over in the UK.
+1118136327181078529	right
+Subscribe to FANFIC THE NEWS and get funny like this delivered right to you https://t.co/TgUfhkrC1s
+1118220941643980803	right
+*policy reporters https://t.co/AD1fDAtRub
+1118148783852937216	left
+RT @buzzbrockway: Abrams received, and still receives, voluminous and amazingly positive coverage. Still somehow coverage of her is "incomp…
+1117948849568538625	right
+Before @GovBillWeld won a huge upset win as Governor of Mass, he was a President Reagan appointed US Attorney who b… https://t.co/JHGUk7BabT
+1118227096600489987	left
+RT @ScottJenningsKY: Yes, endorsing impeachment and Medicare for All and banning the other party’s hats certainly sounds moderate to me. ht…
+1118192852029313024	right
+honest q for @jack: how many of these are the AI just flagging anyone using "learn to c***"? https://t.co/4xyER7YuxH
+1118249534981910528	left
+I’m surprised there are not more angry attacks on dog owners. People just let their dogs s*it anywhere. This is not… https://t.co/KKm404T6x4
+1118216612224602114	left
+RT @AndDube: So good [she said, cackling] https://t.co/hvmJ6EOqJv
+1118189567696236546	right
+The “fighter” lane is really crowded in the Democratic primary right now. The “hope” lane is wide open. That’s part… https://t.co/XYLBMFNMma
+1118221702981353474	left
+OMG this is hysterical https://t.co/WD636ULE04
+1118120230709075968	left
+RT @gaywonk: MSNBC, for no discernible reason, is helping a white nationalist reach millions of new recruits: https://t.co/CRehDV1J2O
+1118160037459968000	left
+RT @TimothyNoah1: Key principle of profile-writing: Whenever possible, talk to mom. Mothers possess that perfect combination of knowing the…
+1117957314403639296	left
+It was the best of (ex) presidents. It was the worst of (current) presidents. https://t.co/pNync3n4pg
+1118138402480840704	right
+The Threat of Nuclear War Is Still With Us -  https://t.co/PZ9g4If4o2
+1118186771895001088	left
+RT @briebriejoy: Not sure whether my boss knows who Ben is, but as per my original tweet, Ben shouldn't be afraid to engage with @NathanJRo…
+1118183524790616064	right
+RT @benshapiro: Wonderful, important cause. Just donated. Thanks for tweeting this, @yashar! https://t.co/jHldWy5Dul
+1118211220539084800	left
+RT @RachelATC: This thread is hilarious! https://t.co/q2FJ1r1Pzq
+1118243878316978176	left
+Much appreciated, Matt! Y’all can watch the whole sometimes serious, sometimes silly discussion here:… https://t.co/6bKnSOAIfO
+True positives: 19	False positives: 21	True negatives: 93	False negatives: 21
+Precision: 0.475	Recall: 0.475	F1-score: 0.475
+1118177816355459072	right
+@GovBillWeld Mostly Trump demeanor/temperament stuff. Notable: In announcement video, Weld does not highlight any policy differences.  3/4
+1118199695858438144	left
+RT @Heminator: In all seriousness, it was very good of Bernie Sanders to go on Fox and I respect him more for doing it.
+1117936719926579200	left
+But it is anti-Muslim to be critical of a left wing anti-Semitic Congresswoman from Minnesota who minimized what ha… https://t.co/fLC0QSoMO8
+1118161933432229889	left
+RT @kathrynw5: "Measles virus is so infectious that if an unvaccinated person walks through a room up to two hours after someone with measl…
+1118176170057531397	right
+This is going to be important: Democratic primary delegation rules. Page 14, Rule 14.https://t.co/qec5jNARqD
+1118159509044781057	left
+My pleasure. I've been a fan for, uh, decades. Oh boy, that seems long. https://t.co/e9148RF8mL
+1118175856021647362	left
+There were a lot of things people didn't understand in the 12th &amp; 13th centuries, but they knew that wood burns &amp; s… https://t.co/78NeVoA9rD
+1118031517425360904	left
+RT @cwarzel: Twitter fixes it after — huge surprise — a whole bunch of vigilant journalists like @JaneLytv make a lot of noise about it and…
+1118142655035334656	left
+RT @JohnEkdahl: This is hilarious https://t.co/gTfarm21Pj
+1118235525725466624	left
+The great @ENBrown went to a conference on socialism and came away wondering: Are socialists and libertarians more… https://t.co/8y6shrfdVZ
+1117894231979220992	left
+Reuters reporting (again hearing this via ABC livescast) one firefighter has been seriously injured, they didn't me… https://t.co/HJJlekHX2B
+1118170022369800193	left
+RT @RonRadosh: Sadly, Matt Lewis is right. Unless Dems move away from their leftwards lurch, Trump will win:
+https://t.co/09QeZqakPm
+1118231869882019840	left
+RT @MagistraGoetz: This is such a gripping story! https://t.co/ilXn3NAe35
+1118201495067906048	right
+got to be a record, yes? https://t.co/K6ZRQlB4Ve
+1118181371569160192	left
+RT @AOC: GOP’s getting scared that up close, their constituents will realize I’m fighting harder for their healthcare than their own Reps 🙂…
+1117956356806447105	left
+RT @srl: House Republicans are upset Democrats are investigating voter suppression https://t.co/xVJ6p1HFGP
+1118120849381494785	left
+Cable news is overall useless and not journalism it's just that Fox is the worst of it, not that the others are way better
+1117962822091042819	right
+same https://t.co/6w7VQIUexz
+1118233111702192133	left
+The women are more likely to talk about the "fight" while men are more likely to talk about "hope." I'll say it aga… https://t.co/xCDvfo07vx
+1118139368131190786	right
+I guess to me the question is whether is the permanent collapse of US global leadership should count as a cost or a… https://t.co/s99IwFjicO
+1118215201692815361	left
+RT @brooklyngohard: This would be a dope graphic novel 🤣🤣🤣🤣🤣 https://t.co/k72qbZKsQ2
+1117859016649138178	left
+RT @Dorothy410berry: it's much much much easier and faster to destroy things than to build them is a thing I think about a lot these days
+1118152244820611072	right
+Today would be a good day for @realDonaldTrump to release his tax returns.
+1117874671502774272	left
+RT @darrensands: Some news from me: Kirsten Gillibrand is supporting a new national platform by leading policy experts to be released tomor…
+1118241094234513409	left
+My problem w where GOT has arrived at is that I just don't find the White Walkers interesting or compelling in any… https://t.co/D0gNE33pjE
+1118023235721924608	left
+Jesus wants a casual fandom and we're a bunch of cosplayers who write our own fanfic.
+1118234274925371392	left
+RT @_celia_bedelia_: The cool thing is that Elizabeth Warren recently announced a really amazing policy for this very issue! I will link it…
+1118120618187091968	left
+I’m looking forward to interviewing Jared on the pod later today, about his great new book. https://t.co/6Gd7NOCOB9
+1118195170175004673	right
+White House Talking to Candidates to Replace Cain, Moore for Fed  https://t.co/p06qIsHV5L
+1117981513327333376	left
+A real president speaks. https://t.co/lTiZssE5wU
+1117999855450804230	left
+RT @louisvirtel: @jonlovett So unlike the screenwriter of Stonewall to mischaracterize a sea change moment
+1118172747815890944	left
+Adding to the thread. I mean it’s just not humanly possible to know less than AOC knows https://t.co/SDlmAjASTn
+1118142031224872961	left
+lol https://t.co/IzAmQnSiqG via @TPM
+1117991044774154240	left
+I mean he could have even donated to the DSA! Anyway, I don't find it disqualifying, just odd in the way that I sus… https://t.co/3EdtfE8E57
+1118237216935940097	left
+Pelosi admires Ocasio-Cortez's passion. https://t.co/B9mHRC7Xoi
+1118213611808350209	left
+The last Dem to win the nomination without a majority of the black vote was Michael Dukakis in 1988, when Jesse Jac… https://t.co/cMP1O4yWEw
+1118097043321286659	left
+RT @MarcACaputo: “We are in a hot mess with campaign and client because someone leaked footage...”
+
+https://t.co/DokTI4OCQn
+1117943926911115265	left
+All the best to you guys. Mayor Pete is one impressive guy. Great to see him running. https://t.co/lGaXY0BxiM
+1118147399871021056	right
+RT @ddkochel: Wow. @SteveKingIA is running a deficit spending campaign. Raised $61k, spent $69k. Has less than $20k on hand. Incredible wea…
+1117958977571180546	left
+RT @RepJayapal: Heartbroken by this devastating loss of a gorgeous, historically &amp; religiously meaningful place of worship. I loved being t…
+1118235221734899718	left
+RT @ltrandazzo: Super important thread. https://t.co/aItMcQnUL7
+1117959013830758401	left
+Who knows of a good, kid-friendly place to go gold panning for a few hours, where you get a bit of instruction and… https://t.co/DVHlFjsGQq
+1118238372894527489	right
+RT @RepKatiePorter: Totally flattered that I was featured on @LateNightSeth! Consumer protection is no joke, but you managed to make it fun…
+1118235243100684290	left
+RT @DavidZizmor: Now THIS is some good satire. https://t.co/5A9gybBLs1
+1118237343742332929	left
+Turns out that it was racism and not the mysterious influence of heavy metal all along. https://t.co/Ny1CkkDIOc
+1118188509561597952	left
+Beautiful piece. @RachelDonadio is daughter of my favorite professor at @Middlebury. Her work is amazing. https://t.co/Z71ZvFZSxs
+1117970506312048640	left
+I will never understand why people find this guy compelling.
+1118245862575046657	left
+Narrator: It was neither irresponsible nor embarrassing and the attempt to turn a disagreement with a humorless com… https://t.co/nlNzsonVmC
+1118235213103026178	left
+RT @GwailoMD: He literally fanfics the news. Hilarious! https://t.co/xHWKSKps9b
+True positives: 15	False positives: 14	True negatives: 104	False negatives: 21
+Precision: 0.517	Recall: 0.417	F1-score: 0.462
+1117956230767681536	left
+RT @jbouie: i was just saying to someone that the most obvious use case to for stuff like Beyond Meat is fast food which already uses low q…
+1118181500678234113	left
+It’s interesting to see who donates to charity and who doesn’t but I’m more interested in who is using their positi… https://t.co/5OjTZNf40X
+1118222456601419776	left
+RT @jesserker: *chef's kiss* https://t.co/MhKHC9pYvq
+1118173871759396864	left
+Better a martyr than a nominee. https://t.co/pApGVBqdUB
+1118225374859677697	left
+RT @rhythmicalexile: I laughed pretty damn hard at this, then followed this guy, AND subscribed to his newsletter. This thread is hilarious…
+1118235790478401536	right
+RT @johncardillo: A Firefighter searching the building. Not a conspiracy. 
+
+His protective gear, helmet, and face mask are all consistent w…
+1118207477487734785	left
+RT @solitarykitsch: Lol...this is brilliant. https://t.co/HkXi2sRm8i
+1118241113557676032	left
+Pete Buttigieg, like Barack Obama, attracts a certain type of upper income, highly educated white voter who conside… https://t.co/gfje4ZGUMu
+1118167648192401408	left
+My friend @mkhammer's story of overcoming the loss of her husband is powerful and inspirational. I recently asked h… https://t.co/9xwbsTTmXG
+1118198619369291778	left
+This is not a controversial statement. She’s right. https://t.co/T7p0hC1YoK
+1118227949789024257	left
+Shots fired. https://t.co/PaT4laFHgm
+1118213589603581953	left
+RT @Timodc: The one part of this I have to agree with is rehashing the stolen emails. The big media outlets did more promotion for the Russ…
+1118173960112345088	right
+It's entirely fair to dig into what she actually believes about the 9/11 attacks, given her track record of stateme… https://t.co/VTycvugfKQ
+1117883009833811968	right
+Probably the most important building in France and everyone was too cheap to maintain it? 
+https://t.co/zBGjmWKShe https://t.co/Rx28OreE2F
+1118232033472413696	left
+RT @bigwilligurl: He wins the inter web today! 👏🏽👏🏽 https://t.co/Z8Uj0HLV8Z
+1118239463296110592	left
+RT @elizabethkozup: Y'all. this is what real news looks like. https://t.co/uUlti3jYTv
+1118233397288165378	left
+RT @jayrosen_nyu: A sentence about Facebook and news that I want you to read and ponder. "Supporting high-quality outlets would inevitably…
+1118211203585794048	left
+RT @soopervillain: This is so beautiful https://t.co/et22KuBOUG
+1117868126232645632	left
+RT @GabbyOrr_: Did a deep dive on Trump’s golf outings with @dlippman. Lots of fun anecdotes if you’re sad The Masters are over and need a…
+1118217321858981889	left
+RT @nicolejames: Is there a Pulitzer for tweets??
+
+Read this thread, it is HYSTERICAL. @Owillis kills it again https://t.co/XVA3UPYPSM
+1118181764093157379	left
+The Islamophobic demagoguery from Trump and the broader conservative movement is shameful but people eager to comba… https://t.co/se1XCWJixd
+1118237662597533696	left
+sorry queenie but real world leaders over bs fire fighting advice https://t.co/SUujXPtJJb
+1118222439945732097	left
+RT @lindsyserrano: This thread is my favorite novel of 2019 https://t.co/g9onbqxxUc
+1118185063445880833	left
+RT @jmartNYT: NEW:  Establishment Dems are growing increasingly nervous about the BERNIE threat - and a messy convention
+
+Why?
+
+-His bottom…
+1117970897409908737	right
+New Morning Consult weekly Dem poll is out:
+
+Joe Biden 31% (-1 from last week)
+Bernie Sanders 23% (--)
+Kamala Harri… https://t.co/2EKp7OJG4P
+1118245525525020673	left
+RT @susikabusi: Hilarious 😂👇🏽👇🏽👇🏽 https://t.co/0uB45RDEic
+1118176895672049664	right
+RT @billmckibben: Bank of England issues stark new warning about $20 trillion in "stranded assets" from "unburnable carbon." Really is time…
+1118214903976927232	right
+Every season begins with the protagonist first learning that Lincoln has been assassinated, and each one ends with… https://t.co/7yjD5N3bVd
+1117968801914609664	left
+this is a relatively friendly review of shen bapiro’s new book and just reading this description makes me feel exha… https://t.co/OKNGrfaVI8
+1118129624750465024	left
+RT @nataliesurely: John Quincy Adams, after becoming increasingly radicalized against expansionist war throughout his life, dropped dead ri…
+1118198295103463424	left
+I feel like this view has quickly become countercultural https://t.co/DYNGxrO3Rk
+1117958936676700161	left
+RT @thenation: "And for the first time in his presidency I’m grateful to Mr. Trump—with his executive orders he’s buoyed our spirits about…
+1118109782353829888	right
+Trump 2020 Presidential Campaign: 30 Million Reasons He Will (Probably) Win Reelection https://t.co/SatQNryznT
+1118159151732019201	left
+RT @joshscampbell: “It was technically impossible, undoable &amp; most of all would have been utterly useless,” a French fire chief said in res…
+1117935651612176385	left
+RT @brendanmdunn: Strong language from the Times.  "To a large degree, the gap between perception and reality on the tax cuts appears to fl…
+1117873596595150850	right
+RT @Inaki_Gil: Ave Maria https://t.co/lb6Y5XV05a
+1118109479621545984	left
+RT @JavsPena: Enjoyed this episode from @mattklewis. https://t.co/ojw13Dwr8L
+1117970767981887488	right
+The prefect nominee is @CPLiebau. The @SenateGOP would welcome a former managing editor of Harvard Law Review and c… https://t.co/VtwYtgzJBB
+True positives: 13	False positives: 21	True negatives: 105	False negatives: 15
+Precision: 0.382	Recall: 0.464	F1-score: 0.419
+1118243413676240896	right
+4 key principles for #dataprivacy legislation that protects you &amp; promotes innovation.
+✔️We need one national stand… https://t.co/qymfn1DwG7
+1118218747255427073	right
+Paul Giamatti as Greeley, Jason Clarke as Grant, Andre Holland as Douglass https://t.co/WhewBWgzYT
+1118228651747704832	left
+RT @prenderghost: actively listening to someone in Skull and Bones https://t.co/sTO1IIAf0h
+1118128545228783616	left
+ICYMI, @jackbutler4815 done good. https://t.co/zk3GJCQahc
+1118200631334973440	left
+[i have the dumbest newsletter with stories like this and you should subscribe https://t.co/Pu5AFm5zdx]
+1117976331499769857	left
+This is propaganda in service of the most radical, dangerous proposal of any in the Democratic field. https://t.co/KzaI1TOBeZ
+1118126144526651394	left
+RT @soledadobrien: She apologizes to the audience because the evicted young woman—obviously upset—says ‘pissed’ but doesn’t apologize for h…
+1118252032341622785	left
+I’m shocked, shocked I tell you that convicted felon Oliver North is caught double dipping. @NRA has always been ab… https://t.co/5MvncHSeyp
+1118155096477655040	left
+msm's favorite storyline is "democrats are panicking/in disarray." doesnt help when you really do panic and go to t… https://t.co/yDvUHhDHbw
+1118192676791255041	left
+RT @chadfelixg: Omg why are you so obsessed. https://t.co/k9wQbf7Lp3
+1118164250655174657	left
+yeah i think this is a bad argument as well. no bigger critic of dem messaging than me but our nominees have also w… https://t.co/JKZ6jmoyqk
+1118095405609291776	left
+RT @jbarro: this is a smart local angle on this story that would be good to see in lots of papers https://t.co/Q2xdqx3p1E
+1118174256276410370	left
+The fact-checker buyouts if Trump loses in 2020 better give these folks a decent severance if they’re gonna be out… https://t.co/mX33sUmni9
+1117893202751582209	left
+RT @MarcusSmithKTLA: So sad... I was just at #NotreDame yesterday for #PalmSunday. I can’t believe I saw this magnificent piece of history…
+1117938141367762947	left
+Dismayed no one got the pun. https://t.co/eBtgF3sChO
+1117869978655477760	right
+My FULL video/podcast w/ @mkhammer is now live! Don't miss this wide-ranging discussion about humor, having it all,… https://t.co/N6I5bNSbuZ
+1118167432110252032	left
+Wow that’s really thoughtful Anderson https://t.co/fmVCSfJRod
+1118191781680697344	left
+Funny how that happens https://t.co/G0jd2U0UMh
+1118106331167092736	right
+RT @PhilForLeader: We’re happy our efforts are gaining traction in the media, however Guido appear to have mistaken us for a ‘silly’ accoun…
+1117950411808198657	left
+RT @costareports: "He’s jumping in a somewhat chilly pool that could get warmer in the coming months if the president is vulnerable.” https…
+1118225277186904066	right
+@mattklewis @mkhammer Wonderful. Thank you.
+1118118954428444672	left
+RT @witchyqueer: *to the tune of eleanor rigby*
+
+🎶jeremy bentham,
+lives in a cupboard and wishes to always be seen
+his corpse has turned gr…
+1118174653070151680	left
+RT @praddenkeefe: This conversation with @chrislhayes about #SayNothing is one of the best &amp; most penetrating that I've had about the book.…
+1118207815405985793	left
+What are the motivations? 1) A lot of mainstream Dems just don't like the guy, in large part because of 2016; 2) A… https://t.co/f8Yd3UJcSl
+1117999717206519808	left
+This is actually happening. https://t.co/2wGH3kjfI1
+1118149630456418304	left
+So much good stuff in here. Too much to quote. Read the whole thing, as they say.
+https://t.co/sfwfhMi0tT
+1118167369640181760	left
+i think pete's too smartypants at times, beto's not deep enough, kamala not loose enough, liz too wonky, kirsten is… https://t.co/QUmpQci5B8
+1118212442511876097	right
+Happy Spaniel https://t.co/gP6I4l0oHR
+1118095193603964929	left
+RT @AwwwwCats: "Feeling cute now, might murder you later, idk." https://t.co/u5rVwTk4o8
+1118197038531923974	left
+oh https://t.co/rVLlPryHbt via @TPM
+1117881892034887680	right
+RT @PresidentRuvi: Our hearts are with the people of #France and the legends of @notredameparis, real and fictional, and we pray it will st…
+1118155023849017345	left
+So weird to watch Crazy Bernie on @FoxNews. Not surprisingly, @BretBaier and the “audience” was so smiley and nice.… https://t.co/MsOz4iMVNi
+1118208335537426432	left
+RT @cFidd: "PerryUndem’s data suggests that the Kavanaugh hearing made Republican men more sexist and less likely to believe women who say…
+1117879483636142084	left
+Regarding relics like the crown of thorns, I'm highly skeptical of them.  What makes the crown unique among all the… https://t.co/df8MBc0amx
+1118184023300374528	left
+RT @ManInTheHoody: he inspired someone to sent bombs in the mail
+he inspired someone to shoot up a synagogue
+he inspired someone to shoot u…
+1118252950256635904	left
+He doesn’t understand his platform. Or what accessories don’t look laughable on a 42 yo CEO. https://t.co/wrPctmPHsl
+1118153489769803776	left
+RT @WajahatAli: Trump has a way about Russia that is very, very bad for our country. He doesn't understand real life because he still think…
+1118247294254510080	left
+I am sure that Sacramento has its down/grim sides, and saw some of that, but great food, walker/biker paradise, fun… https://t.co/jZWAdKEQVx
+1117982238937944064	left
+RT @mattduss: Look at this vile grifter actively trying to incite a religious war. https://t.co/l1MTHnVj4D
+1118218443411451905	left
+RT @TownhallReview: .@hughhewitt on "First: Sandra Day O'Connor"--"A wonderful life, wonderfully told ... Come for the Supreme Court drama…
+1117948413931335680	left
+RT @IDoTheThinking: Urban Displacement Project analyzes SB 50 and notes that  SB 50 will increase capacity for inclusionary affordable hous…
+True positives: 12	False positives: 12	True negatives: 103	False negatives: 27
+Precision: 0.500	Recall: 0.308	F1-score: 0.381
+1118219293156618242	left
+RT @mcnamee_kevin: Oliver is really fucking good at this. https://t.co/AOwYEX6PZW
+1118126934653853697	right
+I'll take a goofy local broadcast over an hour of cable blather any day https://t.co/hMyhFvV2iB
+1117891575458099200	left
+RT @yashar: Congratulations to the fabulous @susannecraig, @DavidBarstow, and @russbuettner on their well-deserved #Pulitzer for their exte…
+1118192758257098752	left
+I’ve been listening to @warrenolney1 and @ToThePoint_KCRW since high school. Can’t tell you how excited I am to joi… https://t.co/xoGE6VUlG9
+1117931204467134464	left
+&lt;fingers crossed&gt; https://t.co/EGEVspFPIm
+1118139788513742849	right
+From @JVLast: "There’s a corollary to Longwell’s piece that is worth exploring: Not only do I think Sanders has a v… https://t.co/taGtug87Py
+1118223844765044736	left
+RT @EricBoehlert: good thread....reminder that under @deanbaquet, who fired NYT public editor, the paper operates under a strict policy of…
+1117955028604596224	left
+Devastating. https://t.co/QqpwniWD5j
+1118242445043601409	left
+I love #GameofThrones but holy shit, they still haven’t learned to just have characters say things like, “It’s been… https://t.co/eh4nC2GHA5
+1118204223169150977	right
+RT @postsbybrandon: Roy Moore expressing interest in running for senate in Alabama again. Gavin Clarkson running for senate in New Mexico..…
+1117957156748181505	left
+RT @brianjameswalsh: This is really awful. Our country is better than this. And not included in the headline - their 12 year old who is a U…
+1117865271316897792	left
+RT @JessicaTaylor: Wow, that is really bad https://t.co/zl7eCTFTi5
+1118168717203050497	left
+I've been blessed to know MKH for about a dozen years. She's a truly inspirational person. You can listen to our fu… https://t.co/bUP6dsow7y
+1118239021157748739	left
+sigh. https://t.co/UpDAzNNlW3
+1118189058528878594	right
+Trout, in 229 career plate appearances with a man on third and less than 2 out: .466/.493/.932 with 25 IBB, 45 SF.
+1118140938558242816	left
+its one of obama's deep state dirigibles, obviously. hail hydra. https://t.co/stMe1iBFkn
+1118179371485814784	right
+Worth noting that historically lower-income people give a higher percentage of both their income and their time to… https://t.co/otnO5TnXh3
+1117933408196362240	right
+RT @micsolana: Opinions from the NYT today: 
+
+FB is bad (privacy)
+FB is bad (privacy) 
+A zanier FB is bad (privacy)
+All tax returns should…
+1118240739882885121	right
+RT @WilsonWPA: WATCH: Ted Cruz Asks Twitter Executive if Mother Theresa is Hate Speech https://t.co/Wu3E5Aqq3a via @scrowder
+1118188401868648449	left
+A collaborative process that took community input seriously, for example, would have helped him build a stronger an… https://t.co/wrNxZbtx1I
+1118211275375423497	left
+RT @aleiasmoon: chuckled, blackly.    Brilliant, blackishly https://t.co/PS1vJ2Q1v8
+1118233822309552128	left
+RT @Sifill_LDF: I’ll admit this made me ‘good and mad’ this morning. But thank you ⁦@rtraister⁩ for writing this. So important.  https://t.…
+1118117849493536768	right
+Contempt https://t.co/OGu99sYdOv
+1118214885765275653	left
+RT @ec_schneider: Q1 FEC find ---&gt; Weezer singer Rivers Cuomo gave $1,000 to @AndrewYang.
+1118221007830048768	left
+RT @moniquita1020: This....is magnificent. https://t.co/OoqqsX5gG1
+1118222471705055234	left
+RT @phattyassid: this is some funny funny shit.  note for you #maga idiots.: this is satire. https://t.co/RLUFjzM0D4
+1118035493021732864	left
+RT @MSNBC: In 1989, AG Barr refused to release a DOJ legal opinion, choosing to release a summary report instead. It was later revealed tha…
+1117951274543190017	left
+There’s a great American tradition of Happy Warriors who run because of love of country, not hate for an opponent.… https://t.co/URbrEp1qIn
+1118166753811533824	right
+RT @daveweigel: Anyway, the @jmartNYT story is great (as usual), and gets at a very particular Dem worry: That Sanders would not *win* but…
+1118199373710671873	right
+If he wins Iowa &amp; NH, this is the most likely scenario imho https://t.co/aioy42cSso
+1117948165628448768	left
+The whole @BernieSanders is a millionaire hysteria is way overdone.
+Personally I admire a man who made some dough o… https://t.co/tj8QgLOcZP
+1118188094577086464	left
+A chilling reality: Media's not equipped to deal with Trump’s ramped-up war on democracy https://t.co/zqptdzoE4L
+1118223195709026306	left
+RT @ismsarenotgood: Losing my shit. https://t.co/ROE2H6YpXt
+1117904273856053251	left
+"(Please also note that Sansa, a woman, is the only person to ask the very practical and holy-shit-important questi… https://t.co/AH7mZQL5XQ
+1117880796260397056	right
+RT @hotairblog: Booker: Trump’s making us less safe with sanctuary cities threat https://t.co/X51CIGB6fI https://t.co/2wj7ykvLDI
+True positives: 16	False positives: 24	True negatives: 85	False negatives: 29
+Precision: 0.400	Recall: 0.356	F1-score: 0.376
+1118223873630199813	right
+RT @victoria7401: You should subscribe. https://t.co/ZiOWm5VyBX
+1118142944173789184	right
+That much of the media indulge AOC’s delusions on this issue is because some of them know her comments are astoundi… https://t.co/SATdi7jALX
+1118169111073312768	right
+Conspiracy theories have been around forever. In a new book, Anna Merlan explains why they're getting more powerful… https://t.co/rMQIPgDRpr
+1118224319170138113	left
+i think most of my story threads are all occurring on multiple, somewhat different earths. the biggest constant is… https://t.co/1w6obJppi0
+1118188502020018176	left
+RT @shani_o: the details in this story are truly horrendous https://t.co/ejqmDIFf6x
+1118231171975004161	right
+RT @BBKogan: New video of @taxjusticewonk and me, heavily inspired by the amazing work from @eisingerj and @paulkiel, with the biggest of h…
+1118162664276910081	left
+For my book, I've been deep in the research on how liberal and conservative psychologies differ, and it turns out t… https://t.co/mJO2dNT74s
+1117973250317914112	right
+A great American heritage. https://t.co/eqoW49Zw6z
+1117953174059585536	right
+Watch/listen here https://t.co/EGAddKKnKo https://t.co/FPYb2TGAjx
+1118212011987542017	left
+RT @ClaudeBrodesser: I think the traditional 14th assassaversary gift is a silken garrote, but the modern anniversary gift is a facecloth l…
+1118211394376224769	left
+RT @DimFuzzy: Comic relief in an otherwise very sad story line https://t.co/rzwcvNLie7
+1118187544922001408	left
+RT @mehdirhasan: “A chilling reality: Media's not equipped to deal with Trump’s ramped-up war on democracy” https://t.co/XgcmcVDMVA
+1118237051755880448	left
+RT @MzVeeCee: Another work of art!! 👏🏾👏🏾 #ThisMadeMyDay https://t.co/sLZmfHUjrN
+1118222298216005632	left
+Compelling report from @rooseveltinst | A progressive one-two punch to reimagine the U.S. economy https://t.co/p0sK3OlZ8h
+1118192876188524545	left
+RT @KeithOlbermann: This would be a good day to delete your Facebook account https://t.co/wFvPb3ccSz
+1118177492601397251	left
+Yes. Sorry, I wasn't trying to be mysterious. Here is a better explainer, but TL;DR in a crowded field this setup f… https://t.co/vfTv0OECOc
+1117939546300342274	left
+Several examples listed here of Mueller Team crafting a misleading narrative of Russia collusion in indictments, a… https://t.co/GNakhD2xSF
+1117988794454638604	left
+Living my best life. https://t.co/dUwq2QpCIX
+1117933408196362240	right
+RT @micsolana: Opinions from the NYT today: 
+
+FB is bad (privacy)
+FB is bad (privacy) 
+A zanier FB is bad (privacy)
+All tax returns should…
+1118247460936265728	left
+RT @DavidKaib: I can't recommend @chrislhayes interviewing @prisonculture enough. https://t.co/JvpGe2DU1S
+1118215275877490688	left
+RT @JRojo1212: This thread is AMAZING https://t.co/G2wmRhl4CT
+1118256163135664129	left
+RT @brithume: Which it was why it was smart of Sanders to do it. He was aggressively questioned, but got plenty of time to make his case. S…
+1117881581346095108	left
+RT @SonnyBunch: These are big numbers by modern viewership standards! https://t.co/tejhDL1Njk
+1118252441710026753	left
+RT @emmaogreen: It's striking how little any of America's 2020 presidential candidates have recently given to charity
+https://t.co/LQT07exU…
+1118137525405736960	right
+"China is considering a U.S. request to shift some tariffs on key agricultural goods to other products so Trump can… https://t.co/heIFEw5nD4
+1118109858866196480	left
+RT @Jacob_Rees_Mogg: The joint highest level of employment. https://t.co/x4JSObRtMh
+1118215746159509505	left
+RT @BenjySarlin: This is a good thread. I'd add one more source of confusion: The WH's own descriptions of the tax cut (the rich's taxes wi…
+1118140086036705282	left
+lol https://t.co/jqRokXB9wb via @TPM
+1118167999154925568	left
+and barack was too wonky and he sucked at debating, hillary wasn't loose enough, and bill loved to hear himself spe… https://t.co/QF5cGVgVXo
+1118171242299674624	left
+I worked at @amprog for a long time and I am very proud of the work we did supporting Obamacare, defeating Trumpcar… https://t.co/hzORz11mZ5
+1117917756710694917	left
+Fantastic news! https://t.co/pnuOmzEk4H
+1117921923168722946	left
+RT @HashtagGriswold: Bernie Sanders' press secretary seems fun 🙄 https://t.co/aGSRJ2VE7b
+1118142663356817410	left
+Was on @samsanders excellent podcast, which I’ve been a fan of for a long time! https://t.co/ydieVCdTOF
+1118115515392843776	right
+RT @annalecta: NEW: Trump 2020 re-election campaign's FEC disclosure reports raising $30.3M in the start of 2019 &amp; spending $8.8M, $168,333…
+1118222426545033219	left
+RT @JolinarSG1: This entire thread is exquisite 👌🏽 https://t.co/ZT9DRNd3t8
+1118139584741826562	left
+AOC is a particularly easy mark, and anti-Zionist activists were very smart to target her with disinformation.
+1118215256197804032	left
+RT @CarlNYC: A soon-to-be-classic thread... https://t.co/yTD99ceA9G
+1118150434840092672	left
+RT @JesseKellyDC: Leftism has killed many things, but none disappoints me more than its murder of comedy. https://t.co/sGE44kNR7e
+1118138908863344640	left
+Part of the problem with the media’s bonkers discourse on Israel is that plenty of ppl in positions of power aren’t… https://t.co/Yw3tHdQ10s
+1118166220564586496	left
+Maybe the Yankees can trade some draft picks to the Democratic presidential field, which has plenty of warm bodies.
+1118156952167571456	left
+The top line number is often misleading. What counts is rate of new $ fundraising, true cash on hand and burn rate.… https://t.co/piWAEicFZB
+1118185334221824000	left
+RT @NancyWhittier5: This is really interesting data, not just change over time in believing Ford, but the depressing yet unsurprising effec…
+1118023473996140544	left
+"This testament isn't even canon dude."
+1118237396380856320	right
+RT @kalanichang: Political commentary set to GOT! Great job @owillis Would love to see this be put to an animated short. https://t.co/obrQb…
+1118196211872198656	left
+Also, there's a *huge* gender dynamic to who has to prove themselves a fighter — you saw this with Hillary Clinton,… https://t.co/omqf9mTPXV
+1118242776150413312	left
+The data cited here, if one is interested in data, is strongly consistent with that self-evident common experience. https://t.co/ummK8mFtU2
+1118162652839202816	left
+RT @EsotericCD: I'm glad his bet paid off but man was this ever a stupid move. https://t.co/Im2ec9Sazt
+1118204772035641344	left
+Brief good news update: Butters was having some intestinal problems and we feared his cancer was back. It wasn’t! H… https://t.co/G3KGeRnIpH
+1118121858136780801	left
+RT @KristiSpeights: Thoroughly enjoyed this interview with @mkhammer. She is authentic, relatable, intelligent, and funny. Love her for say…
+1118125142025043970	left
+None of your favorite 2020 candidates are perfect (nor were Obama or Hillary).
+1117986282611679232	right
+I don't think Bernie should sweat being a millionaire. But he should up his charity game from ~2%.
+True positives: 10	False positives: 18	True negatives: 108	False negatives: 18
+Precision: 0.357	Recall: 0.357	F1-score: 0.357
+1118226617673895936	left
+Also, don’t have an all white panel https://t.co/tkLrFxdXBe
+1118203051221774339	left
+👇👇👇👇👇 This is the fastest, most sure-fire thing we can do. https://t.co/2KRtBUtkvu
+1118213155551940608	left
+RT @sholvah2010: “... Three reals. Eric was terrified.”
+
+This thread is beautiful 🙌 https://t.co/RqAFHH1qmb
+1118125970295152641	right
+Up now: @shearm
+1118222943962714114	left
+https://t.co/59uHeqW2bM Our male president is an oversized temper tantrum in a suit.
+
+And yet 13% of Americans — an… https://t.co/RiUs087MXX
+1118236906532364289	right
+Can’t wait to welcome back a past @UChiPolitics board senior advisory board member and current candidate for presid… https://t.co/NH2Ex7LhwJ
+1118141968922611713	left
+hail hydra https://t.co/QMVVEjt7Zw
+1118179109027422208	left
+Yeah this is outrageous. However you feel about Neera, this is not responsible coverage, and yes it’s very sexist. https://t.co/KXybDhmin2
+1118236534434672646	left
+YAY!!!!!! https://t.co/huIvgUhf4T
+1118209612543606784	left
+just over here doing the full stan lee/george lucas for my bizarre literary universe
+1117967395602206723	left
+If the story has its facts right, this action by our government is cruel to Mr. Gonzalez and his daughter and a dis… https://t.co/2xQ4yuijzD
+1118252865703821313	left
+RT @lvngdeadgirl: this is fucking perfection. https://t.co/bugs9z3BiU
+1118136403597123585	left
+Or, if you have a dark sense of humor, even more darkly funny and infused with pathos than you can imagine. The dud… https://t.co/SFqho5d6Ek
+1118216482096386050	right
+RT @archpundit: Beautiful. https://t.co/rWNAxhFj6I
+1118191131550838787	left
+Well, the kid puking all over airbnb on the first day out is the kind of vacation that makes you stronger, I guess.
+1118144247755149312	left
+Disgusting https://t.co/1EPF1NHOKL
+1118133691140718593	right
+Husband Of Fallen Soldier Deported, Then Returned To US After Media Attention https://t.co/AX9sNcWGlK via @TPM
+1118131500908797952	right
+The New York Times Should Apologize to Neera Tanden and Her Mother -  https://t.co/JnEvSIipaz
+1118206756306522113	left
+Beto’s raison d'être was being the fresh, young,  likable, and temperamentally moderate guy. He muddied his own bra… https://t.co/2SzRB7z2E0
+1118174451596763137	right
+mike pence's entire political brand is "lgbt are not full humans. they should be denied equal rights." and in the y… https://t.co/j2w8X0P45P
+1118195895999377409	left
+RT @esanzi: My favorite @mkhammer line so far in this is "my hate mail has become so diverse." https://t.co/mCqy1KYq61
+1117990816318881792	left
+Medicare for all polls significantly better than a border wall for simple reasons: more people are worried about he… https://t.co/ZHeJzXehSZ
+1118216628288794625	left
+RT @MattOfQuirk: "Gamers" is the hook. https://t.co/g4zbRGOv88
+1118216528204320768	left
+RT @StephenARhodes: Oliver’s killing it again with his conspiracy fan fiction. https://t.co/PRayBlr2NZ
+1118201810810998786	left
+tentacle of Cthulhu boy i am not well.
+1118246654598111232	left
+And yet this platform constantly switches my feed -- without permission -- to "top tweets" so I can see the trollin… https://t.co/t1Nui15ru8
+1118159017413574658	right
++1 https://t.co/hsW2Vn3LAV
+1118252938105896963	left
+This is good stuff. https://t.co/1LpXG7Y9bu
+1118180253497688064	right
+Honor to work again with @GovBillWeld.  First worked for him in 1990 when no one gave him a chance to win Ma. Gover… https://t.co/SfztnvcTUD
+1118224479195414534	left
+this is my excuse for why i dont have to keep the characterization consistent
+1118206919368486912	left
+This is telling. https://t.co/0AY3qi4kwW
+1117921322145918976	right
+Bernie Sanders is doing himself a lot of good by appearing on a FOX News town hall right now.  I disagree with much… https://t.co/ovPbG3BDFH
+1118240083423965184	right
+RT @JerryHendrixII: It is appropriate that The Economist should recognize and honor Mr. Andrew W. Marshall. He was a great man, a dedicated…
+1118222695274090497	left
+RT @bwreed: Republicans always make the Democrats sound cooler than they really are... 😢 https://t.co/ogSZFaJTAN
+1118163170596495360	left
+Per my earlier tweet, NBC item below out this am does a good job breaking out FEC reports... https://t.co/VLbzB9d1cp
+1118213138611146753	left
+RT @DTembreull: I love @owillis his sense of humor is glorious! https://t.co/ffR8bjycW5
+1118199249735421953	left
+RT @SteveKornacki: Sanders' fav/unfav with Dems in the latest Morning Consult is 74-16%. There's a scenario where he starts winning primari…
+1118123339267092480	left
+RT @espiers: It also annoyingly and inaccurately frames this dumb spat as being indicative of ideological divisions between Dems despite th…
+True positives: 17	False positives: 13	True negatives: 98	False negatives: 26
+Precision: 0.567	Recall: 0.395	F1-score: 0.466
+1117916276960256001	left
+RT @EsotericCD: Both of these feel like creative dead-ends to me, but I've been wrong before.
+
+Pretty sure I'm not wrong about WESTWORLD be…
+1118221041548001281	left
+It shouldn't be exceptional to be a mom in Congress, but it still is. I wanted to created a sustained vehicle for t… https://t.co/cEDZ9VJXtp
+1118216010631454721	left
+RT @darrenrovell: What’s beyond scary here is that Jack Dorsey has no idea what his users want. We don’t want to shift to following topics,…
+1118125142025043970	left
+None of your favorite 2020 candidates are perfect (nor were Obama or Hillary).
+1118253883581587456	left
+Interesting, balanced thread on Buttigieg's record as mayor. I'm less confident than Hobbes that you can draw a lin… https://t.co/jEKsqK6hTf
+1117895463187836929	left
+RT @yashar: This is arguably Maya Angelou's most famous quote and while she said so many wise things throughout her life...I keep coming ba…
+1118224990728597506	left
+The good news is that, for the past two years, there's been a surge in criticism of this stereotype of women being… https://t.co/hAk1EAvFg7
+1117979458252595200	right
+Thank God: https://t.co/OlEEio7PCh
+1117955379126779904	left
+It is sad, on a day of sorrows like today, to see people frothing with tribal rage at the unifying idea that Wester… https://t.co/Epz1a38Rf8
+1118154337866399744	left
+holding alabama would make the Dem path to 50 senate seats much, much easier
+1118251262170898432	left
+Not "activists." Hate-mongers. 
+
+"Protesters are accused of causing more than $2,500 in damage to exhibits by gluin… https://t.co/ZpnlqmacbC
+1118233242304258049	left
+I don't agree with this @CurrentAffairs critique of Bernie for being a millionaire, but it gets at interesting tens… https://t.co/tLQqCgVM3p
+1118220096109981696	right
+Buttigieg is so far slotting into the Bradley/Dean lane of “candidate who makes a lot of noise because he appeals t… https://t.co/55dloc5td9
+1117872202697732096	left
+RT @cjscalia: Man doesn't mourn mediocre monuments. May we be inspired to create more beauty like what we lost today. 
+
+May we also remembe…
+1118225316047142917	left
+RT @brothrstrawbrry: LOVE the fact that my twitter feed is packed with retweets of this genius writing! I am following the right people! ht…
+1118117407867002881	left
+A decent chunk of Trump’s campaign spending just flows into his pockets, something that is in most contexts illegal. https://t.co/Csc62J2o0x
+1118135751143829506	left
+RT @profJKAiyer: This just reinforces the point that media scholars like @sivavaid have been making--media coverage is driving the Dem prim…
+1117954972069564422	left
+Looking forward to the outrage cycle about Omar’s latest clumsy tweet https://t.co/Yo2ZFxYc3E
+1117870293178040320	right
+RT @ChadConnelly: It’s Really Okay to Appreciate and Like People You Disagree With - The Resurgent https://t.co/7RHxWMZi4q
+1118211352600948738	left
+RT @Aratzio: Brilliant, absofuckingly brilliant thread. https://t.co/ptTKq5mPQW
+1118176093272301568	right
+"The most generous of the top-tier presidential candidates is Elizabeth Warren."
+
+no surprise. she walks the talk.
+1118215136924381186	left
+RT @schemaly: About 13% of Americans think men are ‘better suited emotionally’ for political office. Study notes this is major progress com…
+1118194201999683586	left
+RT @TonyRomm: dont look now but there's yet another fake CNN account on Twitter. because super powerful algorithms are outmatched by people…
+1118099843786760194	right
+.@Netanyahu secures majority backing after right-wing parties recommend him as PM https://t.co/r1meQklz5u via @timesofisrael
+1118189568929325057	left
+Democratic elites have become disillusioned with "hope" messaging. Part of that is Obama hangover, and part of it i… https://t.co/3JBDYuVDVQ
+1117946929256771584	right
+Federal GenPop it is! https://t.co/7GFHp0qAFE
+1118188767993425921	left
+Let's assume some element of mental illness. 
+But also a big component of toxic masculinity. https://t.co/wLKu8i5vD4
+1118172594006626306	left
+RT @teemoneyusa: One of my favorite surveys in awhile! https://t.co/vd6sZUPKb9
+1118231849669623808	left
+RT @smartnfunnygirl: I swear by the old gods and the new, @owillis is always a worthwhile use of time. https://t.co/dVq1jvjlpl
+1118142516505788419	left
+RT @samsanders: We had the most interesting conversation recently, abt America’s long history of white nationalism, and how America’s syste…
+1118202423162626051	right
+RT @paulkrugman: CAP may have been associated with the Clintons in the past, but it has also been a very effective policy shop, playing an…
+1118235786623713283	left
+The conversation here has really broad applications past the specific story we discuss. https://t.co/Z9LI0BQMTK
+1118232068448772102	right
+RT @majackmom: Laughing out loud!  Love Mr. Willis and his wonderful stories. https://t.co/jramY1hMoQ
+1118146928926183426	right
+Buttigieg's argument about the progressive implications of Christianity is heartfelt. It is also partisan nonsense.… https://t.co/cWyIDkV6T1
+1118153734876487687	right
+Key principle of profile-writing: Whenever possible, talk to mom. Mothers possess that perfect combination of knowi… https://t.co/FnTS2qH6Vc
+1118024444054769664	left
+"You... you wrote songs? Ok some of them are cool but surely you have more diverse interests. Oh. You wrote plays t… https://t.co/GaDlv3zRcc
+1118177117231935488	left
+RT @JuddLegum: One of the things we need more of in politics is new ideas. My friend @igorvolsky has a different approach to reducing gun v…
+1118229803096846336	right
+Indeed. And good luck to all Tur-Dokoupils! https://t.co/JVl2Dk4XkG
+1117986155042156546	left
+Things are looking dicier by the minute.
+1118118052296523776	left
+I'm tired of breathless writing on the worst idiots like they have anything serious to offer https://t.co/rIriDUrKPG
+1118012305432883200	right
+They're not watching Fox https://t.co/r2upGvn9gF
+1118234383524225027	left
+Facebook considered using editorial judgement to drive traffic to high-quality media outlets, but its Republican lo… https://t.co/BhE08r09Ga
+1118217367794933760	right
+Organizing to support a particular candidate is great. Thinking that Bernie is unelectable is totally your right. B… https://t.co/B9qVdEFTPN
+True positives: 18	False positives: 15	True negatives: 93	False negatives: 27
+Precision: 0.545	Recall: 0.400	F1-score: 0.462
+1118225354295062528	right
+RT @NickWolfinger: The sad thing about 2019 is that a few people will take this entertaining farce seriously. https://t.co/1l48JZtr4m
+1118249788061908993	left
+I wish there were more spoilers, so I could know if the shocking twist ending is too stupid for me to waste my time.
+1117985149591924737	left
+RT @reedfrich: Airtight right-wing logic from Glenn Beck, who is definitely sorry for all those years he spread baseless, racist conspiracy…
+1118229182088192000	right
+I'm glad the Game of Thrones producers have finally responded to complaints about Jon Snow's direwolf, Ghost, being… https://t.co/44SkAjMKds
+1118126363167342592	left
+This is bizarre. Interviewing someone’s mother??! Weirdly ignores part about CAP central role in ACA.  https://t.co/VridtZVaxA
+1118231372466933761	left
+correct https://t.co/WlOcM12QXf
+1118243638998458368	left
+RT @Missapae: This thread is everything. In a good way. https://t.co/UmA0VBaTip
+1118021324528607232	right
+I feel like Jesus thinks you're probably weird for hoarding all his old stuff like this.
+
+"The most holy toenail cl… https://t.co/PUmIEkRZYw
+1118219390539960320	right
+Stormy is Bathsheba basically
+1117962603865755649	left
+The terms “uphold” and “re-familiarizing” are doing a lot of ambiguous work here. The plain fact is that one can re… https://t.co/K8dzMrhyaQ
+1118210960538447875	left
+RT @kevinroose: Lots of good juice in this @wired story, but this kind of says it all. When your employees are ashamed to say where they wo…
+1118204587633197058	left
+conservative conspiracies are just the best writing prompts. the best.
+1118179725887696896	left
+RT @monteiro: Twitter will never take harassment seriously as long as @jack is in charge. https://t.co/fw9iVziCF0
+1118197002502836225	left
+lol https://t.co/NUVpht9jeR via @TPM
+1118214673189560321	left
+Also relevant, I think: Buttigieg is doing best with self-ID'd liberal/very liberal Dems. But the Dem voters most l… https://t.co/v7Trt6oMbr
+1118217742023262211	left
+Either way, even the perception that powerful Democratic players are secretly working against Bernie is very very b… https://t.co/AmVAUWuH54
+1117990578124464128	right
+Good reminder. https://t.co/8NG1yI7Vqa
+1117936077761912833	left
+Bernie’s mounting slog to the presidency. https://t.co/EKIArenfvv
+1118144153471336453	left
+I guess more seriously, it’s easy to see that major foreign leaders were actually monsters. 
+
+Russians, I assume, t… https://t.co/7zA3owjwOs
+1117985726594002945	left
+Our President creates needless challenges for diplomats. https://t.co/FbFxxAUkom
+1118224150995144705	left
+These are really low, particularly given these folks knew they were likely to run for president! https://t.co/d7DKoHQ1UO
+1118135434654044161	left
+RT @RMConservative: Fencing cut in half in Texas County hard hit by border crisis. Thanks, Democrats https://t.co/1dpGpE8PUR via @RMConserv…
+1118180308682256384	left
+The Roosevelt Institute's clear &amp; compelling report-It's a progressive one-two punch to reimagine the U.S. economy https://t.co/IpkWm6D8wb
+1118154335693746178	right
+this is much, much better than i would have expected https://t.co/rfysi57kW0
+1118137363815858176	left
+Disney really is going to eat @Netflix's lunch. https://t.co/PlJ10gcUXq
+1118211999274602498	left
+RT @tylerjness: Pretty sure the ABA has given them all favorable marks some even better marks than Obama’s nominees. https://t.co/rhTIvTZlyQ
+1117980576974290944	left
+Hard to imagine how a forest of 12x12 beams connected with mortise and tenon joinery and drying for 900 years could catch fire.
+1118141251440738310	right
+Disagree with me fine. But the argument is clear, and it’s not “pictures of 9/11 are racist,” and no one fluent in… https://t.co/lUAc6NJshn
+1118214985056911362	left
+This is why things economists hate like inefficient regulatory mandates with opaque costs or taxes with unclear inc… https://t.co/TKNmtBC0eH
+1117989255840698369	right
+RT @Fahrenthold: .@hannahdreier embodies the best of what journalists do, w/ bravery, patience, compassion and great writing. Wonderful to…
+1117923426776305671	left
+“Tell us your favorite condiment and we’ll predict what you like to put on a hot dog’ https://t.co/yGlD9Dfq4C
+1118177969799860225	right
+@GovBillWeld Weld asked about that on MSNBC today. Why no focus on policy, like Trump tax cuts? Weld said he likes… https://t.co/qclANJiXOJ
+1118186669620908033	left
+Plastics have uses that help the environment, like reducing weight in shipping, and other vital applications. But w… https://t.co/BHtVohukrH
+1118165392130740225	left
+That's also bad. https://t.co/n2efoI4iEU
+1118153077935214593	right
+The New York Times Should Apologize to Neera Tanden and Her Mother  https://t.co/pzCGgrNuAR https://t.co/V8rwLeJ6Y0
+1118168003181535234	right
+Fortunately, Byrne just raised $2.1 million. Party needs to unify against Moore to avoid him throwing another race… https://t.co/zuEdqMsyo6
+1118202465617362944	right
+RT @paulkrugman: Gotta say, some of the coverage of the Sanders/Center for American Progress spat is extremely weird, showing signs that Cl…
+1118235215732908038	right
+Breaking, from the 6th Circuit https://t.co/gNgIHZiLBn https://t.co/3lhqOj8pqf
+1118121968530788354	left
+Stupidly proud of goofy thread where I figured out Christianity is a fandom https://t.co/PJOJdf2kya
+1118254447178723328	left
+I thought the NRA was a principled, well run hate organization. It turns out it was riddled with corruption.
+1118175773368770568	left
+yeah dude when you speak about a political incitement of anti-religious violence as a neat campaign tactic, it is t… https://t.co/MvlKN8tP7e
+1118205345212633089	left
+RT @mklinger421: This is the content I come to Twitter for. https://t.co/wmWlzmVLiP
+1117888774136971264	left
+Obviously this ends with @kmanguward @nickgillespie and I discussing the latest episode Game of Thrones. https://t.co/QmwsB9cxCw
+1118203637602357250	left
+RT @rkylesmith: New column: the seventh best movie of all time isn’t very good. https://t.co/YVVij68irL
+1118254001445908480	left
+@igorvolsky @NRA i thought it was all about principle. but it seems to have been rather different
+1118142383177310210	left
+Stalin’s message off mass murder and rapid industrialization resonates with voters “left behind” by globalization a… https://t.co/1x9g9GFlna
+1118177525644054528	right
+Watching @GovBillWeld Trump GOP primary challenge announcement video. Much biography, given candidate out of office… https://t.co/6l9KhYEGNk

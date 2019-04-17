@@ -1,0 +1,43 @@
+Estimated accuracy: 94.7203196347032
+True positives: 0	False positives: 0	True negatives: 339	False negatives: 12
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+True positives: 0	False positives: 1	True negatives: 333	False negatives: 17
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1118340643992903681	left
+THIS &gt;&gt; https://t.co/50UIBq4O5z
+1118322038840725506	right
+Amazing! 🙏 https://t.co/pi0d7xYn8W
+True positives: 1	False positives: 1	True negatives: 333	False negatives: 16
+Precision: 0.500	Recall: 0.059	F1-score: 0.105
+1118140086036705282	left
+lol https://t.co/jqRokXB9wb via @TPM
+1118329538205843456	left
+Lol @JussieSmollett https://t.co/1pOoNOTk98
+True positives: 0	False positives: 0	True negatives: 341	False negatives: 10
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1118286744351322112	right
+Lol amazing https://t.co/FZ4w0EnP8N
+True positives: 0	False positives: 1	True negatives: 341	False negatives: 8
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1118258921205108738	left
+Graham Keen obituary https://t.co/yEVcsowz5v
+True positives: 0	False positives: 1	True negatives: 340	False negatives: 9
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1117918773686628353	left
+Ugh.  https://t.co/ZeuQAyZZ8J
+True positives: 0	False positives: 1	True negatives: 334	False negatives: 15
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1118281218724913152	left
+lol https://t.co/BgSoSgwdwg
+True positives: 2	False positives: 0	True negatives: 341	False negatives: 7
+Precision: 1.000	Recall: 0.222	F1-score: 0.364
+1118142031224872961	left
+lol https://t.co/IzAmQnSiqG via @TPM
+1118197002502836225	left
+lol https://t.co/NUVpht9jeR via @TPM
+True positives: 0	False positives: 0	True negatives: 344	False negatives: 6
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+True positives: 0	False positives: 0	True negatives: 344	False negatives: 6
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1118330129598636032	right
+Amazing https://t.co/txBnsi7Rqr

@@ -1,0 +1,143 @@
+Estimated accuracy: 81.15659519168291
+True positives: 4	False positives: 3	True negatives: 138	False negatives: 9
+Precision: 0.571	Recall: 0.308	F1-score: 0.400
+1117990578124464128	right
+Good reminder. https://t.co/8NG1yI7Vqa
+1118219293156618242	left
+RT @mcnamee_kevin: Oliver is really fucking good at this. https://t.co/AOwYEX6PZW
+1118221007830048768	left
+RT @moniquita1020: This....is magnificent. https://t.co/OoqqsX5gG1
+1118165392130740225	left
+That's also bad. https://t.co/n2efoI4iEU
+1118144955426455554	left
+thread https://t.co/X4D2VeL4lr
+1118222439945732097	left
+RT @lindsyserrano: This thread is my favorite novel of 2019 https://t.co/g9onbqxxUc
+1118216612224602114	left
+RT @AndDube: So good [she said, cackling] https://t.co/hvmJ6EOqJv
+1118155023849017345	left
+So weird to watch Crazy Bernie on @FoxNews. Not surprisingly, @BretBaier and the “audience” was so smiley and nice.… https://t.co/MsOz4iMVNi
+True positives: 1	False positives: 3	True negatives: 134	False negatives: 16
+Precision: 0.250	Recall: 0.059	F1-score: 0.095
+1118192876188524545	left
+RT @KeithOlbermann: This would be a good day to delete your Facebook account https://t.co/wFvPb3ccSz
+1118225277186904066	right
+@mattklewis @mkhammer Wonderful. Thank you.
+1118207477487734785	left
+RT @solitarykitsch: Lol...this is brilliant. https://t.co/HkXi2sRm8i
+1117955028604596224	left
+Devastating. https://t.co/QqpwniWD5j
+1118226697013399555	right
+Not a feature. https://t.co/JzW1MDhTvI
+1117859902909603843	left
+Informative thread. https://t.co/mRrW06nL5d
+1118256607324975106	right
+Terrific news, congrats https://t.co/nQuBpvOPzm
+True positives: 1	False positives: 1	True negatives: 140	False negatives: 12
+Precision: 0.500	Recall: 0.077	F1-score: 0.133
+1118142655035334656	left
+RT @JohnEkdahl: This is hilarious https://t.co/gTfarm21Pj
+1118215275877490688	left
+RT @JRojo1212: This thread is AMAZING https://t.co/G2wmRhl4CT
+1118159017413574658	right
++1 https://t.co/hsW2Vn3LAV
+True positives: 2	False positives: 2	True negatives: 137	False negatives: 13
+Precision: 0.500	Recall: 0.133	F1-score: 0.211
+1118235243100684290	left
+RT @DavidZizmor: Now THIS is some good satire. https://t.co/5A9gybBLs1
+1118221024535957504	left
+RT @sylamore1: Oh, this is lovely. Read thread, pls. https://t.co/glsWc6wZQq
+1118164979994251272	left
+Civically illiterate nonsense. https://t.co/aEyNE7c0oJ
+1118231372466933761	right
+correct https://t.co/WlOcM12QXf
+1118222566106238976	left
+RT @theKelizabeth82: Reparations. https://t.co/LKTwaMvQUC
+True positives: 3	False positives: 3	True negatives: 128	False negatives: 20
+Precision: 0.500	Recall: 0.130	F1-score: 0.207
+1118197002502836225	left
+lol https://t.co/NUVpht9jeR via @TPM
+1118140086036705282	left
+lol https://t.co/jqRokXB9wb via @TPM
+1118227949789024257	left
+Shots fired. https://t.co/PaT4laFHgm
+1118113640660570112	left
+Taking too long, human. https://t.co/wcNC4tM9Gt
+1118243638998458368	left
+RT @Missapae: This thread is everything. In a good way. https://t.co/UmA0VBaTip
+1118219390539960320	right
+Stormy is Bathsheba basically
+1118204587633197058	left
+conservative conspiracies are just the best writing prompts. the best.
+True positives: 1	False positives: 2	True negatives: 129	False negatives: 22
+Precision: 0.333	Recall: 0.043	F1-score: 0.077
+1117938039265923072	left
+Jealousy. https://t.co/yHTvSlVopz
+1118243628630065152	left
+RT @Tehdon: Michelle Oburningdowncathedrals https://t.co/8cbE1Ut8xB
+1118216482096386050	right
+RT @archpundit: Beautiful. https://t.co/rWNAxhFj6I
+1118239494845685760	left
+RT @rrmndr: This. Is. AMAZING. https://t.co/VvY5WyzSZl
+True positives: 2	False positives: 2	True negatives: 136	False negatives: 14
+Precision: 0.500	Recall: 0.125	F1-score: 0.200
+1118128545228783616	left
+ICYMI, @jackbutler4815 done good. https://t.co/zk3GJCQahc
+1118232016930201603	left
+RT @mollywidstrom: this is amazing https://t.co/RM1aPpKsn1
+1118222546028118018	left
+Yep https://t.co/uXBpoQhXIW
+1118211203585794048	left
+RT @soopervillain: This is so beautiful https://t.co/et22KuBOUG
+1118204013395181568	right
+Oh dear https://t.co/wWiI7YpIOM
+True positives: 2	False positives: 2	True negatives: 144	False negatives: 6
+Precision: 0.500	Recall: 0.250	F1-score: 0.333
+1117865271316897792	left
+RT @JessicaTaylor: Wow, that is really bad https://t.co/zl7eCTFTi5
+1118183524790616064	left
+RT @benshapiro: Wonderful, important cause. Just donated. Thanks for tweeting this, @yashar! https://t.co/jHldWy5Dul
+1118142031224872961	left
+lol https://t.co/IzAmQnSiqG via @TPM
+1118222471705055234	left
+RT @phattyassid: this is some funny funny shit.  note for you #maga idiots.: this is satire. https://t.co/RLUFjzM0D4
+True positives: 4	False positives: 2	True negatives: 130	False negatives: 18
+Precision: 0.667	Recall: 0.182	F1-score: 0.286
+1118211405260390401	left
+RT @BrianHance: This is good. https://t.co/bjCosL7zrd
+1118235221734899718	left
+RT @ltrandazzo: Super important thread. https://t.co/aItMcQnUL7
+1118211275375423497	right
+RT @aleiasmoon: chuckled, blackly.    Brilliant, blackishly https://t.co/PS1vJ2Q1v8
+1118252938105896963	left
+This is good stuff. https://t.co/1LpXG7Y9bu
+1118211352600948738	left
+RT @Aratzio: Brilliant, absofuckingly brilliant thread. https://t.co/ptTKq5mPQW
+1117994500368941056	left
+That Jon Robin Baitz letter is so bad holy shit.
+1118245525525020673	right
+RT @susikabusi: Hilarious 😂👇🏽👇🏽👇🏽 https://t.co/0uB45RDEic
+1118212442511876097	right
+Happy Spaniel https://t.co/gP6I4l0oHR
+1118144247755149312	right
+Disgusting https://t.co/1EPF1NHOKL
+1118245626586771456	left
+RT @___wait4it___: This satire is amazing. I laughed out loud several times 👏👏👏 https://t.co/mpUqAdppch
+1117953174059585536	right
+Watch/listen here https://t.co/EGAddKKnKo https://t.co/FPYb2TGAjx
+True positives: 4	False positives: 3	True negatives: 136	False negatives: 10
+Precision: 0.571	Recall: 0.286	F1-score: 0.381
+1118214236134694914	left
+best review so far https://t.co/DB8TiJJLSk https://t.co/FEUb1TsSJy
+1118211220539084800	left
+RT @RachelATC: This thread is hilarious! https://t.co/q2FJ1r1Pzq
+1118165627393445888	left
+RT @ParkerMolloy: Lol https://t.co/uWwXpFMUif
+1117917756710694917	left
+Fantastic news! https://t.co/pnuOmzEk4H
+1117947984644321280	left
+This. https://t.co/eaBcLug0W8
+1118237216935940097	left
+Pelosi admires Ocasio-Cortez's passion. https://t.co/B9mHRC7Xoi
+1118216667258028039	left
+RT @redtimmy: As always, Oliver Willis is brilliant. https://t.co/BzhBCATeZO

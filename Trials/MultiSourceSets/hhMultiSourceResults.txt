@@ -1,0 +1,49 @@
+Estimated accuracy: 95.40525114155251
+True positives: 0	False positives: 0	True negatives: 338	False negatives: 13
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1118330129598636032	right
+Amazing https://t.co/txBnsi7Rqr
+True positives: 0	False positives: 1	True negatives: 336	False negatives: 14
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1118329538205843456	left
+Lol @JussieSmollett https://t.co/1pOoNOTk98
+1118322038840725506	right
+Amazing! 🙏 https://t.co/pi0d7xYn8W
+True positives: 0	False positives: 2	True negatives: 340	False negatives: 9
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1118281218724913152	left
+lol https://t.co/BgSoSgwdwg
+1118340643992903681	left
+THIS &gt;&gt; https://t.co/50UIBq4O5z
+True positives: 0	False positives: 0	True negatives: 340	False negatives: 11
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+True positives: 0	False positives: 0	True negatives: 344	False negatives: 6
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+True positives: 2	False positives: 2	True negatives: 340	False negatives: 6
+Precision: 0.500	Recall: 0.250	F1-score: 0.333
+1118334401673408512	left
+Tots https://t.co/bg46Vm4KvI
+1118318361002246146	left
+Accurate https://t.co/O4QykyVSQc
+1118142031224872961	left
+lol https://t.co/IzAmQnSiqG via @TPM
+1118140086036705282	left
+lol https://t.co/jqRokXB9wb via @TPM
+True positives: 0	False positives: 0	True negatives: 343	False negatives: 7
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+True positives: 1	False positives: 1	True negatives: 342	False negatives: 6
+Precision: 0.500	Recall: 0.143	F1-score: 0.222
+1118197002502836225	left
+lol https://t.co/NUVpht9jeR via @TPM
+1118333619607486464	left
+Jair Bolsonaro https://t.co/YQwViAkKAF
+True positives: 0	False positives: 1	True negatives: 340	False negatives: 9
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1118256607324975106	right
+Terrific news, congrats https://t.co/nQuBpvOPzm
+1118321641782751233	left
+KAG! https://t.co/7CicBX1lAG
+True positives: 0	False positives: 0	True negatives: 335	False negatives: 15
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1118286744351322112	right
+Lol amazing https://t.co/FZ4w0EnP8N

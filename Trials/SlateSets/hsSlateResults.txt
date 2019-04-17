@@ -1,0 +1,87 @@
+Estimated accuracy: 91.29304743339831
+True positives: 3	False positives: 2	True negatives: 143	False negatives: 6
+Precision: 0.600	Recall: 0.333	F1-score: 0.429
+1117865271316897792	left
+RT @JessicaTaylor: Wow, that is really bad https://t.co/zl7eCTFTi5
+1118207477487734785	left
+RT @solitarykitsch: Lol...this is brilliant. https://t.co/HkXi2sRm8i
+1118197002502836225	left
+lol https://t.co/NUVpht9jeR via @TPM
+1118128545228783616	left
+ICYMI, @jackbutler4815 done good. https://t.co/zk3GJCQahc
+1118239494845685760	left
+RT @rrmndr: This. Is. AMAZING. https://t.co/VvY5WyzSZl
+True positives: 0	False positives: 0	True negatives: 147	False negatives: 7
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1117955028604596224	right
+Devastating. https://t.co/QqpwniWD5j
+True positives: 0	False positives: 2	True negatives: 145	False negatives: 7
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1118227949789024257	left
+Shots fired. https://t.co/PaT4laFHgm
+1117938039265923072	left
+Jealousy. https://t.co/yHTvSlVopz
+True positives: 1	False positives: 1	True negatives: 141	False negatives: 11
+Precision: 0.500	Recall: 0.083	F1-score: 0.143
+1118204013395181568	left
+Oh dear https://t.co/wWiI7YpIOM
+1118144247755149312	right
+Disgusting https://t.co/1EPF1NHOKL
+1118216482096386050	left
+RT @archpundit: Beautiful. https://t.co/rWNAxhFj6I
+1117973250317914112	right
+A great American heritage. https://t.co/eqoW49Zw6z
+True positives: 1	False positives: 2	True negatives: 142	False negatives: 9
+Precision: 0.333	Recall: 0.100	F1-score: 0.154
+1118145749148209153	left
+No Collusion - No Obstruction!
+1118159017413574658	right
++1 https://t.co/hsW2Vn3LAV
+1118142031224872961	left
+lol https://t.co/IzAmQnSiqG via @TPM
+1117990578124464128	right
+Good reminder. https://t.co/8NG1yI7Vqa
+1118227380789817345	left
+No Collusion - No Obstruction! https://t.co/cbFOEEyLtM
+True positives: 0	False positives: 2	True negatives: 147	False negatives: 5
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1118227834890326019	right
+“Access" https://t.co/udIYvvEVHr
+1118164979994251272	left
+Civically illiterate nonsense. https://t.co/aEyNE7c0oJ
+1118252938105896963	left
+This is good stuff. https://t.co/1LpXG7Y9bu
+True positives: 2	False positives: 0	True negatives: 145	False negatives: 7
+Precision: 1.000	Recall: 0.222	F1-score: 0.364
+1117957314403639296	right
+It was the best of (ex) presidents. It was the worst of (current) presidents. https://t.co/pNync3n4pg
+1118211405260390401	left
+RT @BrianHance: This is good. https://t.co/bjCosL7zrd
+1118211352600948738	left
+RT @Aratzio: Brilliant, absofuckingly brilliant thread. https://t.co/ptTKq5mPQW
+True positives: 3	False positives: 1	True negatives: 144	False negatives: 6
+Precision: 0.750	Recall: 0.333	F1-score: 0.462
+1118225277186904066	left
+@mattklewis @mkhammer Wonderful. Thank you.
+1118140086036705282	left
+lol https://t.co/jqRokXB9wb via @TPM
+1118165627393445888	left
+RT @ParkerMolloy: Lol https://t.co/uWwXpFMUif
+1118197325317509121	right
+Springtime vibes. 🌿🌺🍏 https://t.co/X8N9Ev33YR https://t.co/QmDmTfbq9d
+1118235243100684290	left
+RT @DavidZizmor: Now THIS is some good satire. https://t.co/5A9gybBLs1
+1118231372466933761	right
+correct https://t.co/WlOcM12QXf
+True positives: 0	False positives: 2	True negatives: 147	False negatives: 5
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1117988794454638604	left
+Living my best life. https://t.co/dUwq2QpCIX
+1118245525525020673	left
+RT @susikabusi: Hilarious 😂👇🏽👇🏽👇🏽 https://t.co/0uB45RDEic
+True positives: 0	False positives: 2	True negatives: 144	False negatives: 7
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1118222546028118018	left
+Yep https://t.co/uXBpoQhXIW
+1117917756710694917	left
+Fantastic news! https://t.co/pnuOmzEk4H

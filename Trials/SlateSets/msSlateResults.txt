@@ -1,0 +1,210 @@
+Estimated accuracy: 69.39571150097466
+True positives: 2	False positives: 2	True negatives: 123	False negatives: 27
+Precision: 0.500	Recall: 0.069	F1-score: 0.121
+1118213138611146753	left
+RT @DTembreull: I love @owillis his sense of humor is glorious! https://t.co/ffR8bjycW5
+1118245525525020673	left
+RT @susikabusi: Hilarious 😂👇🏽👇🏽👇🏽 https://t.co/0uB45RDEic
+1118191781680697344	right
+Funny how that happens https://t.co/G0jd2U0UMh
+1118136327181078529	right
+Subscribe to FANFIC THE NEWS and get funny like this delivered right to you https://t.co/TgUfhkrC1s
+1117973250317914112	right
+A great American heritage. https://t.co/eqoW49Zw6z
+1117955028604596224	left
+Devastating. https://t.co/QqpwniWD5j
+1118183391680258048	left
+RT @darth: "VERY STRANGE AND NOW WE HAVE DONNA BRAZILE"
+"yes mr president" https://t.co/8QGSNdVQsv
+True positives: 4	False positives: 4	True negatives: 123	False negatives: 23
+Precision: 0.500	Recall: 0.148	F1-score: 0.229
+1118245619079032834	left
+RT @laurenpgiles: OMG. I died laughing. https://t.co/6Nddf1PAkS
+1118128545228783616	left
+ICYMI, @jackbutler4815 done good. https://t.co/zk3GJCQahc
+1118203637602357250	left
+RT @rkylesmith: New column: the seventh best movie of all time isn’t very good. https://t.co/YVVij68irL
+1118159017413574658	right
++1 https://t.co/hsW2Vn3LAV
+1118246688421031937	left
+Glad we had this chat https://t.co/GfPH2SSI6j
+1118224460509794305	left
+(This was from the Dem primary in Buttigieg's '15 mayoral reelection bid. Overall, he won the primary and general easily.)
+1118211352600948738	left
+RT @Aratzio: Brilliant, absofuckingly brilliant thread. https://t.co/ptTKq5mPQW
+1118221024535957504	left
+RT @sylamore1: Oh, this is lovely. Read thread, pls. https://t.co/glsWc6wZQq
+1118232068448772102	left
+RT @majackmom: Laughing out loud!  Love Mr. Willis and his wonderful stories. https://t.co/jramY1hMoQ
+True positives: 3	False positives: 4	True negatives: 124	False negatives: 23
+Precision: 0.429	Recall: 0.115	F1-score: 0.182
+1117917756710694917	left
+Fantastic news! https://t.co/pnuOmzEk4H
+1118237216935940097	left
+Pelosi admires Ocasio-Cortez's passion. https://t.co/B9mHRC7Xoi
+1118245626586771456	left
+RT @___wait4it___: This satire is amazing. I laughed out loud several times 👏👏👏 https://t.co/mpUqAdppch
+1118219383623622658	left
+RT @therealjackay: I want to buy the book! https://t.co/efQAIQkWdc
+1118172594006626306	left
+RT @teemoneyusa: One of my favorite surveys in awhile! https://t.co/vd6sZUPKb9
+1118231171975004161	left
+RT @BBKogan: New video of @taxjusticewonk and me, heavily inspired by the amazing work from @eisingerj and @paulkiel, with the biggest of h…
+1118211405260390401	left
+RT @BrianHance: This is good. https://t.co/bjCosL7zrd
+True positives: 3	False positives: 5	True negatives: 127	False negatives: 19
+Precision: 0.375	Recall: 0.136	F1-score: 0.200
+1118217367794933760	left
+Organizing to support a particular candidate is great. Thinking that Bernie is unelectable is totally your right. B… https://t.co/B9qVdEFTPN
+1117915637337272321	right
+Who could've guessed that boycotting a pre-Rosh Hashana call with the president, boycotting Chanukah party, and cal… https://t.co/XvCPlQcHmF
+1118229803096846336	right
+Indeed. And good luck to all Tur-Dokoupils! https://t.co/JVl2Dk4XkG
+1117888774136971264	left
+Obviously this ends with @kmanguward @nickgillespie and I discussing the latest episode Game of Thrones. https://t.co/QmwsB9cxCw
+1117932183233204224	left
+Good news and suggests the firefighters did absolutely the best that could have possibly been done https://t.co/aQAxl0F1si
+1118183524790616064	left
+RT @benshapiro: Wonderful, important cause. Just donated. Thanks for tweeting this, @yashar! https://t.co/jHldWy5Dul
+1118225277186904066	left
+@mattklewis @mkhammer Wonderful. Thank you.
+1118140086036705282	left
+lol https://t.co/jqRokXB9wb via @TPM
+1118155023849017345	right
+So weird to watch Crazy Bernie on @FoxNews. Not surprisingly, @BretBaier and the “audience” was so smiley and nice.… https://t.co/MsOz4iMVNi
+1117988794454638604	left
+Living my best life. https://t.co/dUwq2QpCIX
+1118211220539084800	left
+RT @RachelATC: This thread is hilarious! https://t.co/q2FJ1r1Pzq
+True positives: 5	False positives: 2	True negatives: 123	False negatives: 24
+Precision: 0.714	Recall: 0.172	F1-score: 0.278
+1118216612224602114	left
+RT @AndDube: So good [she said, cackling] https://t.co/hvmJ6EOqJv
+1118222554815238144	left
+RT @MarissaOsman: iconic https://t.co/WLqOZ6rBb2
+1118243638998458368	left
+RT @Missapae: This thread is everything. In a good way. https://t.co/UmA0VBaTip
+1118235569191100420	left
+Lunchtime Photo https://t.co/k15Yxa8Jdw https://t.co/EVkAbNFCKM
+1118221007830048768	left
+RT @moniquita1020: This....is magnificent. https://t.co/OoqqsX5gG1
+1117891575458099200	left
+RT @yashar: Congratulations to the fabulous @susannecraig, @DavidBarstow, and @russbuettner on their well-deserved #Pulitzer for their exte…
+1118235243100684290	left
+RT @DavidZizmor: Now THIS is some good satire. https://t.co/5A9gybBLs1
+True positives: 5	False positives: 6	True negatives: 113	False negatives: 30
+Precision: 0.455	Recall: 0.143	F1-score: 0.217
+1118197002502836225	left
+lol https://t.co/NUVpht9jeR via @TPM
+1118232016930201603	left
+RT @mollywidstrom: this is amazing https://t.co/RM1aPpKsn1
+1118213111620804609	left
+RT @EndSim: This thread is a good thread. You should read this thread if you like good threads. #thread https://t.co/Fepeup4HTg
+1118142655035334656	left
+RT @JohnEkdahl: This is hilarious https://t.co/gTfarm21Pj
+1118164979994251272	left
+Civically illiterate nonsense. https://t.co/aEyNE7c0oJ
+1118239494845685760	left
+RT @rrmndr: This. Is. AMAZING. https://t.co/VvY5WyzSZl
+1118199249735421953	left
+RT @SteveKornacki: Sanders' fav/unfav with Dems in the latest Morning Consult is 74-16%. There's a scenario where he starts winning primari…
+1117859902909603843	left
+Informative thread. https://t.co/mRrW06nL5d
+1118227949789024257	left
+Shots fired. https://t.co/PaT4laFHgm
+1118231372466933761	left
+correct https://t.co/WlOcM12QXf
+1118235221734899718	left
+RT @ltrandazzo: Super important thread. https://t.co/aItMcQnUL7
+1118204013395181568	right
+Oh dear https://t.co/wWiI7YpIOM
+1117957314403639296	right
+It was the best of (ex) presidents. It was the worst of (current) presidents. https://t.co/pNync3n4pg
+True positives: 1	False positives: 1	True negatives: 131	False negatives: 21
+Precision: 0.500	Recall: 0.045	F1-score: 0.083
+1118142031224872961	left
+lol https://t.co/IzAmQnSiqG via @TPM
+1117989255840698369	right
+RT @Fahrenthold: .@hannahdreier embodies the best of what journalists do, w/ bravery, patience, compassion and great writing. Wonderful to…
+1118144955426455554	left
+thread https://t.co/X4D2VeL4lr
+1118197325317509121	right
+Springtime vibes. 🌿🌺🍏 https://t.co/X8N9Ev33YR https://t.co/QmDmTfbq9d
+True positives: 3	False positives: 3	True negatives: 123	False negatives: 25
+Precision: 0.500	Recall: 0.107	F1-score: 0.176
+1117947435991617538	left
+Thanks! https://t.co/GKpZhuyYg3 https://t.co/iLW5HKspgd
+1117990578124464128	right
+Good reminder. https://t.co/8NG1yI7Vqa
+1118213225106083842	left
+RT @mobilmandy: I spit coffee. DYING! These conspiracies are the best! https://t.co/l4g2t8XmBJ
+1118214236134694914	right
+best review so far https://t.co/DB8TiJJLSk https://t.co/FEUb1TsSJy
+1118222471705055234	left
+RT @phattyassid: this is some funny funny shit.  note for you #maga idiots.: this is satire. https://t.co/RLUFjzM0D4
+1118204587633197058	left
+conservative conspiracies are just the best writing prompts. the best.
+1118165392130740225	left
+That's also bad. https://t.co/n2efoI4iEU
+1118235213103026178	left
+RT @GwailoMD: He literally fanfics the news. Hilarious! https://t.co/xHWKSKps9b
+1118226697013399555	right
+Not a feature. https://t.co/JzW1MDhTvI
+1118219056635699200	right
+At my first Aloft hotel. Is it supposed to be for millennials, or just broadly hip? @jbarro @garyleff
+True positives: 5	False positives: 5	True negatives: 124	False negatives: 20
+Precision: 0.500	Recall: 0.200	F1-score: 0.286
+1118125142025043970	left
+None of your favorite 2020 candidates are perfect (nor were Obama or Hillary).
+1118144247755149312	right
+Disgusting https://t.co/1EPF1NHOKL
+1118207477487734785	left
+RT @solitarykitsch: Lol...this is brilliant. https://t.co/HkXi2sRm8i
+1118219293156618242	left
+RT @mcnamee_kevin: Oliver is really fucking good at this. https://t.co/AOwYEX6PZW
+1118173871759396864	left
+Better a martyr than a nominee. https://t.co/pApGVBqdUB
+1118116803983609856	left
+Drama https://t.co/T1MHcb5jk9
+1118212442511876097	right
+Happy Spaniel https://t.co/gP6I4l0oHR
+1118215275877490688	left
+RT @JRojo1212: This thread is AMAZING https://t.co/G2wmRhl4CT
+1118125142025043970	left
+None of your favorite 2020 candidates are perfect (nor were Obama or Hillary).
+1118121858136780801	left
+RT @KristiSpeights: Thoroughly enjoyed this interview with @mkhammer. She is authentic, relatable, intelligent, and funny. Love her for say…
+1118252938105896963	left
+This is good stuff. https://t.co/1LpXG7Y9bu
+1118256607324975106	left
+Terrific news, congrats https://t.co/nQuBpvOPzm
+True positives: 2	False positives: 6	True negatives: 123	False negatives: 22
+Precision: 0.250	Recall: 0.083	F1-score: 0.125
+1118146590173224960	left
+jamaican schoolchildren ftw https://t.co/DZFbmY4311
+1117879483636142084	left
+Regarding relics like the crown of thorns, I'm highly skeptical of them.  What makes the crown unique among all the… https://t.co/df8MBc0amx
+1118215240754388992	right
+RT @yokatykatikate: THE BEST THING TODAY https://t.co/CSYEW4g1NO
+1118236534434672646	left
+YAY!!!!!! https://t.co/huIvgUhf4T
+1118210495322972160	right
+Spot what's historic about this game https://t.co/vI3Yv6oWH8
+1118219390539960320	right
+Stormy is Bathsheba basically
+1118211484184715264	right
+Game, set, match @MichaelRStrain https://t.co/CbN0xJHEJL
+1118227834890326019	right
+“Access" https://t.co/udIYvvEVHr
+1118165627393445888	left
+RT @ParkerMolloy: Lol https://t.co/uWwXpFMUif
+1118211275375423497	left
+RT @aleiasmoon: chuckled, blackly.    Brilliant, blackishly https://t.co/PS1vJ2Q1v8
+1117953174059585536	right
+Watch/listen here https://t.co/EGAddKKnKo https://t.co/FPYb2TGAjx
+1117943926911115265	left
+All the best to you guys. Mayor Pete is one impressive guy. Great to see him running. https://t.co/lGaXY0BxiM
+1118235215732908038	left
+Breaking, from the 6th Circuit https://t.co/gNgIHZiLBn https://t.co/3lhqOj8pqf
+1117865271316897792	left
+RT @JessicaTaylor: Wow, that is really bad https://t.co/zl7eCTFTi5

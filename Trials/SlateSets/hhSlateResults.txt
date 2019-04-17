@@ -1,0 +1,85 @@
+Estimated accuracy: 92.46263807667316
+True positives: 0	False positives: 1	True negatives: 145	False negatives: 8
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1118222546028118018	left
+Yep https://t.co/uXBpoQhXIW
+True positives: 2	False positives: 2	True negatives: 144	False negatives: 6
+Precision: 0.500	Recall: 0.250	F1-score: 0.333
+1118142031224872961	left
+lol https://t.co/IzAmQnSiqG via @TPM
+1118197002502836225	left
+lol https://t.co/NUVpht9jeR via @TPM
+1118128545228783616	left
+ICYMI, @jackbutler4815 done good. https://t.co/zk3GJCQahc
+1118227949789024257	left
+Shots fired. https://t.co/PaT4laFHgm
+True positives: 0	False positives: 1	True negatives: 148	False negatives: 5
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1117938039265923072	left
+Jealousy. https://t.co/yHTvSlVopz
+1118197325317509121	right
+Springtime vibes. 🌿🌺🍏 https://t.co/X8N9Ev33YR https://t.co/QmDmTfbq9d
+True positives: 2	False positives: 0	True negatives: 147	False negatives: 5
+Precision: 1.000	Recall: 0.286	F1-score: 0.444
+1118211405260390401	left
+RT @BrianHance: This is good. https://t.co/bjCosL7zrd
+1118165627393445888	left
+RT @ParkerMolloy: Lol https://t.co/uWwXpFMUif
+True positives: 1	False positives: 2	True negatives: 141	False negatives: 10
+Precision: 0.333	Recall: 0.091	F1-score: 0.143
+1118001081579999233	right
+Retasking to Queen
+1118219390539960320	right
+Stormy is Bathsheba basically
+1118164979994251272	left
+Civically illiterate nonsense. https://t.co/aEyNE7c0oJ
+1118140086036705282	left
+lol https://t.co/jqRokXB9wb via @TPM
+1118227834890326019	left
+“Access" https://t.co/udIYvvEVHr
+True positives: 2	False positives: 0	True negatives: 149	False negatives: 3
+Precision: 1.000	Recall: 0.400	F1-score: 0.571
+1118211352600948738	left
+RT @Aratzio: Brilliant, absofuckingly brilliant thread. https://t.co/ptTKq5mPQW
+1118239494845685760	left
+RT @rrmndr: This. Is. AMAZING. https://t.co/VvY5WyzSZl
+True positives: 1	False positives: 0	True negatives: 146	False negatives: 7
+Precision: 1.000	Recall: 0.125	F1-score: 0.222
+1118207477487734785	left
+RT @solitarykitsch: Lol...this is brilliant. https://t.co/HkXi2sRm8i
+1117990578124464128	right
+Good reminder. https://t.co/8NG1yI7Vqa
+True positives: 0	False positives: 1	True negatives: 150	False negatives: 3
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1118165392130740225	left
+That's also bad. https://t.co/n2efoI4iEU
+1117973250317914112	right
+A great American heritage. https://t.co/eqoW49Zw6z
+True positives: 1	False positives: 4	True negatives: 141	False negatives: 8
+Precision: 0.200	Recall: 0.111	F1-score: 0.143
+1117947435991617538	left
+Thanks! https://t.co/GKpZhuyYg3 https://t.co/iLW5HKspgd
+1118216482096386050	left
+RT @archpundit: Beautiful. https://t.co/rWNAxhFj6I
+1118212442511876097	right
+Happy Spaniel https://t.co/gP6I4l0oHR
+1117865271316897792	left
+RT @JessicaTaylor: Wow, that is really bad https://t.co/zl7eCTFTi5
+1118231372466933761	right
+correct https://t.co/WlOcM12QXf
+1117955028604596224	left
+Devastating. https://t.co/QqpwniWD5j
+1118237216935940097	left
+Pelosi admires Ocasio-Cortez's passion. https://t.co/B9mHRC7Xoi
+True positives: 1	False positives: 2	True negatives: 146	False negatives: 4
+Precision: 0.333	Recall: 0.200	F1-score: 0.250
+1118232016930201603	left
+RT @mollywidstrom: this is amazing https://t.co/RM1aPpKsn1
+1118144247755149312	right
+Disgusting https://t.co/1EPF1NHOKL
+1118159017413574658	right
++1 https://t.co/hsW2Vn3LAV
+1118256607324975106	left
+Terrific news, congrats https://t.co/nQuBpvOPzm
+1117917756710694917	left
+Fantastic news! https://t.co/pnuOmzEk4H

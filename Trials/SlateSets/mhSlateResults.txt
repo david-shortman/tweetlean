@@ -1,0 +1,107 @@
+Estimated accuracy: 84.47043534762832
+True positives: 0	False positives: 0	True negatives: 142	False negatives: 12
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+1118128545228783616	right
+ICYMI, @jackbutler4815 done good. https://t.co/zk3GJCQahc
+True positives: 0	False positives: 0	True negatives: 141	False negatives: 13
+Precision: 0.000	Recall: 0.000	F1-score: 0.000
+True positives: 3	False positives: 4	True negatives: 136	False negatives: 11
+Precision: 0.429	Recall: 0.214	F1-score: 0.286
+1118256607324975106	left
+Terrific news, congrats https://t.co/nQuBpvOPzm
+1118144955426455554	left
+thread https://t.co/X4D2VeL4lr
+1118207477487734785	left
+RT @solitarykitsch: Lol...this is brilliant. https://t.co/HkXi2sRm8i
+1118237216935940097	left
+Pelosi admires Ocasio-Cortez's passion. https://t.co/B9mHRC7Xoi
+1118243638998458368	left
+RT @Missapae: This thread is everything. In a good way. https://t.co/UmA0VBaTip
+1118142031224872961	left
+lol https://t.co/IzAmQnSiqG via @TPM
+1118252938105896963	left
+This is good stuff. https://t.co/1LpXG7Y9bu
+True positives: 2	False positives: 1	True negatives: 144	False negatives: 7
+Precision: 0.667	Recall: 0.222	F1-score: 0.333
+1118211220539084800	left
+RT @RachelATC: This thread is hilarious! https://t.co/q2FJ1r1Pzq
+1118204013395181568	right
+Oh dear https://t.co/wWiI7YpIOM
+1118235243100684290	left
+RT @DavidZizmor: Now THIS is some good satire. https://t.co/5A9gybBLs1
+1118117849493536768	right
+Contempt https://t.co/OGu99sYdOv
+1117955028604596224	right
+Devastating. https://t.co/QqpwniWD5j
+1118222546028118018	left
+Yep https://t.co/uXBpoQhXIW
+True positives: 1	False positives: 1	True negatives: 144	False negatives: 8
+Precision: 0.500	Recall: 0.111	F1-score: 0.182
+1117917756710694917	left
+Fantastic news! https://t.co/pnuOmzEk4H
+1118215275877490688	left
+RT @JRojo1212: This thread is AMAZING https://t.co/G2wmRhl4CT
+True positives: 1	False positives: 1	True negatives: 134	False negatives: 18
+Precision: 0.500	Recall: 0.053	F1-score: 0.095
+1118188509561597952	left
+Beautiful piece. @RachelDonadio is daughter of my favorite professor at @Middlebury. Her work is amazing. https://t.co/Z71ZvFZSxs
+1118239494845685760	left
+RT @rrmndr: This. Is. AMAZING. https://t.co/VvY5WyzSZl
+True positives: 1	False positives: 3	True negatives: 141	False negatives: 9
+Precision: 0.250	Recall: 0.100	F1-score: 0.143
+1118211405260390401	left
+RT @BrianHance: This is good. https://t.co/bjCosL7zrd
+1117865271316897792	left
+RT @JessicaTaylor: Wow, that is really bad https://t.co/zl7eCTFTi5
+1117859902909603843	left
+Informative thread. https://t.co/mRrW06nL5d
+1118227834890326019	right
+“Access" https://t.co/udIYvvEVHr
+1118245626586771456	left
+RT @___wait4it___: This satire is amazing. I laughed out loud several times 👏👏👏 https://t.co/mpUqAdppch
+True positives: 2	False positives: 1	True negatives: 139	False negatives: 12
+Precision: 0.667	Recall: 0.143	F1-score: 0.235
+1118221007830048768	left
+RT @moniquita1020: This....is magnificent. https://t.co/OoqqsX5gG1
+1117990578124464128	right
+Good reminder. https://t.co/8NG1yI7Vqa
+1118144247755149312	right
+Disgusting https://t.co/1EPF1NHOKL
+1118142655035334656	left
+RT @JohnEkdahl: This is hilarious https://t.co/gTfarm21Pj
+1118140086036705282	left
+lol https://t.co/jqRokXB9wb via @TPM
+True positives: 3	False positives: 2	True negatives: 137	False negatives: 12
+Precision: 0.600	Recall: 0.200	F1-score: 0.300
+1118165392130740225	right
+That's also bad. https://t.co/n2efoI4iEU
+1118212442511876097	right
+Happy Spaniel https://t.co/gP6I4l0oHR
+1118232016930201603	left
+RT @mollywidstrom: this is amazing https://t.co/RM1aPpKsn1
+1118197002502836225	left
+lol https://t.co/NUVpht9jeR via @TPM
+1118231372466933761	right
+correct https://t.co/WlOcM12QXf
+1118245525525020673	right
+RT @susikabusi: Hilarious 😂👇🏽👇🏽👇🏽 https://t.co/0uB45RDEic
+1118165627393445888	left
+RT @ParkerMolloy: Lol https://t.co/uWwXpFMUif
+1118245619079032834	left
+RT @laurenpgiles: OMG. I died laughing. https://t.co/6Nddf1PAkS
+1118219390539960320	left
+Stormy is Bathsheba basically
+True positives: 2	False positives: 2	True negatives: 133	False negatives: 16
+Precision: 0.500	Recall: 0.111	F1-score: 0.182
+1118211352600948738	left
+RT @Aratzio: Brilliant, absofuckingly brilliant thread. https://t.co/ptTKq5mPQW
+1117947435991617538	left
+Thanks! https://t.co/GKpZhuyYg3 https://t.co/iLW5HKspgd
+1118216482096386050	right
+RT @archpundit: Beautiful. https://t.co/rWNAxhFj6I
+1118204587633197058	left
+conservative conspiracies are just the best writing prompts. the best.
+1118159017413574658	right
++1 https://t.co/hsW2Vn3LAV
+1118125142025043970	left
+None of your favorite 2020 candidates are perfect (nor were Obama or Hillary).
