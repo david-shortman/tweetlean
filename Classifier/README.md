@@ -46,7 +46,7 @@ PATH_TO_REPORT is where the .txt report file will be written.
 
 Example command:
 
-`mvn exec:java -Dexec.mainClass="com.davidmccoy.solution.App" -Dexec.args="--dataFile '../Modeler/tweet_vectors.arff' --modelFile '../Modeler/tweets.model' --tweetFile '../Trials/Round 3/round_3_tweets_alt.json'" -q > sample_report.txt`
+`mvn exec:java -Dexec.mainClass="com.davidmccoy.solution.App" -Dexec.args="--dataFile '../Trials/Round 3/round_3_tweets_alt.arff' --modelFile '../Modeler/slate_SMO.model' --tweetFile '../Trials/Round 3/round_3_tweets_alt.json'" -q > sample_report.txt`
 
 ## Output
 

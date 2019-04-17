@@ -50,10 +50,13 @@ public final class App {
         for (int j = 0; j < filteredInst.size(); j++) {
             int classifiedId = (int) cls.classifyInstance(filteredInst.get(j));
             String className = inst.classAttribute().value(classifiedId);
-            if (className.compareTo("irrelevant") != 0) {
-                System.out.println(String.format("%s\t%s", inst.get(j).stringValue(0), className));
-                System.out.println(tweets.get(inst.get(j).stringValue(0)));
-            }
+            JsonObject tweet = new JsonObject();
+            String id = inst.get(j).stringValue(0);
+            tweet.addProperty("id", id);
+            tweet.addProperty("class", className);
+            String text = tweets.get(inst.get(j).stringValue(0));
+            tweet.addProperty("text", text);
+            System.out.println(tweet.toString());
         }
     }
 

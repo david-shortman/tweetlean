@@ -12,4 +12,4 @@ Our [Scraper](https://github.com/david-mccoy/tweetlean/tree/master/Scraper) grab
 
 Our [Modeler](https://github.com/david-mccoy/tweetlean/tree/master/Modeler) transforms a list of tweets into vectors using word2vec and then runs an SMO classifier on the tweets to build a model to tag tweets as left leaning or right leaning. 
 
-Our [Classifer](https://github.com/david-mccoy/tweetlean/tree/master/Classifer) takes in an unclassified set of tweets and tags them as left leaning, right leaning, or nonpartisan.
+Our [Classifer](https://github.com/david-mccoy/tweetlean/tree/master/Classifier) takes in an unclassified set of tweets and tags them as left leaning, right leaning, or nonpartisan.

@@ -1,0 +1,79 @@
+import { Component } from '@angular/core';
+import { Sort } from '@angular/material';
+
+export interface Dessert {
+  calories: number;
+  carbs: number;
+  fat: number;
+  name: string;
+  protein: number;
+}
+
+@Component({
+  selector: 'app-root',
+  templateUrl: './app.component.html',
+  styleUrls: ['./app.component.css']
+})
+export class AppComponent {
+  desserts: Dessert[] = [
+    { name: 'Frozen yogurt', calories: 159, fat: 6, carbs: 24, protein: 4 },
+    { name: 'Ice cream sandwich', calories: 237, fat: 9, carbs: 37, protein: 4 },
+    { name: 'Eclair', calories: 262, fat: 16, carbs: 24, protein: 6 },
+    { name: 'Cupcake', calories: 305, fat: 4, carbs: 67, protein: 4 },
+    { name: 'Gingerbread', calories: 356, fat: 16, carbs: 49, protein: 4 },
+    { name: 'Banana', calories: 305, fat: 4, carbs: 67, protein: 4 },
+    { name: 'Porkbelly', calories: 356, fat: 16, carbs: 49, protein: 4 },
+    { name: 'Jam Snack', calories: 305, fat: 4, carbs: 67, protein: 4 },
+    { name: 'Pickel Rickle', calories: 356, fat: 16, carbs: 49, protein: 4 },
+    { name: 'The Big Coco', calories: 305, fat: 4, carbs: 67, protein: 4 },
+    { name: 'Marshmalone', calories: 356, fat: 16, carbs: 49, protein: 4 },
+  ];
+
+  sortedData: Dessert[];
+  pagedData: Dessert[];
+  tableLength = this.desserts.length;
+  pageSize = 4;
+  pageSizeOptions = [4, 5];
+  pageIndex = 0;
+
+  constructor() {
+    this.sortedData = this.desserts.slice();
+    this.updateTable({pageIndex: 0, pageSize: this.pageSize});
+  }
+
+  updateTable(e) {
+    this.pageIndex = e.pageIndex;
+    let reducedData = new Array<Dessert>();
+    let startIndex = this.pageIndex * e.pageSize;
+    let endIndex = startIndex + e.pageSize + 1;
+    for (let i = startIndex; i < this.tableLength && i < endIndex; i++) {
+      reducedData.push(this.sortedData[i]);
+    }
+    this.pagedData = reducedData;
+  }
+
+  sortData(sort: Sort) {
+    const data = this.desserts.slice();
+    if (!sort.active || sort.direction === '') {
+      this.sortedData = data;
+      return;
+    }
+
+    this.sortedData = data.sort((a, b) => {
+      const isAsc = sort.direction === 'asc';
+      switch (sort.active) {
+        case 'name': return compare(a.name, b.name, isAsc);
+        case 'calories': return compare(a.calories, b.calories, isAsc);
+        case 'fat': return compare(a.fat, b.fat, isAsc);
+        case 'carbs': return compare(a.carbs, b.carbs, isAsc);
+        case 'protein': return compare(a.protein, b.protein, isAsc);
+        default: return 0;
+      }
+    });
+    this.updateTable({pageIndex: this.pageIndex, pageSize: this.pageSize})
+  }
+}
+
+function compare(a: number | string, b: number | string, isAsc: boolean) {
+  return (a < b ? -1 : 1) * (isAsc ? 1 : -1);
+}
