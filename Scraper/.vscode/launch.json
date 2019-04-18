@@ -24,11 +24,8 @@
             //     "vox-com-staff1,voxdotcom,left"
             // ]
             "args": [
-                "--outname",
-                "round_3_tweets.json",
-                "--sources",
-                "conservative-voices,bponsot,right",
-                "liberals,mattklewis,left"
+                "--query",
+                "christchurch"
             ]
         },
         {

@@ -55,17 +55,16 @@ def clean_tweet(tweet):
     Utility function to clean tweet text by removing links, special characters
     using simple regex statements.
     '''
-    return ' '.join(re.sub("(@[A-Za-z0-9]+)|([^0-9A-Za-z \t])|(\\w+:\\/\\/\\S+)", " ", tweet).split())
+    return ' '.join(re.sub("(@[A-Za-z0-9]+)|([^0-9A-Za-z \t])|(\\w+:\\/\\/\\S+)|(RT)", " ", tweet).split())
 
 
 def load_tweets(fname):
     tweets = []
     for line in open(fname):
         tweet = json.loads(line)
-        label = tweet["lean"]
         id_str = tweet["id"]
         text = tweet["text"]
-        tweets.append([id_str, label, text])
+        tweets.append([id_str, text])
     return tweets
 
 
@@ -74,24 +73,23 @@ def generate_arff_header(f):
     f.write('@attribute id_str string\n')
     for i in range(300):
         f.write('@attribute feature%s numeric\n' % i)
-    f.write('@attribute class { left, right, irrelevant }\n')
+    f.write('@attribute class { left, right, irrelevant, unknown }\n')
     f.write('\n')
 
 
 def generate_arff_data(f, tweets, dta):
     f.write('@data\n')
-    for id_num, label, text in tweets:
-        vector = w2v_vector(dta, clean_tweet(text), label)
+    for id_num, text in tweets:
+        vector = w2v_vector(dta, clean_tweet(text))
         if vector:
-            f.write('\'%s\',%s,%s\n' % (id_num,','.join(vector), label))
+            f.write('\'%s\',%s,unknown\n' % (id_num,','.join(vector)))
 
 
-def w2v_vector(dta, text, label):
+def w2v_vector(dta, text):
     """
     Given a text, generate Word2Vec vector and return it
     :param dta: DeepTextAnalyzer object
     :param text: input text
-    :param label: input label
     """
     vector = dta.txt2avg_vector(text)
     if vector is None:

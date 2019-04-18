@@ -16,7 +16,7 @@
             "request": "launch",
             "mainClass": "com.davidmccoy.solution.App",
             "projectName": "solution",
-            "args": "--dataFile '../Trials/Round 3/round_3_tweets_alt_a.arff' --modelFile '../Modeler/slate_SMO.model' --tweetFile '../Trials/Round 3/round_3_tweets_alt.json'"
+            "args": "--dataFile abortion_vectors.arff --modelFile '../Models/slate_SMO.model' --tweetFile '../Data/abortion_tweets.json'"
         },
         {
             "type": "java",

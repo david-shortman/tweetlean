@@ -18,7 +18,7 @@ def clean_tweet(tweet):
     Utility function to clean tweet text by removing links, special characters
     using simple regex statements.
     '''
-    return ' '.join(re.sub("(@[A-Za-z0-9]+)|([^0-9A-Za-z \t])|(\\w+:\\/\\/\\S+)", " ", tweet).split())
+    return ' '.join(re.sub("(@[A-Za-z0-9]+)|([^0-9A-Za-z \t])|(\\w+:\\/\\/\\S+)|(RT)", " ", tweet).split())
 
 
 def get_tweet_sentiment(tweet, intensity):
@@ -68,11 +68,13 @@ for argument in sys.argv:
         tweet_list = t.lists.show(
             slug=list_name, owner_screen_name=source_name)
         tweet_iter = t.lists.statuses(list_id=tweet_list["id"], count=200)
+        read_ids = {}
         for repeat in range(0, 200):
             with open(outname, "a") as file:
                 last_id = 0
                 for tweet in tweet_iter:
-                    if "created_at" in tweet:
+                    if not tweet["id"] in read_ids and "created_at" in tweet:
+                        read_ids[tweet["id"]] = tweet["id"]
                         last_id = tweet["id"]
                         tweet["softSentiment"] = get_tweet_sentiment(
                             tweet["text"], .01)
@@ -89,6 +91,7 @@ for argument in sys.argv:
                         tweet["lean"] = lean
                         reduced_tweet = {key: tweet[key]
                                          for key in ["id", "text", "softSentiment", "mediumSentiment", "harshSentiment", "softSubjectivity", "mediumSubjectivity", "harshSubjectivity", "lean"]}
+                        reduced_tweet["text"] = clean_tweet(tweet["text"])
                         file.write(dumps(reduced_tweet) + "\n")
                     print("read some tweet at ", str(time()),
                           "| elapsed time: ", str(time() - start))

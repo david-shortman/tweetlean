@@ -1,12 +1,13 @@
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
 import { Sort } from '@angular/material';
+import abortionTweets from '../assets/master_abortion_classified.json';
+import donaldTrumpTweets from '../assets/master_donald_trump_tweets_classified.json';
+import aocTweets from '../assets/master_AOC_classified.json';
 
-export interface Dessert {
-  calories: number;
-  carbs: number;
-  fat: number;
-  name: string;
-  protein: number;
+export interface Tweet {
+  id: string,
+  class: string,
+  text: string
 }
 
 @Component({
@@ -15,35 +16,68 @@ export interface Dessert {
   styleUrls: ['./app.component.css']
 })
 export class AppComponent {
-  desserts: Dessert[] = [
-    { name: 'Frozen yogurt', calories: 159, fat: 6, carbs: 24, protein: 4 },
-    { name: 'Ice cream sandwich', calories: 237, fat: 9, carbs: 37, protein: 4 },
-    { name: 'Eclair', calories: 262, fat: 16, carbs: 24, protein: 6 },
-    { name: 'Cupcake', calories: 305, fat: 4, carbs: 67, protein: 4 },
-    { name: 'Gingerbread', calories: 356, fat: 16, carbs: 49, protein: 4 },
-    { name: 'Banana', calories: 305, fat: 4, carbs: 67, protein: 4 },
-    { name: 'Porkbelly', calories: 356, fat: 16, carbs: 49, protein: 4 },
-    { name: 'Jam Snack', calories: 305, fat: 4, carbs: 67, protein: 4 },
-    { name: 'Pickel Rickle', calories: 356, fat: 16, carbs: 49, protein: 4 },
-    { name: 'The Big Coco', calories: 305, fat: 4, carbs: 67, protein: 4 },
-    { name: 'Marshmalone', calories: 356, fat: 16, carbs: 49, protein: 4 },
-  ];
 
-  sortedData: Dessert[];
-  pagedData: Dessert[];
-  tableLength = this.desserts.length;
-  pageSize = 4;
-  pageSizeOptions = [4, 5];
+  sortedData: Tweet[];
+  pagedData: Tweet[];
+  pageSize = 20;
+  pageSizeOptions = [20, 50, 100];
   pageIndex = 0;
+  tweetlists = [
+    {
+      name: "Donald Trump",
+      value: "donald trump"
+    },
+    {
+      name: "Abortion",
+      value: "abortion"
+    },
+    {
+      name: "AOC",
+      value: "aoc"
+    }
+  ];
+  selectedTweetlist = "";
+  selectedTweets = new Array<Tweet>();
 
   constructor() {
-    this.sortedData = this.desserts.slice();
-    this.updateTable({pageIndex: 0, pageSize: this.pageSize});
+    this.sortedData = this.tweets.slice();
+    this.updateTable({ pageIndex: 0, pageSize: this.pageSize });
+  }
+
+  filterTweets = function () {
+    return this.selectedTweets.filter((tweet) => {
+      return tweet.class != "irrelevant";
+    });
+  }
+
+  tweets: Tweet[] = this.filterTweets();
+  tableLength = this.tweets.length;
+
+  tweetsSelectionChange() {
+    console.log(this.selectedTweetlist);
+    switch (this.selectedTweetlist) {
+      case "donald trump":
+        this.selectedTweets = donaldTrumpTweets;
+        break;
+      case "abortion":
+        this.selectedTweets = abortionTweets;
+        break;
+      case "aoc":
+        this.selectedTweets = aocTweets;
+        break;
+      default:
+        break;
+    }
+    this.tweets = this.filterTweets();
+    this.sortedData = this.tweets;
+    this.pageIndex = 0;
+    this.tableLength = this.tweets.length;
+    this.updateTable({ pageIndex: this.pageIndex, pageSize: this.pageSize });
   }
 
   updateTable(e) {
     this.pageIndex = e.pageIndex;
-    let reducedData = new Array<Dessert>();
+    let reducedData = new Array<Tweet>();
     let startIndex = this.pageIndex * e.pageSize;
     let endIndex = startIndex + e.pageSize + 1;
     for (let i = startIndex; i < this.tableLength && i < endIndex; i++) {
@@ -53,7 +87,7 @@ export class AppComponent {
   }
 
   sortData(sort: Sort) {
-    const data = this.desserts.slice();
+    const data = this.tweets.slice();
     if (!sort.active || sort.direction === '') {
       this.sortedData = data;
       return;
@@ -62,15 +96,11 @@ export class AppComponent {
     this.sortedData = data.sort((a, b) => {
       const isAsc = sort.direction === 'asc';
       switch (sort.active) {
-        case 'name': return compare(a.name, b.name, isAsc);
-        case 'calories': return compare(a.calories, b.calories, isAsc);
-        case 'fat': return compare(a.fat, b.fat, isAsc);
-        case 'carbs': return compare(a.carbs, b.carbs, isAsc);
-        case 'protein': return compare(a.protein, b.protein, isAsc);
+        case 'class': return compare(a.class, b.class, isAsc);
         default: return 0;
       }
     });
-    this.updateTable({pageIndex: this.pageIndex, pageSize: this.pageSize})
+    this.updateTable({ pageIndex: this.pageIndex, pageSize: this.pageSize });
   }
 }
 

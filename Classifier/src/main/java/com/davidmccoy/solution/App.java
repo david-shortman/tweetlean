@@ -47,8 +47,11 @@ public final class App {
 
         Instances filteredInst = Filter.useFilter(inst, remove);
 
+        System.out.println("[");
         for (int j = 0; j < filteredInst.size(); j++) {
             int classifiedId = (int) cls.classifyInstance(filteredInst.get(j));
+            double[] confidences = cls.distributionForInstance(filteredInst.get(j));
+            double confidence = confidences[classifiedId];
             String className = inst.classAttribute().value(classifiedId);
             JsonObject tweet = new JsonObject();
             String id = inst.get(j).stringValue(0);
@@ -56,8 +59,14 @@ public final class App {
             tweet.addProperty("class", className);
             String text = tweets.get(inst.get(j).stringValue(0));
             tweet.addProperty("text", text);
-            System.out.println(tweet.toString());
+            tweet.addProperty("confidence", Double.toString(confidence));
+            String endingComma = "";
+            if (j< filteredInst.size()-1) {
+                endingComma = ",";
+            }
+            System.out.println(tweet.toString()+endingComma);
         }
+        System.out.println("]");
     }
 
     /**

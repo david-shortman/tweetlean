@@ -1,29 +1,33 @@
-<!--The content below is only a placeholder and can be replaced.-->
 <div style="text-align:center">
   <h1>
     TweetLean Results
   </h1>
 </div>
-
-<table matSort (matSortChange)="sortData($event)">
+<div style="margin-left:auto;margin-right: auto; text-align: center">
+  <mat-form-field>
+    <mat-label>Twitter query</mat-label>
+    <mat-select (selectionChange)="tweetsSelectionChange()" [(ngModel)]="selectedTweetlist">
+      <mat-option *ngFor="let tweetlist of tweetlists" [value]="tweetlist.value" >
+        {{tweetlist.name}}
+      </mat-option>
+    </mat-select>
+  </mat-form-field>
+</div>
+<div style="margin-left:auto;margin-right: auto; width:400px">
+  <mat-paginator [(length)]="tableLength" [(pageSize)]="pageSize" [(pageSizeOptions)]="pageSizeOptions"
+    (page)="updateTable($event)">
+  </mat-paginator>
+</div>
+<table style="margin-left:auto;margin-right: auto" matSort (matSortChange)="sortData($event)">
   <tr>
-    <th mat-sort-header="name">Dessert (100g)</th>
-    <th mat-sort-header="calories">Calories</th>
-    <th mat-sort-header="fat">Fat (g)</th>
-    <th mat-sort-header="carbs">Carbs (g)</th>
-    <th mat-sort-header="protein">Protein (g)</th>
+    <th mat-sort-header="class">Lean</th>
+    <th>Tweet</th>
   </tr>
 
-  <tr *ngFor="let dessert of pagedData">
-    <td>{{dessert.name}}</td>
-    <td>{{dessert.calories}}</td>
-    <td>{{dessert.fat}}</td>
-    <td>{{dessert.carbs}}</td>
-    <td>{{dessert.protein}}</td>
+  <tr mat-row *ngFor="let tweet of pagedData">
+    <td style="width:100px">{{tweet.class}}</td>
+    <td style="width: 400px;">
+      <ngx-tweet tweetId={{tweet.id}}></ngx-tweet>
+    </td>
   </tr>
 </table>
-<mat-paginator [length]="tableLength"
-              [pageSize]="pageSize"
-              [pageSizeOptions]="pageSizeOptions"
-              (page)="updateTable($event)" >
-</mat-paginator>
