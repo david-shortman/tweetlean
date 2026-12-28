@@ -4,7 +4,7 @@ A 2019 college project that tried to tell whether a tweet leans left or right, r
 
 **The short version:** our strictest model reported 95.4% accuracy. Always answering "irrelevant" scores 95.3%.
 
-The interactive write-up lives in [`docs/`](docs/) and covers the goal, the concepts, what went wrong, the best we could have done with 2019 tools, how to approach it now, and where the lessons apply today. To view it locally:
+The site in [`docs/`](docs/) is written for people new to the subject. It explains machine learning from scratch, follows how computers went from counting words to language models, and uses this project's mistakes to show how to judge a result. To view it locally:
 
 ```bash
 python3 -m http.server --directory docs

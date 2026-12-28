@@ -12,13 +12,14 @@
 <body>
 <nav aria-label="Sections">
   <a href="./" class="brand">TweetLean</a>
-  <div><a href="./">The story</a><a href="#old">2019 model</a><a href="#new">Modern classifier</a><a href="#llm">Mini language model</a><a href="#score">Scoreboard</a></div>
+  <div><a href="./">Main page</a><a href="#old">2019 model</a><a href="#new">Small transformer</a><a href="#llm">Mini language model</a><a href="#score">Who did best?</a></div>
 </nav>
 
 <main>
 <header class="live-hero">
   <h1>Write a tweet. Watch three models read it.</h1>
-  <p class="lede">The first is our actual 2019 model, with the weights we saved back then. The other two are small modern models. Everything runs in your browser, and what you type never leaves it.</p>
+  <p class="lede">Each one tries to guess whether your tweet leans left or right, and you can watch every step. The first is our own model from a 2019 college class. The other two show what has changed since.</p>
+  <p>New to this? The <a href="./">main page</a> explains the ideas from the beginning. For now, one is enough: a <b>model</b> is a set of numbers, learned from examples, that turns an input into a guess. Everything here runs in your browser, so what you type stays with you.</p>
 </header>
 
 <div class="tweetbar" id="tweetbar">
@@ -29,54 +30,55 @@
 
 <section id="old">
   <h2>The 2019 model</h2>
+  <p>It sorts tweets into left, right or irrelevant, meaning not political. It learned from 7,504 tweets.</p>
 
   <div class="step">
-    <div><h3>1. Clean the text</h3><p>Links, @names, punctuation and “RT” are thrown away. So are hashtags’ # signs, emoji and apostrophes, which carry a lot of meaning on Twitter.</p></div>
+    <div><h3>1. Clean the text</h3><p>Text from the internet is messy, so programs often tidy it first. Ours threw away links, @names, punctuation, emoji and “RT”, Twitter’s old mark for a repost. That made things simpler, but an emoji or an exclamation mark can change what a tweet means.</p></div>
     <div class="panel"><p id="cleaned" class="cleaned"></p><p id="cleanNote" class="note"></p></div>
   </div>
 
   <div class="step">
-    <div><h3>2. Check the mood</h3><p>While training, a word list scored each tweet for emotion and opinion. Tweets scoring too low were labeled “irrelevant”, whatever they were about.</p><p>This step shaped the training labels only. The finished model never sees these scores.</p></div>
+    <div><h3>2. Check the mood</h3><p>To learn, the model needed examples of tweets that weren’t political. We used a list of words scored for emotion and opinion, and called a tweet “irrelevant” if it scored too low, whatever it was about.</p><p>This only shaped the examples it learned from. The finished model doesn’t see these scores for your tweet.</p></div>
     <div class="panel"><div id="mood" class="words"></div><div id="moodMeters"></div><p id="moodNote" class="note"></p></div>
   </div>
 
   <div class="tall" id="avgStep">
     <div class="step">
-      <div><h3>3. Turn words into numbers, and average</h3><p>Each word is swapped for its 300 word2vec numbers. Keep scrolling to add one word at a time. The last row is all the model gets: no order, no grammar.</p></div>
+      <div><h3>3. Turn words into numbers, and average</h3><p>Computers need numbers, so each word is swapped for 300 of them, from a 2013 tool called word2vec. Words with similar meanings have similar numbers. Each thin stripe is one number: teal is below zero, amber above.</p><p>Keep scrolling to blend in one word at a time. The bottom row is all the model gets. Word order is gone.</p></div>
       <div class="panel"><div id="wordRows"></div><div class="wordrow avg"><b id="avgLabel">Average</b><canvas id="avgCanvas" width="300" height="1"></canvas></div><p id="wordNote" class="note"></p></div>
     </div>
   </div>
 
   <div class="step">
-    <div><h3>4. Hold three contests</h3><p>A support vector machine compares two classes at a time, so three classes need three contests. Each one multiplies the 300 numbers by 300 learned weights and adds them up. The side it lands on gets a vote.</p></div>
-    <div class="panel"><div id="contests"></div><p id="oldVerdict" class="verdict" aria-live="polite"></p><p class="note">These weights come from the file we saved in 2019. Given the word averages we saved then, they reproduce all 3,553 labels we could check. Starting from raw text, as here, 99% match.</p></div>
+    <div><h3>4. Hold three contests</h3><p>Our kind of model, a support vector machine, can only choose between two options. With three options, it holds three contests.</p><p>In each one, the 300 numbers are multiplied by 300 <b>weights</b> and added up. Weights are what the model learned in training: how much each number counts, and toward which side. The total lands on one side, and that side gets a vote.</p></div>
+    <div class="panel"><div id="contests"></div><p id="oldVerdict" class="verdict" aria-live="polite"></p><p class="note">This is the real thing, read from the file we saved in 2019. Its answers here match 99% of the ones it gave back then.</p></div>
   </div>
 </section>
 
 <section id="new">
-  <h2>A modern classifier</h2>
-  <p>MiniLM is a small transformer with 22 million weights. It replaces word2vec and the averaging. A simple classifier trained on our 2019 tweets sits on top.</p>
-  <div class="panel loader" id="loadMini"><button>Load MiniLM (23 MB)</button><div class="progress" hidden><i></i></div><p class="note" aria-live="polite">Downloads from Hugging Face the first time, then your browser usually keeps it.</p></div>
+  <h2>A small transformer</h2>
+  <p>In 2017 came the <b>transformer</b>, a design that lets words influence each other’s meaning. MiniLM is a small one, with about 22 million weights. It had already read a great deal of text before we used it. We added a simple left-or-right model on top and trained only that part on our 2019 tweets.</p>
+  <div class="panel loader" id="loadMini"><button>Load MiniLM (23 MB)</button><div class="progress" hidden><i></i></div><p class="note" aria-live="polite">It comes from Hugging Face, a site that hosts free models. Your browser usually keeps it for next time.</p></div>
 
   <div class="gated" id="miniSteps" hidden>
     <div class="step">
-      <div><h3>1. Split into pieces</h3><p>Unusual words are broken into known pieces instead of being dropped. Two special markers show where the text starts and ends.</p></div>
+      <div><h3>1. Split into pieces</h3><p>The 2019 model skipped words it didn’t know. This one breaks them into smaller pieces it does know, called <b>tokens</b>. Common words stay whole. [CLS] and [SEP] just mark the start and end.</p></div>
       <div class="panel"><div id="pieces" class="words"></div></div>
     </div>
     <div class="step">
-      <div><h3>2. Read words in context</h3><p>Six layers let every piece look at every other piece. This compares the word “right” across three sentences, computed just now. To word2vec, all three are identical.</p></div>
+      <div><h3>2. Read words in context</h3><p>Every piece looks at all the others and adjusts its numbers to fit, six times over. So the same word can end up with different numbers in different sentences.</p><p>We just ran this test in your browser on the word “right”. A score of 1.00 means identical.</p></div>
       <div class="panel"><div id="rightDemo"></div></div>
     </div>
     <div class="step">
-      <div><h3>3. Make one list for the whole tweet</h3><p>The pieces are averaged here too, but each already carries its context, so order leaves a trace. A small one: the two opposite sentences below still look very alike.</p></div>
+      <div><h3>3. Make one list for the whole tweet</h3><p>These numbers get averaged too, but each one already carries some of its context. So word order leaves a trace.</p><p>It’s a faint one. The two sentences below mean opposite things and still look very alike.</p></div>
       <div class="panel"><canvas id="miniCanvas" class="big" width="384" height="1"></canvas><p class="note">Your tweet as 384 numbers</p><div id="swapDemo"></div></div>
     </div>
     <div class="step">
-      <div><h3>4. Find similar tweets</h3><p>Tweets with similar meaning get similar lists, even with no words in common. These are the closest of our 6,641 tweets from 2019, with the side our lists gave them. The same idea powers search in today’s AI assistants.</p></div>
+      <div><h3>4. Find similar tweets</h3><p>Texts with similar meanings get similar numbers, even if they share no words. These are the five closest of our 6,641 tweets from 2019, with the side we had labeled them.</p><p>AI assistants often look up documents this way before answering you.</p></div>
       <div class="panel"><ol id="near"></ol></div>
     </div>
     <div class="step">
-      <div><h3>5. Decide, or decline</h3><p>The classifier leans one way. If it isn’t among the surest fifth of cases, it says so. On those surest cases it was right <b id="sureAcc"></b> of the time, against <b id="miniAcc"></b> when made to answer everything.</p></div>
+      <div><h3>5. Decide, or decline</h3><p>The model on top picks a side and says how sure it is. We let it answer only when it is about as sure as it was on its surest fifth of tweets. On those it was right <b id="sureAcc"></b> of the time, compared with <b id="miniAcc"></b> when it had to answer every time.</p></div>
       <div class="panel"><div class="gauge" aria-hidden="true"><i id="miniNeedle"></i></div><div class="ends"><span>Left</span><span>Right</span></div><p id="miniVerdict" class="verdict" aria-live="polite"></p></div>
     </div>
   </div>
@@ -84,16 +86,16 @@
 
 <section id="llm">
   <h2>A mini language model</h2>
-  <p>SmolLM2 has 135 million weights and works on the same principle as the big chat assistants, at a tiny fraction of the size. Nobody trained it on our tweets. We just ask.</p>
+  <p>A <b>language model</b> learns by guessing the next word, over and over, across a huge amount of text. Chat assistants are built this way. SmolLM2 is a tiny relative with 135 million weights, while the largest have hundreds of billions or more.</p>
   <div class="panel loader" id="loadSmol"><button>Load SmolLM2 (137 MB)</button><div class="progress" hidden><i></i></div><p class="note" aria-live="polite">A big download, so use Wi-Fi. It may not fit in an older phone’s memory.</p></div>
 
   <div class="gated" id="smolSteps" hidden>
     <div class="step">
-      <div><h3>1. Ask in plain words</h3><p>There are no labels and no training step. The question itself is the program. The gray parts are markers that tell the model who is speaking.</p></div>
+      <div><h3>1. Ask in plain words</h3><p>This is the big change. We didn’t train it on tweets or give it any labels. We just wrote the question. Text given to a language model is called a <b>prompt</b>. The gray parts are markers that show who is speaking.</p></div>
       <div class="panel"><pre id="prompt"></pre></div>
     </div>
     <div class="step">
-      <div><h3>2. Guess the next piece, again and again</h3><p>A language model does one thing: it scores every possible next piece of text. We take the top one, add it to the end, and ask again. A fluent answer is not the same as a correct one.</p>
+      <div><h3>2. Guess the next piece, again and again</h3><p>The model scores every piece of text it knows by how likely it is to come next. We add the top one to the end and ask again. That is how a chatbot writes.</p><p>Nothing in this process checks whether the answer is true. It only has to sound likely.</p>
         <div class="buttons"><button id="next">Next piece</button><button id="all">Write the answer</button></div></div>
       <div class="panel"><p id="answer" class="answer" aria-live="polite"></p><div id="cands"></div><p id="smolNote" class="note">Press “Next piece” to start.</p></div>
     </div>
@@ -101,19 +103,20 @@
 </section>
 
 <section id="score">
-  <h2>Scoreboard</h2>
-  <p>Left or right only, on tweets each model had not been trained on. The thin mark is a coin flip.</p>
+  <h2>Who did best?</h2>
+  <p>We tested them all on the same job: left or right, using tweets they hadn’t been trained on. Guessing at random scores about 50%, shown by the thin mark.</p>
   <figure class="panel"><div id="board"></div>
-  <figcaption>The first three are averages over 6,641 tweets. SmolLM2 was tested on 493 tweets and Claude on 120, so those two are rougher: about ±4 and ±8 points.</figcaption></figure>
-  <h3>Newer did not mean better</h3>
-  <p>MiniLM understands language far better than word2vec, yet it ties our 2019 method and loses to counting words. It was built to capture what a text is about, not whose side it is on. Try the “Tax cuts” example: the tweet is against them, but its closest neighbors from 2019 are all for them, so MiniLM leans right. The labels also hold it back: they say where a tweet came from, not what it says.</p>
-  <p>SmolLM2 answers with confidence, or simply repeats the tweet, and does no better than chance. Large models do know enough politics to help, but you find that out by measuring, not by reading their answers.</p>
-  <p class="aside"><a href="./#now">How to approach it now</a> has the plan for fixing the labels first.</p>
+  <figcaption>The first three were tested on 6,641 tweets. SmolLM2 was tested on 493 and Claude, a large language model, on 120. Fewer tweets means a rougher score: those two could be off by about 4 and 8 points.</figcaption></figure>
+  <h3>Why newer wasn’t better</h3>
+  <p><b>Similar topic isn’t the same as similar opinion.</b> Pick the “Tax cuts” example and look at the similar tweets. Yours is against the tax cuts, but the closest ones from 2019 are all for them. MiniLM sees the shared topic and leans right.</p>
+  <p><b>Sounding sure isn’t knowing.</b> SmolLM2 answers with confidence, or simply repeats the tweet, and does no better than a coin flip. Much larger models do better, but you learn that by testing them, not by reading their answers.</p>
+  <p><b>The answer key was shaky.</b> Our labels say which list a tweet came from, not what it says. No model can score well against wrong answers.</p>
+  <p class="aside">The main page has <a href="./#now">a plan for doing it properly</a> and <a href="./#wrong">the story of what went wrong</a>.</p>
 </section>
 </main>
 
 <footer><p>Models: <a href="https://huggingface.co/Xenova/all-MiniLM-L6-v2">MiniLM</a> <a href="https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct">SmolLM2</a> <a href="https://huggingface.co/fse/word2vec-google-news-300">word2vec</a> Run with <a href="https://github.com/huggingface/transformers.js">Transformers.js</a> <a href="https://textblob.readthedocs.io/">TextBlob word list</a></p>
-<p>The page carries 22,352 of word2vec’s 3 million words, so a rare word may be skipped here that the 2019 model knew.</p></footer>
+<p>To keep the page small, it includes 22,352 of word2vec’s 3 million words and phrases. A few rare words are skipped here that the 2019 model knew.</p></footer>
 <div id="fail" hidden>Something didn’t load. Check your connection and reload the page.</div>
 <script type="module" src="live.js"></script>
 </body>

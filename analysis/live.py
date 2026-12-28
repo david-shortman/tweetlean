@@ -1,7 +1,7 @@
 """Builds the files behind docs/live.html, and measures the two small modern models.
 
     pip install -r analysis/requirements-live.txt
-    MODELS=/path/to/models python analysis/live.py weights|words|sentiment|minilm|smol
+    MODELS=/path/to/models python analysis/live.py weights|words|sentiment|minilm|smol|nextword
 
 MODELS holds minilm/ and smol/ (model_int8.onnx + tokenizer.json, from Xenova/all-MiniLM-L6-v2 and
 HuggingFaceTB/SmolLM2-135M-Instruct) and w2v/ (vocab.model and the first 500,000 rows of vectors.npy,
@@ -120,6 +120,17 @@ def smol():
     t = PROMPT.format("Tax cuts are working for hardworking families"); g = ""
     for _ in range(24): g += k.decode([int(last(t + g).argmax())], skip_special_tokens=False)
     print(repr(g))
+
+
+def nextword():
+    """Real next-word guesses from SmolLM2 for the main page."""
+    s, k = session("smol"); names = {i.name for i in s.get_inputs()}; c = {i.name: i.shape for i in s.get_inputs() if "past" in i.name}; out = []
+    for t in ("The cat sat on the", "The capital of France is", "Once upon a time, there was a little"):
+        i = np.array([k.encode(t).ids]); f = {"input_ids": i, "attention_mask": np.ones_like(i), "position_ids": np.arange(i.shape[1])[None]}
+        f.update({n: np.zeros((1, sh[1], 0, sh[3]), np.float32) for n, sh in c.items()})
+        o = s.run(["logits"], {n: v for n, v in f.items() if n in names})[0][0, -1].astype(float); q = np.exp(o - o.max()); q /= q.sum()
+        out.append({"text": t, "next": [[k.decode([int(j)]).strip(), round(100 * float(q[j]), 1)] for j in np.argsort(-q)[:5]]})
+    (ROOT / "docs/data/nextword.json").write_text(json.dumps(out) + "\n"); print(out)
 
 
 if __name__ == "__main__":

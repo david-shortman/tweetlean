@@ -17,32 +17,32 @@ function hero() {
   // Spread 10 left and 6 right dots through the grid (99 and 64 of 3,504 tweets).
   for (let k = 0; k < 16; k++) kinds[(k * 67 + 23) % 350] = k % 8 < 5 ? 'left' : 'right';
   kinds.forEach(k => box.append(el('i', k && `${k} miss`)));
-  const grade = ours => {
-    box.className = 'wait'; $('#heroScore').className = '';
+  const grade = (ours, first) => {
+    if (!first) box.className = 'wait'; $('#heroScore').className = '';
     $$('i', box).forEach((d, i) => d.style.transitionDelay = calm ? '0s' : `${(i % 25) * 18}ms`);
     setTimeout(() => {
       box.className = 'graded';
       $('#heroScore').textContent = ours ? '95.4%' : '95.3%';
-      $('#heroNote').textContent = ours ? 'correct, says the report' : 'correct, without reading a word';
+      $('#heroNote').textContent = ours ? 'of its answers were correct' : 'correct, without reading a word';
       $('#heroScore').className = 'lit';
     }, calm ? 0 : 450);
   };
   const bs = $$('[data-grade]');
   bs.forEach(b => b.onclick = () => { press(bs, b); grade(b.dataset.grade === 'ours'); });
-  grade(true);
+  grade(true, true);
 }
 
 /* Pipeline */
 function pipeline(ex) {
   const tag = (t, c) => { const e = el('span', 'tag', t); if (c) e.style.setProperty('--c', `var(--${c})`); return e; };
   const steps = [
-    ['Scrape', 'We collected tweets from public Twitter lists, such as a list of conservative voices or of New York Times reporters.', o => o.append(tag('From a list we marked as right'))],
-    ['Label', 'The tweet inherits its list’s side. Nobody checks whether the tweet itself says anything political.', o => o.append(tag('right', 'right'))],
-    ['Filter', 'A sentiment tool asks: is it emotional, and is it opinionated? Two yeses keep the label. Anything else becomes “irrelevant”.', o => o.append(tag('emotional: yes'), tag('opinionated: yes'), tag('stays right', 'right'))],
-    ['Vectorize', 'Each word becomes 300 numbers, and we average them. This is the tweet’s real average from 2019: all the model ever sees.', o => {
+    ['Collect', 'We downloaded tweets from public Twitter lists. A list is a set of accounts that someone has grouped, such as New York Times reporters or conservative commentators.', o => o.append(tag('From a list we considered right-leaning'))],
+    ['Label', 'Training needs right answers. We gave every tweet the side of its list, without reading it. This one is about enjoying life, and it is now officially “right”.', o => o.append(tag('right', 'right'))],
+    ['Filter', 'To remove tweets that weren’t political, a tool looked for emotional and opinionated words. “Enjoy” was enough. The tweet passes as political and keeps its label.', o => o.append(tag('emotional: yes'), tag('opinionated: yes'), tag('stays right', 'right'))],
+    ['Turn into numbers', 'word2vec gives each word 300 numbers, and we average them. Each square is one number, teal below zero and amber above. This is the tweet’s real average from 2019, and it is all the model ever sees.', o => {
       const v = el('div', 'vec'); ex.vector.forEach((x, i) => { const c = cell(x, .2); c.style.animationDelay = `${i * 2}ms`; v.append(c); }); o.append(v);
     }],
-    ['Classify', 'A support vector machine learns from 7,504 of these. This one, a greeting-card thought about life, teaches it what “right-wing” looks like.', o => o.append(tag('left', 'left'), tag('right', 'right'), tag('irrelevant'))]
+    ['Train', 'The model studies 7,504 tweets like this and looks for patterns in the numbers that separate the three labels. From this one, it learns that a thought about life is what “right-wing” looks like.', o => o.append(tag('left', 'left'), tag('right', 'right'), tag('irrelevant'))]
   ];
   $('#pipeTweet').textContent = ex.text;
   let timer;
@@ -52,7 +52,38 @@ function pipeline(ex) {
   };
   steps.forEach(([name], i) => { const li = el('li'), b = el('button', '', name); b.onclick = () => { clearInterval(timer); show(i); }; li.append(b); $('#steps').append(li); });
   show(0);
-  if (!calm) onSee($('.pipeline'), () => { let i = 0; timer = setInterval(() => { show(++i); if (i === 4) clearInterval(timer); }, 3800); }, .5);
+  if (!calm) onSee($('.pipeline'), () => { let i = 0; timer = setInterval(() => { show(++i); if (i === 4) clearInterval(timer); }, 7000); }, .5);
+}
+
+/* A model small enough to watch: one point per word, up or down */
+function teach() {
+  const lessons = [['loved this funny movie', 1], ['boring and slow', 0], ['loved the music', 1], ['slow and sad', 0], ['a funny and clever story', 1], ['the story was boring', 0]];
+  const exams = [['a clever and funny movie', 1], ['sad boring music', 0], ['not boring', 1]];
+  let n, score;
+  const face = up => up ? 'happy' : 'unhappy', signed = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v);
+  const draw = fresh => {
+    const words = Object.entries(score).sort((a, b) => b[1] - a[1]);
+    $('#tally').replaceChildren(...(words.length ? words.map(([w, v]) => { const c = el('span', 'word' + (fresh.includes(w) ? ' fresh' : '') + (v ? '' : ' zero'), `${w} `); c.append(el('small', '', signed(v))); return c; }) : [el('span', 'soft', 'Nothing yet.')]));
+    $('#guesses').replaceChildren(...exams.map(([t, up]) => {
+      const s = t.split(' ').reduce((x, w) => x + (score[w] || 0), 0), row = el('div', 'guess'), ok = s !== 0 && (s > 0) === !!up;
+      row.append(el('span', '', `“${t}”`), el('span', '', s ? `${face(s > 0)} (${signed(s)})` : 'no idea (0)'), el('b', '', !n || !s ? '' : ok ? '✓ right' : '✗ wrong')); return row;
+    }));
+  };
+  const reset = () => { n = 0; score = {}; $('#teach').disabled = false; $('#teachNow').textContent = 'It hasn’t seen any reviews yet, so it knows nothing.'; $('#teachNote').textContent = ''; draw([]); };
+  $('#teach').onclick = () => {
+    const [t, up] = lessons[n++], ws = t.split(' '); ws.forEach(w => score[w] = (score[w] || 0) + (up ? 1 : -1));
+    $('#teachNow').replaceChildren(`Review ${n} of ${lessons.length}: “${t}”. Label: `, el('b', '', face(up)), '.'); draw(ws);
+    if (n === lessons.length) { $('#teach').disabled = true; $('#teachNote').textContent = 'Nobody told it that “funny” is good. It found that in the examples. But it fails on “not boring”: it never saw “not”, and it can’t tell that one word flips another.'; }
+  };
+  $('#teachReset').onclick = reset; reset();
+}
+
+function nextWords(items) {
+  const tabs = $('#nextTabs'), show = i => {
+    press($$('button', tabs), tabs.children[i]); $('#nextText').replaceChildren(items[i].text + ' ', el('mark', '', items[i].next[0][0]));
+    meters($('#nextBars'), items[i].next.map(([w, p]) => [w, p]));
+  };
+  items.forEach((x, i) => { const b = el('button', '', x.text + ' …'); b.onclick = () => show(i); tabs.append(b); }); show(0);
 }
 
 /* Averaging */
@@ -67,7 +98,7 @@ function averaging() {
     const old = {}; for (const w in nodes) if (nodes[w].parentNode) old[w] = nodes[w].getBoundingClientRect();
     orders[n].forEach(w => box.append(nodes[w]));
     if (!calm) for (const w in old) { const r = nodes[w].getBoundingClientRect(); nodes[w].animate([{ transform: `translate(${old[w].x - r.x}px,${old[w].y - r.y}px)` }, { transform: 'none' }], { duration: 700, easing: 'cubic-bezier(.3,.9,.3,1)' }); }
-    $('#avgNote').textContent = n ? 'Now it’s a complaint. The average did not change at all.' : 'This is praise.';
+    $('#avgNote').textContent = n ? 'Now it’s a complaint. The average hasn’t changed at all, so the model can’t tell the two apart.' : 'This is praise.';
   };
   place(); $('#shuffle').onclick = () => { n = 1 - n; place(); };
 }
@@ -115,7 +146,7 @@ function meters(node, rows, base) {
 }
 
 function dumbbells(trials) {
-  const name = { s: 'Soft', m: 'Medium', h: 'Harsh' }, x = v => (v - 40) / 60 * 100, box = $('#bars');
+  const name = { s: 'Loose', m: 'Medium', h: 'Strict' }, x = v => (v - 40) / 60 * 100, box = $('#bars');
   trials.forEach(t => {
     const r = el('div', 'row'), tr = el('div', 'track'), i = el('i'), z = el('b', 'z'), m = el('b', 'm');
     const lo = Math.min(t.always_irrelevant, t.reported), d = Math.max(0, t.reported - t.always_irrelevant);
@@ -135,17 +166,17 @@ function copies(a) {
     const r = on ? a.medium_with_copies : a.medium_without_copies;
     box.classList.toggle('gone', !on);
     meters($('#recall'), [['Left tweets found', r.recall.left, 'left'], ['Right tweets found', r.recall.right, 'right']]);
-    $('#dupNote').textContent = on ? `Accuracy ${r.accuracy}%, against ${r.always_irrelevant}% for always saying “irrelevant”. The outlined fold is the one being tested.`
-      : `Accuracy ${r.accuracy}%, against ${r.always_irrelevant}% for always saying “irrelevant”. Without the copies, there is nothing left.`;
+    $('#dupNote').textContent = on ? `Each box is one of the ten parts, and each square is a copy of the same tweet. The outlined part is being tested. Accuracy is ${r.accuracy}%, against ${r.always_irrelevant}% for the lazy guess.`
+      : `Accuracy is ${r.accuracy}%, against ${r.always_irrelevant}% for the lazy guess. Without the copies, the model finds almost nothing.`;
   };
   const bs = $$('[data-copies]'); bs.forEach(b => b.onclick = () => { press(bs, b); show(b.dataset.copies === '1'); }); show(true);
 }
 
 function quiz() {
-  [['Democrats should not allow Republicans to define them', 0, 'About both parties, but no emotional words.'],
-   ['The first half of the 20th century was an awkward time for travel writing', 1, 'Marked right. “Awkward” counts as emotional, and the tweet came from a list we called right.'],
-   ['Trump s reelection campaign will be the biggest winner in China trade deal', 0, 'Clearly political, but not emotional or opinionated enough for the tool.'],
-   ['Enjoy life today because yesterday is gone and tomorrow is never promised', 1, 'Marked right. A life motto became an example of conservative speech.']
+  [['Democrats should not allow Republicans to define them', 0, 'It names both parties, but the tool found no emotional words.'],
+   ['The first half of the 20th century was an awkward time for travel writing', 1, '“Awkward” counts as emotional. It came from a list we called right, so it became an example of right-wing speech.'],
+   ['Trump s reelection campaign will be the biggest winner in China trade deal', 0, 'It is about an election and a trade deal, but the wording is too neutral for the tool.'],
+   ['Enjoy life today because yesterday is gone and tomorrow is never promised', 1, 'This is the tweet from the steps above. A life motto became an example of right-wing speech.']
   ].forEach(([text, kept, why]) => {
     const a = el('article'), bs = el('div', 'buttons'); a.append(el('p', '', text), bs);
     ['Kept as political', 'Called irrelevant'].forEach((t, i) => { const b = el('button', '', t); b.onclick = () => {
@@ -198,18 +229,18 @@ function context() {
 }
 
 function chrome() {
-  $$('section > h2, section > h3, section > .panel, .uses article, .timeline li').forEach(n => { n.classList.add('reveal'); onSee(n, () => n.classList.add('in'), .08); });
+  $$('section > h2, section > h3, section > .panel, .era, .uses article').forEach(n => { n.classList.add('reveal'); onSee(n, () => n.classList.add('in'), .08); });
   const links = $$('nav div a'), o = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => { const on = a.hash === '#' + e.target.id; a.classList.toggle('on', on); if (on) a.parentNode.scrollTo({ left: a.offsetLeft - 60, behavior: calm ? 'auto' : 'smooth' }); }); }), { rootMargin: '-30% 0px -65%' });
   $$('main > section, main > header').forEach(s => o.observe(s));
 }
 
-hero(); averaging(); svmDemo(); quiz(); context(); chrome();
-Promise.all(['audit', 'text', 'authors', 'demo', 'example', 'blind'].map(n => fetch(`data/${n}.json`).then(r => { if (!r.ok) throw Error(n); return r.json(); }))).then(([audit, text, authors, demo, example, blind]) => {
-  pipeline(example); dumbbells(audit.trials); copies(audit);
+hero(); teach(); averaging(); svmDemo(); quiz(); context(); chrome();
+Promise.all(['audit', 'text', 'authors', 'demo', 'example', 'blind', 'modern', 'nextword'].map(n => fetch(`data/${n}.json`).then(r => { if (!r.ok) throw Error(n); return r.json(); }))).then(([audit, text, authors, demo, example, blind, modern, next]) => {
+  nextWords(next); pipeline(example); dumbbells(audit.trials); copies(audit);
   const b = authors.balanced_accuracy, a = text.accuracy;
-  meters($('#ladderWrong'), [['Tweets split at random', b.random_split], ['Authors it has never seen', b.unseen_authors], ['Outlets it has never seen', b.unseen_outlets]], 50);
-  meters($('#ladderThen'), [['Our method: word2vec + SVM', a.word2vec_svm], ['Word and letter counts', a.tfidf], ['Both combined', a.tfidf_plus_word2vec]], 50);
-  meters($('#ladderAuthors'), authors.by_tweets_per_author.map(r => [`${r.tweets} tweet${r.tweets > 1 ? 's' : ''} per person`, r.accuracy]), 50);
-  meters($('#ladderNow'), [['All 120 tweets', blind.all], ['The 34 it marked as clearly partisan', blind.clear]], 50);
+  meters($('#ladderWrong'), [['New tweets, familiar people', b.random_split], ['People it has never seen', b.unseen_authors], ['News outlets it has never seen', b.unseen_outlets]], 50);
+  meters($('#ladderThen'), [['Our 2019 method: averaged word vectors', a.word2vec_svm], ['Counting words and word parts', a.tfidf], ['Both together', a.tfidf_plus_word2vec]], 50);
+  meters($('#ladderAuthors'), authors.by_tweets_per_author.map(r => [`${r.tweets} tweet${r.tweets > 1 ? 's' : ''} from each person`, r.accuracy]), 50);
+  meters($('#ladderNow'), [['Our 2019 method', a.word2vec_svm], ['Small transformer (MiniLM)', modern.minilm], ['Tiny language model (SmolLM2)', modern.smol], ['Large language model (Claude)', blind.all], ['Claude, on the 34 tweets it called clearly political', blind.clear]], 50);
   coverage(text.answer_only_when_confident); tryIt(demo);
 }).catch(e => { console.error(e); $('#fail').hidden = false; });

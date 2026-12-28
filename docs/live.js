@@ -33,11 +33,11 @@ function runOld() {
   $('#mood').replaceChildren(...s.parts.map(p => { const w = el('span', 'word', p.words.join(' ') + ' '); w.append(el('small', '', (p.p > 0 ? '+' : '') + p.p.toFixed(2))); return w; }));
   if (!s.parts.length) $('#mood').append(el('span', 'note', 'No words from the list.'));
   bars($('#moodMeters'), [['Emotion, either way', Math.abs(s.polarity), Math.abs(s.polarity).toFixed(2)], ['Opinion', s.subjectivity, s.subjectivity.toFixed(2)]]);
-  $('#moodNote').textContent = emotional && opinion ? 'Emotional and opinionated enough: in training, it would have kept its list’s side.' : `Not ${!emotional ? 'emotional' : 'opinionated'} enough: in training, it would have been labeled “irrelevant”.`;
+  $('#moodNote').textContent = emotional && opinion ? 'Emotional and opinionated enough. As a training example, it would have kept its left or right label.' : `Not ${!emotional ? 'emotional' : 'opinionated'} enough. As a training example, it would have been labeled “irrelevant”.`;
 
   const all = words.map(w => ({ w, v: lookup(w) })); known = all.filter(x => x.v); const missing = all.filter(x => !x.v).map(x => x.w);
   const rows = $('#wordRows'); rows.replaceChildren(...known.slice(0, 10).map(({ w, v }) => { const r = el('div', 'wordrow'), c = el('canvas'); strip(c, v, .4); r.append(el('span', '', w), c); return r; }));
-  $('#wordNote').textContent = (known.length > 10 ? `Showing 10 of ${known.length} words. ` : '') + (missing.length ? `Skipped, not in the word list: ${[...new Set(missing)].join(', ')}.` : '');
+  $('#wordNote').textContent = (known.length > 10 ? `Showing 10 of ${known.length} words. ` : '') + (missing.length ? `Skipped, because word2vec has no numbers for them here: ${[...new Set(missing)].join(', ')}.` : '');
   shown = -1; onScroll();
 
   const lanes = $('#contests'), verdict = $('#oldVerdict');
@@ -88,7 +88,7 @@ async function startMini() {
   $('#sureAcc').textContent = Math.round(M.accuracy_when_sure) + '%'; $('#miniAcc').textContent = Math.round(M.accuracy) + '%';
   const S = ['We have the right to vote', 'Everyone has a right to speak', 'The far right won the vote'], v = [];
   for (const s of S) { const r = await ask('embed', { text: s }), i = r.pieces.indexOf('right'); v.push(r.vectors.slice(i * 384, i * 384 + 384)); }
-  $('#rightDemo').replaceChildren(el('p', '', `“${S[0]}” compared with:`)); const d = el('div'); $('#rightDemo').append(d, el('p', 'note', 'Similarity of the word “right”. word2vec gives 1.00 for both.')); sims(d, [[`“${S[1]}”`, cosine(v[0], v[1])], [`“${S[2]}”`, cosine(v[0], v[2])]]);
+  $('#rightDemo').replaceChildren(el('p', '', `“${S[0]}” compared with:`)); const d = el('div'); $('#rightDemo').append(d, el('p', 'note', 'With word2vec, both would score 1.00.')); sims(d, [[`“${S[1]}”`, cosine(v[0], v[1])], [`“${S[2]}”`, cosine(v[0], v[2])]]);
   const [a, b] = ['not bad actually good', 'not good actually bad'], [x, y] = [await ask('embed', { text: a }), await ask('embed', { text: b })];
   const w = t => average(t.split(' ').map(lookup)); $('#swapDemo').append(el('p', '', `“${a}” against “${b}”:`)); const e = el('div'); $('#swapDemo').append(e); sims(e, [['word2vec average', cosine(w(a), w(b))], ['MiniLM', cosine(x.pooled, y.pooled)]]);
   miniOn = true; await runMini();
@@ -118,7 +118,7 @@ async function nextPiece() {
     const c = await ask('next', { text: fullPrompt() + said }); if (run !== smolRun) return;
     const label = t => t === END ? '(stop)' : t.trim() ? t.replace(/\n/g, '⏎') : t.includes('\n') ? '(new line)' : '(space)';
     bars($('#cands'), c.map(x => [label(x.text), x.p, x.p < .01 ? '<1%' : pct(x.p)]));
-    if (c[0].text === END || said.length > 160) { done = true; $('#next').disabled = $('#all').disabled = true; $('#smolNote').textContent = `Finished. When forced to pick a side on ${P.rows} of our tweets, it matched our labels ${Math.round(P.accuracy)}% of the time: a coin flip.`; }
+    if (c[0].text === END || said.length > 160) { done = true; $('#next').disabled = $('#all').disabled = true; $('#smolNote').textContent = `Finished. When forced to pick a side on ${P.rows} of our tweets, it matched our labels ${Math.round(P.accuracy)}% of the time, about the same as flipping a coin.`; }
     else { said += c[0].text; $('#answer').replaceChildren(said.slice(0, -c[0].text.length), el('mark', '', c[0].text)); $('#smolNote').textContent = 'The five likeliest pieces it considered. The top one was added.'; }
   } catch (e) { console.error(e); done = true; $('#smolNote').textContent = 'The model stopped working. Reload the page to try again.'; } finally { busy = false; }
 }
@@ -139,5 +139,5 @@ try {
   const [svm, lexicon, list, buf, text, blind, smol, mini] = await Promise.all([get('live/svm2019.json', 'json'), get('live/sentiment.json', 'json'), get('live/words.txt', 'text'), get('live/words.bin', 'arrayBuffer'), get('data/text.json', 'json'), get('data/blind.json', 'json'), get('live/smol.json', 'json'), get('live/minilm.json', 'json')]);
   D = { svm, lexicon }; M = null; lookup = wordTable(list.split('\n'), buf); runOld();
   const a = text.accuracy, f = v => [v / 100, `${v}%`];
-  bars($('#board'), [['2019: word2vec + SVM', ...f(a.word2vec_svm)], ['Word and letter counts', ...f(a.tfidf)], ['MiniLM + classifier', ...f(mini.accuracy)], ['SmolLM2, just asked', ...f(Math.round(smol.accuracy))], ['Claude, guessing blind', ...f(blind.all)]], .5);
+  bars($('#board'), [['Our 2019 method', ...f(a.word2vec_svm)], ['Counting words and word parts', ...f(a.tfidf)], ['Small transformer (MiniLM)', ...f(mini.accuracy)], ['Tiny language model (SmolLM2)', ...f(Math.round(smol.accuracy))], ['Large language model (Claude)', ...f(blind.all)]], .5);
 } catch (e) { console.error(e); $('#fail').hidden = false; }

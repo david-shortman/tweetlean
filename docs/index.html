@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TweetLean, regraded</title>
-<meta name="description" content="A 2019 college machine learning project, regraded: what it tried, what went wrong, and how to do it now.">
+<title>TweetLean: how a computer learns to read, and how it fooled us</title>
+<meta name="description" content="A beginner’s guide to machine learning and language models, told through a 2019 college project that went wrong in useful ways.">
 <link rel="icon" href="original/favicon.ico">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add('js')</script>
@@ -12,32 +12,96 @@
 <body>
 <nav aria-label="Sections">
   <a href="#top" class="brand">TweetLean</a>
-  <div><a href="#goal">Goal</a><a href="#concepts">Concepts</a><a href="#wrong">What went wrong</a><a href="#then">Best in 2019</a><a href="#now">Now</a><a href="#uses">Uses today</a><a href="live.html">Try it live</a></div>
+  <div><a href="#basics">Machine learning</a><a href="#reading">How computers read</a><a href="#project">Our project</a><a href="#wrong">What went wrong</a><a href="#then">Doing it better</a><a href="#now">Doing it now</a><a href="#uses">Why it matters</a><a href="live.html">Try it live</a></div>
 </nav>
 
 <main>
 <header id="top" class="hero">
   <div>
-    <h1>Our model scored 95%. It had learned almost nothing.</h1>
-    <p class="lede">TweetLean was a 2019 college project that tried to tell whether a tweet leaned left or right. This page regrades it, using the original data, to show how a good score can hide a bad model.</p>
-    <div class="buttons" role="group" aria-label="Choose a model to grade">
-      <button data-grade="ours" aria-pressed="true">Grade our strictest model</button>
-      <button data-grade="lazy" aria-pressed="false">Grade a model that always says “irrelevant”</button>
-    </div>
+    <h1>We taught a computer to guess politics from tweets. It fooled us.</h1>
+    <p class="lede">In 2019, three of us in a college class built a program that read a tweet and guessed whether it leaned left or right. One version scored 95%. It had learned almost nothing.</p>
+    <p>This page explains how that can happen. Along the way it covers what machine learning is, how computers went from counting words to chatting with us, and how to tell a good result from a lucky one. You don’t need any background.</p>
   </div>
   <figure>
-    <div class="score"><strong id="heroScore">95.4%</strong><span id="heroNote">correct, says the report</span></div>
-    <div id="dots" role="img" aria-label="350 dots, each standing for 10 tweets: 334 irrelevant, 10 left, 6 right. Nearly all the left and right ones are missed."></div>
+    <div class="score"><strong id="heroScore">95.4%</strong><span id="heroNote">of its answers were correct</span></div>
+    <div id="dots" role="img" aria-label="350 dots, each standing for 10 tweets: 334 not political, 10 left, 6 right. Nearly all the left and right ones are missed."></div>
     <figcaption>
-      <span class="key"><i class="dot gray"></i>Irrelevant</span><span class="key"><i class="dot left"></i>Left</span><span class="key"><i class="dot right"></i>Right</span><span class="key"><i class="dot miss"></i>Missed</span>
-      <p>Each dot is 10 tweets. Both models miss nearly every political tweet, and the score barely notices.</p>
+      <span class="key"><i class="dot gray"></i>Marked “irrelevant”</span><span class="key"><i class="dot left"></i>Left</span><span class="key"><i class="dot right"></i>Right</span><span class="key"><i class="dot miss"></i>Got it wrong</span>
+      <p>Each dot is 10 tweets. Our program missed nearly every left or right tweet, the only ones we cared about. Now compare it with a program that never reads anything:</p>
     </figcaption>
+    <div class="buttons" role="group" aria-label="Choose a program to grade">
+      <button data-grade="ours" aria-pressed="true">Our program</button>
+      <button data-grade="lazy" aria-pressed="false">One that always says “irrelevant”</button>
+    </div>
   </figure>
 </header>
 
-<section id="goal">
-  <h2>The goal</h2>
-  <p>When a story breaks, does Twitter’s reaction lean left or right? To answer that for thousands of tweets, three of us in a social media analytics class built a pipeline that labels one tweet at a time. Follow a real one through it.</p>
+<section id="basics">
+  <h2>First, what is machine learning?</h2>
+  <p>Normally, a programmer writes the rules: <em>if the password is wrong, show an error</em>. That works when you can spell the rules out. Now try writing rules for whether a movie review is happy or unhappy. People have endless ways to say both.</p>
+  <p><b>Machine learning</b> turns the job around. You collect examples with the right answers attached, and the computer works out the rules. Those worked-out rules are called a <b>model</b>, and the process of working them out is called <b>training</b>. The right answer attached to each example is its <b>label</b>.</p>
+
+  <h3>Train a tiny model yourself</h3>
+  <p>This one learns from movie reviews. Each time a word shows up in a happy review it gains a point, and in an unhappy review it loses one. That is all it does.</p>
+  <div class="panel">
+    <div class="buttons"><button id="teach">Show it a review</button><button id="teachReset">Start over</button></div>
+    <p id="teachNow" class="teach-now" aria-live="polite"></p>
+    <h4>What the model has learned</h4>
+    <div id="tally" class="words"></div>
+    <h4>Its guesses on reviews it has never seen</h4>
+    <div id="guesses"></div>
+    <p id="teachNote" aria-live="polite"></p>
+  </div>
+  <p>Checking it on reviews it has never seen is called <b>testing</b>, and it is the only fair way to grade a model. Grading it on its own examples would be like giving students the exam questions the night before. Keep that in mind, because we managed to do it by accident.</p>
+</section>
+
+<section id="reading">
+  <h2>How computers learned to read</h2>
+  <p>Computers only work with numbers. So every program that handles text has to answer one question first: how do you turn words into numbers? The history of the field is a series of better answers.</p>
+
+  <div class="era"><span>1950s to 2000s</span><h3>Answer 1: count the words</h3></div>
+  <p>The tiny model above used the oldest answer: count which words appear and ignore their order. This is called a <b>bag of words</b>, as if you had cut up the sentence and shaken it in a bag. It sounds crude, but it powered early spam filters and it still works surprisingly well.</p>
+  <p>Its weakness is that every word is a stranger to every other word. A model that learned about “doctor” knows nothing about “physician”.</p>
+
+  <div class="era"><span>2013</span><h3>Answer 2: give each word a meaning</h3></div>
+  <p>There is an old idea in linguistics that you can know a word by the company it keeps. “Doctor” and “physician” turn up near the same words: <em>patient, hospital, prescribed</em>. In 2013, a Google team released <b>word2vec</b>, which read about 100 billion words of news and gave each word a list of 300 numbers based on its neighbors.</p>
+  <p>Such a list is called a <b>vector</b>. Think of it as a location on a map with 300 directions instead of two, where words with similar meanings live near each other. This is what our project used.</p>
+  <p>But we needed numbers for a whole tweet, not one word. The usual shortcut was to average the lists of all its words. See what that loses:</p>
+  <div class="panel">
+    <div id="avgWords" class="words"></div>
+    <div class="avgline"><span>Average</span><div id="avgStrip" class="strip" aria-hidden="true"></div></div>
+    <p id="avgNote" aria-live="polite"></p>
+    <button id="shuffle">Swap the words around</button>
+    <small>Each colored square is one number. These short 12-number lists are made up for the picture.</small>
+  </div>
+
+  <div class="era"><span>2017</span><h3>Answer 3: read words in context</h3></div>
+  <p>word2vec gives “right” one list of numbers, whether it means a freedom, a direction or a political side. In 2017, another Google team introduced the <b>transformer</b>, a design in which each word looks at the words around it and adjusts its own numbers to fit. That looking is called <b>attention</b>.</p>
+  <div class="panel">
+    <div class="buttons" role="group" aria-label="Model type"><button data-ctx="0" aria-pressed="true">word2vec</button><button data-ctx="1" aria-pressed="false">Transformer</button></div>
+    <div id="ctx"></div>
+    <small>Thicker lines mean more attention. These amounts are drawn by hand to show the idea. The <a href="live.html#new">live page</a> measures the effect in a real model.</small>
+  </div>
+  <p>Transformers also made it practical to <b>pretrain</b>: let a model read a huge amount of ordinary text first, then teach it your specific job with a small number of examples. Google’s <b>BERT</b> made this popular in 2018. It is like hiring someone who already reads fluently instead of teaching the alphabet first.</p>
+
+  <div class="era"><span>2018 to today</span><h3>Answer 4: predict the next word</h3></div>
+  <p>A <b>language model</b> is trained on a simple game: given some text, guess what comes next. The text itself holds the answer, so nobody has to label anything, and you can train on a large share of the public internet. Here are real guesses from a small one:</p>
+  <div class="panel">
+    <div class="buttons" id="nextTabs" role="group" aria-label="Sentence beginnings"></div>
+    <p id="nextText" class="next-text"></p>
+    <div id="nextBars" class="meters"></div>
+    <small>Real output from SmolLM2, a model with 135 million adjustable numbers. The largest models are thousands of times bigger.</small>
+  </div>
+  <p>Getting good at this game takes more than grammar. To finish “The capital of France is”, it helps to have picked up some geography. Add a word, guess again, and you have a machine that writes.</p>
+  <p>Make such a model very large and you get a <b>large language model</b>, or <b>LLM</b>. OpenAI’s GPT-3 showed in 2020 that a big enough one could do many tasks just from a description. Further training on good answers and human feedback turned these text-finishers into assistants, and ChatGPT brought them to the public in late 2022.</p>
+
+  <p class="aside">Our project was built in spring 2019. BERT was a few months old and we didn’t use it. We were working with Answer 2.</p>
+</section>
+
+<section id="project">
+  <h2>What we built</h2>
+  <p>When a big story breaks, does Twitter’s reaction lean left or right? We wanted a program that could sort thousands of tweets into three piles: <b>left</b>, <b>right</b> and <b>irrelevant</b>, meaning not political. In American politics, “left” roughly means liberal and “right” conservative.</p>
+  <p>We called it TweetLean. Here is one real tweet from our data, going through each step.</p>
   <div class="panel pipeline">
     <ol id="steps"></ol>
     <div class="stage" aria-live="polite">
@@ -46,35 +110,10 @@
       <p id="pipeText"></p>
     </div>
   </div>
-  <p class="cta"><a href="live.html">Run the real 2019 model on your own tweet</a>, next to two small modern models. It all happens in your browser.</p>
-</section>
+  <p class="cta"><a href="live.html">Run our real 2019 model on your own tweet</a>, next to two small modern models.</p>
 
-<section id="concepts">
-  <h2>The ideas we were applying</h2>
-
-  <div class="split">
-    <div>
-      <h3>Borrowed labels</h3>
-      <p>Nobody read 7,600 tweets. Each one inherited a side from the Twitter list it came from: Fox News meant right, The New York Times meant left. This is called <b>weak supervision</b>. It is cheap, and it is only as good as the assumption behind it.</p>
-    </div>
-    <div>
-      <h3>Testing on held-out data</h3>
-      <p>In <b>10-fold cross-validation</b>, the data is cut into ten parts. The model trains on nine and is tested on the tenth, ten times over. It works only if the tested part is truly new to the model.</p>
-    </div>
-  </div>
-
-  <h3>Words as numbers, then averaged</h3>
-  <p><b>word2vec</b> gives every word a list of 300 numbers, so that similar words get similar lists. We averaged a tweet’s words into one list. Averaging throws away word order, so these two opposite sentences become the same thing:</p>
-  <div class="panel">
-    <div id="avgWords" class="words"></div>
-    <div class="avgline"><span>Average</span><div id="avgStrip" class="strip" aria-hidden="true"></div></div>
-    <p id="avgNote" aria-live="polite"></p>
-    <button id="shuffle">Swap the words around</button>
-    <small>Toy vectors with 12 numbers per word, for illustration.</small>
-  </div>
-
-  <h3>Finding the widest gap</h3>
-  <p>A <b>support vector machine</b> separates two groups with the line that leaves the most room on both sides. Turn the line yourself, then let the algorithm do it.</p>
+  <h3>How the last step decides</h3>
+  <p>Our model was a <b>support vector machine</b>, or SVM, a popular choice before the current wave. Picture each tweet as a dot on a map, placed by its numbers. Training means finding a line that separates the left dots from the right ones. Many lines might work, and an SVM picks the one with the most room on both sides, since that is the safest bet for new dots.</p>
   <div class="panel svm">
     <svg id="svm" viewBox="0 0 360 230" role="img" aria-label="Two groups of points with an adjustable separating line"></svg>
     <div>
@@ -82,74 +121,89 @@
       <input id="angle" type="range" min="0" max="180" value="38">
       <p id="gap" aria-live="polite"></p>
       <button id="solve">Find the widest gap</button>
-      <small>Simulated points. Real tweets had 300 dimensions and overlapped heavily.</small>
+      <small>Made-up dots. Our real ones sat on a map with 300 directions, and the groups overlapped heavily.</small>
     </div>
   </div>
+
+  <h3>How we graded it</h3>
+  <p>We needed to test on tweets the model hadn’t trained on. We cut our data into ten parts, trained on nine and tested on the tenth. Then we repeated that until every part had been the test once, and averaged the scores. This is called <b>cross-validation</b>, and it is standard practice.</p>
+  <p>The score we reported was <b>accuracy</b>: the share of answers that were correct. It is the first number everyone looks at. It is also where our trouble started.</p>
 </section>
 
 <section id="wrong">
   <h2>What went wrong</h2>
+  <p>In 2026 we went back to the original data and checked our own work. There were four main mistakes. All of them are common, and none of them shows up as an error message.</p>
 
-  <h3>1. We never compared against a lazy guess</h3>
-  <p>We ran nine versions with stricter and stricter filters. Stricter filters turned more tweets “irrelevant”, so always answering “irrelevant” scored higher too. The distance between the two marks is all the model added, and mistake 2 inflates even that.</p>
+  <h3>1. We never asked what a lazy guess would score</h3>
+  <p>Imagine a weather app for a desert that says “no rain” every single day. It would be right almost always, and useless on the one day you need it. High accuracy means little until you know what doing nothing would score. That comparison is called a <b>baseline</b>.</p>
+  <p>We tried nine versions of our program, each with a different rule for when to call a tweet irrelevant. The strict rules put nearly everything in that pile. So the lazy guess, always saying “irrelevant”, got better and better, and our scores rose along with it.</p>
   <figure class="panel">
-    <div class="legend"><span class="key"><i class="dot base"></i>Always “irrelevant”</span><span class="key"><i class="dot model"></i>Our reported accuracy</span></div>
+    <div class="legend"><span class="key"><i class="dot base"></i>Always saying “irrelevant”</span><span class="key"><i class="dot model"></i>Our program</span></div>
     <div id="bars"></div>
-    <figcaption>Filters are listed as emotion / opinion strength. Accuracy in percent; the scale starts at 40.</figcaption>
+    <figcaption>Percent of answers that were correct, from 40 to 100. Each row names how strict we were about emotion, then about opinion. The line between the marks is all that our program added.</figcaption>
   </figure>
+  <p>In the bottom rows, where the scores look best, the line has vanished. Our proudest number was a program doing nothing.</p>
 
-  <h3>2. Two tweets were in there 196 times each</h3>
-  <p>A paging bug kept re-saving the last tweet of a list. The copies spread across all ten folds, so whichever fold we tested on, the model had already seen the answer. Remove them and watch what it really knew.</p>
+  <h3>2. The exam questions leaked</h3>
+  <p>Our download code had a bug. When it reached the end of a list, it saved the last tweet again and again. Two tweets ended up in our data <b>196 times each</b>.</p>
+  <p>Remember the ten parts? The copies were scattered across all of them. Whichever part we tested on, the model had already seen the same tweets, with their answers, in the other nine. It didn’t understand them. It remembered them. This is called <b>data leakage</b>.</p>
+  <p>The bars below show how many of the left and right tweets the model managed to find, a measure called <b>recall</b>. Take the copies away and see what is left.</p>
   <div class="panel">
-    <div id="folds" role="img" aria-label="196 copies of one tweet spread across ten folds"></div>
-    <div class="buttons" role="group" aria-label="Copies"><button data-copies="1" aria-pressed="true">With copies</button><button data-copies="0" aria-pressed="false">Remove copies</button></div>
+    <div id="folds" role="img" aria-label="196 copies of one tweet spread across the ten parts of the data"></div>
+    <div class="buttons" role="group" aria-label="Copies"><button data-copies="1" aria-pressed="true">With the copies</button><button data-copies="0" aria-pressed="false">Take them away</button></div>
     <div id="recall" class="meters"></div>
     <p id="dupNote" aria-live="polite"></p>
   </div>
 
-  <h3>3. “Irrelevant” really meant “unemotional”</h3>
-  <p>We used a sentiment tool to decide which tweets were political. Guess what our filter did with each of these real tweets.</p>
+  <h3>3. We measured emotion and called it politics</h3>
+  <p>Someone had to decide which tweets were irrelevant. Reading thousands was too slow, so we used <b>sentiment analysis</b>: a tool with a long list of words, each scored for how emotional and how opinionated it is. If a tweet scored too low, we labeled it irrelevant.</p>
+  <p>But calm sentences can be very political, and emotional ones often aren’t. What do you think our rule did with these four real tweets?</p>
   <div id="quiz" class="quiz"></div>
+  <p>A model can only learn what its labels say. Ours said “emotional”, so that is partly what it learned.</p>
 
   <h3>4. It learned who was talking, not what they believed</h3>
-  <p>On an earlier batch that kept author names, a better model looks good until you test it on people, and then on news outlets, that it has never seen. The thin mark is a coin flip.</p>
-  <figure class="panel"><div id="ladderWrong" class="meters"></div></figure>
+  <p>We didn’t read tweets to decide left or right either. We took lists of accounts and labeled everything from Fox News staff “right” and everything from New York Times staff “left”, even a post about lunch. Borrowing labels like this is called <b>weak supervision</b>. It is cheap, and sometimes it is the only option.</p>
+  <p>The danger is that a model finds a shortcut. Maybe one reporter always tweets about Congress, and the model just learns to recognize that reporter. To check, we tested a stronger word-counting model in three ways, each harder to cheat on:</p>
+  <figure class="panel"><div id="ladderWrong" class="meters"></div>
+  <figcaption>Left and right count equally here, so pure guessing scores 50%, shown by the thin mark. From a set of journalists’ tweets that kept the author names.</figcaption></figure>
+  <p>The score drops each time a shortcut is taken away. The last bar is the honest one.</p>
 
   <details>
-    <summary>Smaller mistakes</summary>
+    <summary>Three smaller mistakes</summary>
     <ul>
-      <li>The recall numbers in the report covered only the “left” class. In a rerun of the final model, it found about a third of left tweets and a sixth of right ones.</li>
-      <li>Any tweet containing “notre” was forced to “irrelevant”, because the cathedral burned that week. The report never says so.</li>
-      <li>Tweets were cut off at about 140 characters, and replies lost the tweet they answered.</li>
+      <li>Our report gave recall for left tweets only. In a rerun of the final model, it found about a third of the left tweets but only a sixth of the right ones.</li>
+      <li>Notre-Dame cathedral burned that week and flooded Twitter. We quietly forced every tweet containing “notre” into the irrelevant pile and never mentioned it.</li>
+      <li>Our tweets were cut off at about 140 characters, and replies were missing the tweet they answered.</li>
     </ul>
   </details>
-  <p class="aside">The report got some things right. It published the final model’s unflattering 59.7%, doubted its own higher scores, and said that one tweet often lacks enough context.</p>
+  <p class="aside">We did get some things right. Our report published the final model’s unflattering 59.7%, doubted its own higher scores, and pointed out that a single tweet often doesn’t say enough.</p>
 </section>
 
 <section id="then">
-  <h2>The best we could have done in 2019</h2>
-  <p>Same tweets, and only tools that already existed. The task here is left or right only, with copies removed. The thin mark on each bar is a coin flip.</p>
+  <h2>How well could we have done?</h2>
+  <p>Suppose we had avoided those mistakes, using only what existed in 2019. To find out, we removed the copies, dropped the emotion rule, and asked a simpler question: left or right? Now a coin flip scores about 50%.</p>
   <figure class="panel"><div id="ladderThen" class="meters"></div>
-  <figcaption>Average of three runs of 5-fold cross-validation on 6,641 tweets.</figcaption></figure>
-  <p>Counting words beat our word vectors, and combining both was best. Still, five points is not a breakthrough. The bigger wins come from asking the question differently. (BERT had come out a few months earlier and might have done better. That is not tested here.)</p>
+  <figcaption>Tested on 6,641 tweets. The thin mark is a coin flip.</figcaption></figure>
+  <p>The old idea, counting words, beat the newer word vectors. Politics often comes down to particular words and slogans, and averaging blurs those away. Newer isn’t automatically better, so it pays to try the simple thing first.</p>
+  <p>Still, 65% is not impressive. The larger gains came from changing the question.</p>
 
-  <h3>Let it say “not sure”</h3>
-  <p>Most tweets carry no clear lean. If the model answers only when it is confident, it becomes much more useful.</p>
+  <h3>Let it say “I’m not sure”</h3>
+  <p>Many tweets don’t reveal a side, and no model can find what isn’t there. Most models can also report how confident they are. So let it answer only when it is confident, and stay quiet otherwise. Drag the slider to choose how often it has to answer.</p>
   <figure class="panel">
-    <div class="readout"><div><strong id="covAcc"></strong><span>correct</span></div><div><strong id="covShare"></strong><span>of tweets answered</span></div></div>
+    <div class="readout"><div><strong id="covAcc"></strong><span>of its answers are correct</span></div><div><strong id="covShare"></strong><span>of tweets get an answer</span></div></div>
     <svg id="cov" viewBox="0 0 640 230" role="img" aria-label="Accuracy falls from about 92% to 66% as the model answers more tweets"></svg>
-    <label for="covRange">Share of tweets it must answer</label>
+    <label for="covRange">How many tweets it must answer</label>
     <input id="covRange" type="range" min="5" max="100" step="5" value="10">
     <details><summary>See the numbers</summary><div id="covTable" class="tablewrap"></div></details>
   </figure>
 
-  <h3>Judge people, not single tweets</h3>
-  <p>Average the model’s opinion over several tweets from the same person and the noise starts to cancel out. These are authors it never trained on.</p>
+  <h3>Judge the person, not the tweet</h3>
+  <p>One tweet is a tiny clue. Ten tweets from the same person are ten clues, and the random errors start to cancel out. The people here were kept out of training.</p>
   <figure class="panel"><div id="ladderAuthors" class="meters"></div>
-  <figcaption>56 journalists with at least 10 saved tweets; left and right weighted equally. A small group, so treat it as a direction.</figcaption></figure>
+  <figcaption>Based on only 56 journalists, so treat it as a hint and not as proof. The thin mark is pure guessing.</figcaption></figure>
 
-  <h3>Try that kind of model</h3>
-  <p>This is a small word-counting model trained on our 2019 tweets, running in your browser. It is right about 61% of the time, and it always answers, even when it shouldn’t.</p>
+  <h3>Try a word-counting model</h3>
+  <p>This is the grown-up version of the movie review model from the start, trained on our 2019 tweets and running in your browser. The color under each word shows which way it pushes the guess. It is right only about 61% of the time, and it will pass judgment on a tweet about a sandwich.</p>
   <div class="panel">
     <label for="tryText">Write a tweet</label>
     <textarea id="tryText" rows="2" maxlength="280">Tax cuts are working for hardworking families</textarea>
@@ -161,60 +215,67 @@
 </section>
 
 <section id="now">
-  <h2>How to approach it now</h2>
-  <h3>What changed in the science</h3>
-  <ol class="timeline">
-    <li><b>2013</b><span>word2vec: one fixed list of numbers per word.</span></li>
-    <li><b>2017</b><span>Transformers: every word can look at every other word.</span></li>
-    <li><b>2018</b><span>BERT: pretrain on huge amounts of text, then adapt to your task.</span></li>
-    <li class="us"><b>2019</b><span>TweetLean, still averaging word2vec.</span></li>
-    <li><b>2020</b><span>GPT-3: describe the task and give a few examples. BERTweet: a BERT raised on tweets.</span></li>
-    <li><b>Today</b><span>Language models can draft labels, explain them and be checked against people.</span></li>
-  </ol>
-
-  <h3>The same word, in context</h3>
-  <p>To word2vec, “right” is one entry. A transformer builds a new version of it in each sentence, by weighing the words around it.</p>
-  <div class="panel">
-    <div class="buttons" role="group" aria-label="Model type"><button data-ctx="0" aria-pressed="true">word2vec</button><button data-ctx="1" aria-pressed="false">Transformer</button></div>
-    <div id="ctx"></div>
-    <small>Weights are illustrative, not taken from a real model.</small>
-  </div>
-
-  <h3>A plan for today</h3>
-  <ol class="plan">
-    <li><b>Split the question.</b> First ask whether a tweet is political. Only then ask which way it leans.</li>
-    <li><b>Hand-label 300 to 500 tweets</b>, with “can’t tell” allowed. Have two people do it: how often they agree shows the realistic ceiling.</li>
-    <li><b>Let a language model label the rest</b>, and check it against the hand labels.</li>
-    <li><b>Climb from simple to complex:</b> lazy guess, word counts, sentence embeddings, a fine-tuned tweet model, then a language model directly. Stop when the next step stops paying.</li>
-    <li><b>Test on unseen people and outlets</b>, and report every class.</li>
-    <li><b>Answer the original question.</b> For “how does this topic lean?”, correct the total for the errors you know the model makes.</li>
-  </ol>
-
-  <h3>How far could it get?</h3>
-  <p>As a first check, Claude (an AI model) guessed the side of 120 random tweets without seeing the labels.</p>
+  <h2>How you would do it now</h2>
+  <p>Today you could skip training entirely, paste a tweet into an LLM and ask. So does that solve it? We tried modern tools on the same tweets.</p>
   <figure class="panel"><div id="ladderNow" class="meters"></div>
-  <figcaption>The sample is small: the margins are about ±8 and ±12 points. Claude also knows 2019 politics and had seen a few labeled examples earlier. Fine-tuned models were not tested.</figcaption></figure>
-  <p>Some of its “mistakes” were tweets our lists had labeled wrong. Swapping in a small modern model, MiniLM, gave 60.7%, the same as our 2019 method (<a href="live.html">watch it run</a>). With these labels, a better model soon runs out of room. Better labels are the first thing to buy.</p>
+  <figcaption>The thin mark is a coin flip. MiniLM is a small transformer. SmolLM2 is a very small language model. Claude is a large one, tested on only 120 tweets, so its scores could be off by about 8 points (12 for the last bar). It also knows 2019 politics and had seen a few labeled examples earlier.</figcaption></figure>
+  <p>The small modern models did no better than our 2019 method. The large one did better, mostly on tweets that were clearly political. Some of its “mistakes” were tweets that our lists had labeled wrong.</p>
+  <p>That is the real limit. If the answer key is wrong, a smarter student can’t score much higher. So a modern plan starts with the answer key, not the model:</p>
+  <ol class="plan">
+    <li><b>Ask two questions, not one.</b> First, is this tweet political at all? Only then, which way does it lean?</li>
+    <li><b>Label a few hundred tweets by hand</b>, and allow “can’t tell”. Have two people do it separately. If they agree only 80% of the time, no model can be expected to do much better.</li>
+    <li><b>Let an LLM label the rest</b>, then check its work against the human labels.</li>
+    <li><b>Start simple and work up:</b> the lazy guess, then word counts, then a small transformer, then an LLM. Stop when the next step no longer helps enough to be worth its cost.</li>
+    <li><b>Test on people and news outlets the model has never seen</b>, and report how it does on left and right separately.</li>
+    <li><b>Return to the original question.</b> We wanted to know how a whole topic leans. If you know the model tends to miss right-leaning tweets, you can correct the total for that.</li>
+  </ol>
+  <p class="cta"><a href="live.html">See the 2019 model and two modern ones read the same tweet</a>, step by step.</p>
 </section>
 
 <section id="uses">
-  <h2>Where these lessons apply today</h2>
-  <p>Hardly anyone needs a tweet-lean detector. Nearly everyone working with data meets the same traps.</p>
+  <h2>Why this matters beyond tweets</h2>
+  <p>Few people need to sort tweets by politics. But models now help decide who gets a loan, which posts disappear and which scans a doctor looks at first. The same mistakes turn up there, with more at stake.</p>
   <div class="uses">
-    <article><h3>Fraud and medical screening</h3><p>When 1 case in 100 is positive, “always no” is 99% accurate. Compare against it, and report how many real cases you catch.</p><span>From mistake 1</span></article>
-    <article><h3>Testing language models</h3><p>If test questions were in the training data, the score measures memory. It is our 196 copies at a much larger scale.</p><span>From mistake 2</span></article>
-    <article><h3>Content moderation</h3><p>Angry is not the same as harmful, and calm is not the same as safe. Measure the thing you care about, not a stand-in.</p><span>From mistake 3</span></article>
-    <article><h3>Patient, customer and sensor data</h3><p>Put all of one person’s records on the same side of the split, or the model may just recognize the person.</p><span>From mistake 4</span></article>
-    <article><h3>Support ticket routing</h3><p>Handle the confident cases automatically and send the rest to a person. That is the “not sure” slider above.</p><span>From the 2019 rebuild</span></article>
-    <article><h3>Search and AI assistants</h3><p>Finding documents by meaning uses embeddings, the descendants of word2vec, now built from whole passages.</p><span>From word vectors</span></article>
-    <article><h3>Survey and review analysis</h3><p>If you want the overall share of unhappy customers, correct the total. Counting raw predictions carries the model’s bias into the answer.</p><span>From the original question</span></article>
+    <article><h3>Medical tests and fraud</h3><p>If 1 patient in 100 is sick, a test that always says “healthy” is 99% accurate. Ask how many of the sick patients it finds.</p><span>The lazy guess, mistake 1</span></article>
+    <article><h3>Claims about new AI models</h3><p>Models train on much of the internet, where many test questions are posted. A high score may be memory and not skill.</p><span>The leaked exam, mistake 2</span></article>
+    <article><h3>Removing harmful posts</h3><p>Angry isn’t the same as harmful, and calm isn’t the same as safe. Check that a system measures what its makers say it does.</p><span>Emotion as politics, mistake 3</span></article>
+    <article><h3>Predictions about people</h3><p>If one patient’s records are in both training and testing, a model may just recognize the patient. It will do worse on strangers.</p><span>Who was talking, mistake 4</span></article>
+    <article><h3>Customer support</h3><p>A good system handles the easy requests and hands the rest to a person. That only works if it knows when it is unsure.</p><span>“I’m not sure”</span></article>
+    <article><h3>Search and AI assistants</h3><p>Finding a document by its meaning, even when no words match, uses vectors for whole passages. They are descendants of word2vec.</p><span>Meaning as numbers</span></article>
   </div>
+  <h3>Three questions to ask about any AI claim</h3>
+  <ol class="plan">
+    <li>What would a lazy guess score?</li>
+    <li>Was it tested on things it had truly never seen?</li>
+    <li>Who decided what the right answers were, and how?</li>
+  </ol>
+</section>
+
+<section id="glossary">
+  <h2>Words to know</h2>
+  <dl>
+    <div><dt>Accuracy</dt><dd>The share of all answers that were correct.</dd></div>
+    <div><dt>Attention</dt><dd>How a transformer lets each word draw on the words around it.</dd></div>
+    <div><dt>Bag of words</dt><dd>Describing a text by which words it contains, ignoring their order.</dd></div>
+    <div><dt>Baseline</dt><dd>The score of a very simple method, used as the bar to beat.</dd></div>
+    <div><dt>Cross-validation</dt><dd>Splitting data into parts and taking turns using each one as the test.</dd></div>
+    <div><dt>Data leakage</dt><dd>When information from the test slips into training and inflates the score.</dd></div>
+    <div><dt>Label</dt><dd>The right answer attached to an example.</dd></div>
+    <div><dt>Language model</dt><dd>A model trained to predict missing or upcoming text. A very large one is an LLM.</dd></div>
+    <div><dt>Model</dt><dd>What training produces: rules, stored as numbers, that turn an input into a guess.</dd></div>
+    <div><dt>Pretraining</dt><dd>Learning from lots of general text before learning a specific job.</dd></div>
+    <div><dt>Recall</dt><dd>Of the things you wanted to find, the share you found.</dd></div>
+    <div><dt>Sentiment analysis</dt><dd>Estimating how positive, negative or opinionated a text is.</dd></div>
+    <div><dt>Transformer</dt><dd>The 2017 design behind nearly all of today’s language models.</dd></div>
+    <div><dt>Vector</dt><dd>A list of numbers. For words, it acts like a location on a map of meaning.</dd></div>
+    <div><dt>Weak supervision</dt><dd>Training on cheap, approximate labels instead of careful human ones.</dd></div>
+  </dl>
 </section>
 </main>
 
 <footer>
-  <p>Made in spring 2019 for CS 491 at the University of Alabama. Regraded in December 2026 with help from Claude.</p>
-  <p><a href="https://github.com/david-shortman/tweetlean/blob/master/TweetLean%20Report.pdf">Original report</a> <a href="https://github.com/david-shortman/tweetlean/blob/master/TweetLean%20Presentation.pdf">Slides</a> <a href="original/">Original results app</a> <a href="https://github.com/david-shortman/tweetlean">Code and data</a> <a href="https://github.com/david-shortman/tweetlean/tree/master/analysis">Rerun the numbers</a></p>
+  <p>TweetLean was made in spring 2019 for CS 491, Social Media Data Analytics, at the University of Alabama. It was re-examined in December 2026 with help from Claude.</p>
+  <p><a href="https://github.com/david-shortman/tweetlean/blob/master/TweetLean%20Report.pdf">Original report</a> <a href="https://github.com/david-shortman/tweetlean/blob/master/TweetLean%20Presentation.pdf">Slides</a> <a href="original/">Original results app</a> <a href="https://github.com/david-shortman/tweetlean">Code and data</a> <a href="https://github.com/david-shortman/tweetlean/tree/master/analysis">How the numbers were measured</a></p>
 </footer>
 <div id="fail" hidden>The data files didn’t load. If you opened this file directly, serve the folder instead: <code>python3 -m http.server --directory docs</code></div>
 <script src="app.js"></script>
