@@ -10,6 +10,16 @@ The interactive write-up lives in [`docs/`](docs/) and covers the goal, the conc
 python3 -m http.server --directory docs
 ```
 
+## Run the models in your browser
+
+[`docs/live.html`](docs/live.html) runs the original 2019 model on any text, using the weights saved in [`Models/`](Models), next to MiniLM and SmolLM2-135M. The two modern models download from Hugging Face only when you ask for them.
+
+```bash
+node analysis/check_live.mjs
+```
+
+This checks the browser version against the labels from 2019. [`analysis/live.py`](analysis/live.py) builds the files the page uses.
+
 ## Rerun the numbers
 
 Every measured number on the site comes from [`analysis/experiments.py`](analysis/experiments.py), which uses the data already in this repo.

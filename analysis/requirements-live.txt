@@ -1,0 +1,6 @@
+scikit-learn>=1.5
+numpy
+onnxruntime
+tokenizers<1
+textblob
+javaobj-py3

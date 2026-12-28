@@ -76,6 +76,10 @@ blockquote{margin:0;font-size:1.3rem;line-height:1.4;font-weight:600}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
 .split h3{margin-top:1rem}
 
+.cta{font-size:1.15rem;font-weight:600;margin-top:1.5rem}
+.cta a{background:linear-gradient(var(--mark),var(--mark)) 0 95%/100% 35% no-repeat;text-decoration:none}
+@media (prefers-color-scheme:dark){.cta a{background-image:linear-gradient(#7d6a10,#7d6a10)}}
+
 /* words */
 .words{display:flex;flex-wrap:wrap;gap:.5rem;margin:.25rem 0 1rem}
 .word{background:var(--chip);border-radius:.45rem;padding:.35rem .6rem;font-weight:600}

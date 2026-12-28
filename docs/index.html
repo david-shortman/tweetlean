@@ -12,7 +12,7 @@
 <body>
 <nav aria-label="Sections">
   <a href="#top" class="brand">TweetLean</a>
-  <div><a href="#goal">Goal</a><a href="#concepts">Concepts</a><a href="#wrong">What went wrong</a><a href="#then">Best in 2019</a><a href="#now">Now</a><a href="#uses">Uses today</a></div>
+  <div><a href="#goal">Goal</a><a href="#concepts">Concepts</a><a href="#wrong">What went wrong</a><a href="#then">Best in 2019</a><a href="#now">Now</a><a href="#uses">Uses today</a><a href="live.html">Try it live</a></div>
 </nav>
 
 <main>
@@ -46,6 +46,7 @@
       <p id="pipeText"></p>
     </div>
   </div>
+  <p class="cta"><a href="live.html">Run the real 2019 model on your own tweet</a>, next to two small modern models. It all happens in your browser.</p>
 </section>
 
 <section id="concepts">
@@ -193,7 +194,7 @@
   <p>As a first check, Claude (an AI model) guessed the side of 120 random tweets without seeing the labels.</p>
   <figure class="panel"><div id="ladderNow" class="meters"></div>
   <figcaption>The sample is small: the margins are about ±8 and ±12 points. Claude also knows 2019 politics and had seen a few labeled examples earlier. Fine-tuned models were not tested.</figcaption></figure>
-  <p>Some of its “mistakes” were tweets our lists had labeled wrong. With these labels, a better model soon runs out of room. Better labels are the first thing to buy.</p>
+  <p>Some of its “mistakes” were tweets our lists had labeled wrong. Swapping in a small modern model, MiniLM, gave 60.7%, the same as our 2019 method (<a href="live.html">watch it run</a>). With these labels, a better model soon runs out of room. Better labels are the first thing to buy.</p>
 </section>
 
 <section id="uses">
