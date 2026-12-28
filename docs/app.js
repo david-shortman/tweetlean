@@ -2,6 +2,7 @@
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const svgEl = (tag, attrs) => { const e = document.createElementNS('http://www.w3.org/2000/svg', tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
+const version = new URL(document.currentScript.src).search; // set by analysis/stamp.py
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const press = (buttons, on) => buttons.forEach(b => b.setAttribute('aria-pressed', b === on));
 const onSee = (node, fn, threshold = .3) => {
@@ -235,7 +236,7 @@ function chrome() {
 }
 
 hero(); teach(); averaging(); svmDemo(); quiz(); context(); chrome();
-Promise.all(['audit', 'text', 'authors', 'demo', 'example', 'blind', 'modern', 'nextword'].map(n => fetch(`data/${n}.json`).then(r => { if (!r.ok) throw Error(n); return r.json(); }))).then(([audit, text, authors, demo, example, blind, modern, next]) => {
+Promise.all(['audit', 'text', 'authors', 'demo', 'example', 'blind', 'modern', 'nextword'].map(n => fetch(`data/${n}.json${version}`).then(r => { if (!r.ok) throw Error(n); return r.json(); }))).then(([audit, text, authors, demo, example, blind, modern, next]) => {
   nextWords(next); pipeline(example); dumbbells(audit.trials); copies(audit);
   const b = authors.balanced_accuracy, a = text.accuracy;
   meters($('#ladderWrong'), [['New tweets, familiar people', b.random_split], ['People it has never seen', b.unseen_authors], ['News outlets it has never seen', b.unseen_outlets]], 50);

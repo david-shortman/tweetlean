@@ -20,6 +20,8 @@ node analysis/check_live.mjs
 
 This checks the browser version against the labels from 2019. [`analysis/live.py`](analysis/live.py) builds the files the page uses.
 
+After changing anything in `docs/`, run `python3 analysis/stamp.py` so browsers don't mix old and new files.
+
 ## Rerun the numbers
 
 Every measured number on the site comes from [`analysis/experiments.py`](analysis/experiments.py), which uses the data already in this repo.

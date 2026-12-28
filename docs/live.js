@@ -1,7 +1,7 @@
-import { JUNK, clean, mood, wordTable, average, vote, cosine } from './live-core.js';
+import { JUNK, clean, mood, wordTable, average, vote, cosine } from './live-core.js?v=0dea67d423';
 const $ = s => document.querySelector(s), el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, narrow = matchMedia('(max-width: 820px), (max-height: 700px)');
-const get = (f, as) => fetch(f).then(r => { if (!r.ok) throw Error(f); return r[as](); });
+const get = (f, as) => fetch(f + new URL(import.meta.url).search).then(r => { if (!r.ok) throw Error(f); return r[as](); });
 const pct = v => `${Math.round(v * 100)}%`;
 const COLOR = { left: 'var(--left)', right: 'var(--right)', irrelevant: 'var(--gray)' };
 const input = $('#tweet');
@@ -66,7 +66,7 @@ function onScroll() {
 let worker, calls = 0; const waiting = new Map(), bar = {};
 function ask(task, args = {}) {
   if (!worker) {
-    worker = new Worker('live-worker.js', { type: 'module' });
+    worker = new Worker('live-worker.js?v=0dea67d423', { type: 'module' });
     worker.onmessage = ({ data }) => { if (data.name) { if (bar[data.name]) bar[data.name](data.progress); return; } const w = waiting.get(data.id); waiting.delete(data.id); data.error ? w[1](Error(data.error)) : w[0](data.result); };
     worker.onerror = () => { waiting.forEach(w => w[1](Error('worker'))); waiting.clear(); worker = null; };
   }
