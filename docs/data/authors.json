@@ -1,0 +1,1 @@
+{"rows":3093,"authors":518,"balanced_accuracy":{"random_split":75.4,"unseen_authors":69.8,"unseen_outlets":62.2},"outlet_range":[60.6,63.9],"authors_with_10_plus":{"right":22,"left":34},"by_tweets_per_author":[{"tweets":1,"accuracy":68.3},{"tweets":2,"accuracy":71.7},{"tweets":3,"accuracy":73.6},{"tweets":5,"accuracy":75.2},{"tweets":10,"accuracy":77.2}]}

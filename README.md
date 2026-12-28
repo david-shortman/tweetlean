@@ -1,11 +1,32 @@
 # TweetLean
 
-TweetLean assesses what the political lean is for a set of tweets. We envision it being useful for seeing how users are reacting to a news story on Twitter, for example.
+A 2019 college project that tried to tell whether a tweet leans left or right, regraded in 2026 as a learning exercise.
 
-## Components
+**The short version:** our strictest model reported 95.4% accuracy. Always answering "irrelevant" scores 95.3%.
 
-Our [Scraper](https://github.com/david-shortman/tweetlean/tree/master/Scraper) grabs tweets from Twitter lists that users pretag with a lean (left, right). It additionally performs sentiment and subjectivity analysis on the tweets.
+The interactive write-up lives in [`docs/`](docs/) and covers the goal, the concepts, what went wrong, the best we could have done with 2019 tools, how to approach it now, and where the lessons apply today. To view it locally:
 
-Our [Modeler](https://github.com/david-shortman/tweetlean/tree/master/Modeler) transforms a list of tweets into vectors using word2vec and then runs an SMO classifier on the tweets to build a model to tag tweets as left leaning or right leaning. 
+```bash
+python3 -m http.server --directory docs
+```
 
-Our [Classifer](https://github.com/david-shortman/tweetlean/tree/master/Classifier) takes in an unclassified set of tweets and tags them as left leaning, right leaning, or nonpartisan.
+## Rerun the numbers
+
+Every measured number on the site comes from [`analysis/experiments.py`](analysis/experiments.py), which uses the data already in this repo.
+
+```bash
+pip install -r analysis/requirements.txt
+python analysis/experiments.py
+```
+
+- The original used Weka's SMO classifier. The rerun uses a close scikit-learn equivalent.
+- [`analysis/blind_labels.json`](analysis/blind_labels.json) holds the 120 guesses Claude made without seeing the labels.
+
+## The original project
+
+Built for CS 491 (Social Media Data Analytics) at the University of Alabama, spring 2019. The code is unchanged. The write-ups are the [report](TweetLean%20Report.pdf) and [presentation](TweetLean%20Presentation.pdf).
+
+- [Scraper](Scraper) collects tweets from Twitter lists, tags each with its list's lean, and adds sentiment and subjectivity ratings.
+- [Modeler](Modeler) turns tweets into word2vec vectors and trains an SMO classifier.
+- [Classifier](Classifier) labels new tweets as left leaning, right leaning or irrelevant.
+- [results-site](results-site) is the source of the original results app. Its built version is in [`docs/original/`](docs/original/).
