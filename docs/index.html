@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TweetLean: how a computer learns to read, and how it fooled us</title>
+<title>TweetLean: what a computer really learns from tweets</title>
 <meta name="description" content="A beginner’s guide to machine learning and language models, told through a 2019 college project that went wrong in useful ways.">
 <link rel="icon" href="original/favicon.ico">
 <link rel="stylesheet" href="style.css">
@@ -18,9 +18,9 @@
 <main>
 <header id="top" class="hero">
   <div>
-    <h1>We taught a computer to guess politics from tweets. It fooled us.</h1>
-    <p class="lede">In 2019, three of us in a college class built a program that read a tweet and guessed whether it leaned left or right. One version scored 95%. It had learned almost nothing.</p>
-    <p>This page explains how that can happen. Along the way it covers what machine learning is, how computers went from counting words to chatting with us, and how to tell a good result from a lucky one. You don’t need any background.</p>
+    <h1>We taught a computer to guess politics from tweets. Here’s what it really learned.</h1>
+    <p class="lede">In 2019, three of us in a college class built a program that read a tweet and guessed whether it leaned left or right. One version scored 95%, and even we didn’t trust it.</p>
+    <p>We could see it was missing most of the political tweets. Years later, we went back to the data to work out why. This page tells that story, and along the way it covers what machine learning is, how computers went from counting words to chatting with us, and how to tell a good result from a lucky one. You don’t need any background.</p>
   </div>
   <figure>
     <div class="score"><strong id="heroScore">95.4%</strong><span id="heroNote">of its answers were correct</span></div>
@@ -127,7 +127,7 @@
 
   <h3>How we graded it</h3>
   <p>We needed to test on tweets the model hadn’t trained on. We cut our data into ten parts, trained on nine and tested on the tenth. Then we repeated that until every part had been the test once, and averaged the scores. This is called <b>cross-validation</b>, and it is standard practice.</p>
-  <p>The score we reported was <b>accuracy</b>: the share of answers that were correct. It is the first number everyone looks at. It is also where our trouble started.</p>
+  <p>The score we reported was <b>accuracy</b>: the share of answers that were correct. It is the first number everyone looks at. On its own, it can also be misleading.</p>
 </section>
 
 <section id="wrong">
@@ -142,7 +142,7 @@
     <div id="bars"></div>
     <figcaption>Percent of answers that were correct, from 40 to 100. Each row names how strict we were about emotion, then about opinion. The line between the marks is all that our program added.</figcaption>
   </figure>
-  <p>In the bottom rows, where the scores look best, the line has vanished. Our proudest number was a program doing nothing.</p>
+  <p>In the bottom rows, where the scores look best, the line has vanished. We noticed in 2019 that these versions were missing nearly every political tweet, and our report said so. What we didn’t do was compare them with the lazy guess, which would have shown that the high scores meant nothing.</p>
 
   <h3>2. The exam questions leaked</h3>
   <p>Our download code had a bug. When it reached the end of a list, it saved the last tweet again and again. Two tweets ended up in our data <b>196 times each</b>.</p>
